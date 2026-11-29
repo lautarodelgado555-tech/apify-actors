@@ -33,7 +33,7 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Acme",
-  "scrapedAt": "2026-11-28T18:58:42.958Z"
+  "scrapedAt": "2026-11-29T19:15:52.552Z"
 },
 {
   "entityName": "ACME CORPORATION",
@@ -86,7 +86,7 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Acme",
-  "scrapedAt": "2026-11-28T18:58:43.336Z"
+  "scrapedAt": "2026-11-29T19:15:53.940Z"
 },
 {
   "entityName": "THE ACME COMPANY",
@@ -123,7 +123,7 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Acme",
-  "scrapedAt": "2026-11-28T18:58:44.212Z"
+  "scrapedAt": "2026-11-29T19:15:54.408Z"
 },
 {
   "entityName": "ACME, INC.",
@@ -184,44 +184,7 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Acme",
-  "scrapedAt": "2026-11-28T18:58:44.581Z"
-},
-{
-  "entityName": "\"ACME\"",
-  "entityType": "Trademark",
-  "documentNumber": "903173",
-  "feiEin": null,
-  "dateFiled": "07/20/1960",
-  "effectiveDate": null,
-  "state": null,
-  "status": "INACTIVE",
-  "lastEvent": "EXPIRATION",
-  "eventDateFiled": "03/18/1972",
-  "eventEffectiveDate": "NONE",
-  "principalAddress": null,
-  "principalAddressNotes": [],
-  "mailingAddress": null,
-  "mailingAddressNotes": [],
-  "registeredAgentName": null,
-  "registeredAgentAddress": null,
-  "registeredAgentNotes": [],
-  "officerSectionTitle": null,
-  "officers": [],
-  "annualReports": [],
-  "documents": [],
-  "eventHistoryUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/EventHistory?aggregateId=trade-903173-68879238-671d-4758-83c9-ff67ffb29a50&entityId=903173&CurrentPage=0&SearchTerm=Acme&InquiryType=EntityName&inquiryDirectionType=CurrentList&SearchNameOrder=ACME%209031730&ListNameOrder=ACME%201125450",
-  "sunbizUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ACME+9031730&aggregateId=trade-903173-68879238-671d-4758-83c9-ff67ffb29a50",
-  "lastAnnualReportYear": null,
-  "annualReportCurrent": null,
-  "annualReportStatus": "not_applicable_inactive",
-  "annualReportDueDate": null,
-  "lateFeeApplies": false,
-  "dissolutionDeadline": null,
-  "nextAnnualReportWindow": null,
-  "matchedName": null,
-  "searchType": "entityName",
-  "searchTerm": "Acme",
-  "scrapedAt": "2026-11-28T18:58:48.320Z"
+  "scrapedAt": "2026-11-29T19:15:54.823Z"
 },
 {
   "entityName": "ACME COMPANY, L.C.",
@@ -324,7 +287,44 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Acme",
-  "scrapedAt": "2026-11-28T18:58:49.123Z"
+  "scrapedAt": "2026-11-29T19:15:56.101Z"
+},
+{
+  "entityName": "\"ACME\"",
+  "entityType": "Trademark",
+  "documentNumber": "903173",
+  "feiEin": null,
+  "dateFiled": "07/20/1960",
+  "effectiveDate": null,
+  "state": null,
+  "status": "INACTIVE",
+  "lastEvent": "EXPIRATION",
+  "eventDateFiled": "03/18/1972",
+  "eventEffectiveDate": "NONE",
+  "principalAddress": null,
+  "principalAddressNotes": [],
+  "mailingAddress": null,
+  "mailingAddressNotes": [],
+  "registeredAgentName": null,
+  "registeredAgentAddress": null,
+  "registeredAgentNotes": [],
+  "officerSectionTitle": null,
+  "officers": [],
+  "annualReports": [],
+  "documents": [],
+  "eventHistoryUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/EventHistory?aggregateId=trade-903173-68879238-671d-4758-83c9-ff67ffb29a50&entityId=903173&CurrentPage=0&SearchTerm=Acme&InquiryType=EntityName&inquiryDirectionType=CurrentList&SearchNameOrder=ACME%209031730&ListNameOrder=ACME%201125450",
+  "sunbizUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ACME+9031730&aggregateId=trade-903173-68879238-671d-4758-83c9-ff67ffb29a50",
+  "lastAnnualReportYear": null,
+  "annualReportCurrent": null,
+  "annualReportStatus": "not_applicable_inactive",
+  "annualReportDueDate": null,
+  "lateFeeApplies": false,
+  "dissolutionDeadline": null,
+  "nextAnnualReportWindow": null,
+  "matchedName": null,
+  "searchType": "entityName",
+  "searchTerm": "Acme",
+  "scrapedAt": "2026-11-29T19:15:56.179Z"
 },
 {
   "entityName": "PUBLIX SUPER MARKETS, INC.",
@@ -803,7 +803,7 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Publix Super Markets",
-  "scrapedAt": "2026-11-28T18:58:52.820Z"
+  "scrapedAt": "2026-11-29T19:16:01.067Z"
 },
 {
   "entityName": "PUBLIX SUPER MARKETS CHARITIES, INC.",
@@ -1052,5 +1052,5 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Publix Super Markets",
-  "scrapedAt": "2026-11-28T18:58:57.133Z"
+  "scrapedAt": "2026-11-29T19:16:01.574Z"
 }]
