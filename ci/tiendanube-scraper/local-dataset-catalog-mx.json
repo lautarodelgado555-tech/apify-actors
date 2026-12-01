@@ -1385,7 +1385,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-24T00:51:37.000Z",
-    "scrapedAt": "2026-11-29T19:33:31.366Z"
+    "scrapedAt": "2026-12-01T00:21:59.083Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lana-mexicana-en-crudo/",
@@ -1508,7 +1508,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-22T22:59:53.000Z",
-    "scrapedAt": "2026-11-29T19:33:31.561Z"
+    "scrapedAt": "2026-12-01T00:21:59.299Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/taller-de-tejido-de-frazadas-xl/",
@@ -1748,7 +1748,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:45:15.000Z",
-    "scrapedAt": "2026-11-29T19:33:32.202Z"
+    "scrapedAt": "2026-12-01T00:22:00.042Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilaza-almidonada-en-malla/",
@@ -1879,7 +1879,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-22T17:54:44.000Z",
-    "scrapedAt": "2026-11-29T19:33:32.447Z"
+    "scrapedAt": "2026-12-01T00:22:00.166Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-baby-ibn43",
@@ -1947,7 +1947,7 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T18:42:12.000Z",
-    "scrapedAt": "2026-11-29T19:33:33.092Z"
+    "scrapedAt": "2026-12-01T00:22:00.932Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-trio-1kg8e",
@@ -2068,68 +2068,66 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T18:00:09.000Z",
-    "scrapedAt": "2026-11-29T19:33:33.225Z"
+    "scrapedAt": "2026-12-01T00:22:01.096Z"
   },
   {
-    "url": "https://peek-store.com/productos/tisha-bendiceme",
-    "productId": 321284040,
-    "name": "Tisha Bendíceme",
+    "url": "https://peek-store.com/productos/cd-lrds-p3r2q",
+    "productId": 321285761,
+    "name": "CD LRDS",
     "brand": null,
-    "description": "Icónica canción de Charles Ans ft Juaninacka perteneciente a su disco LADO A. Esta pieza fue creada para el rodaje del videoclip oficial y la trajimos disponible a la tienda para ustedes.",
+    "description": "CD físico original de LRDS by Charles Ans",
     "categories": [
       "By Charles Ans"
     ],
     "tags": [],
-    "price": 600,
+    "price": 350,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 600,
-    "priceMax": 600,
+    "priceMin": 350,
+    "priceMax": 450,
     "currency": "MXN",
     "installments": null,
-    "availability": "OutOfStock",
-    "inStock": false,
-    "stockTotal": 0,
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 16,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 2,
     "variants": [
       {
-        "id": 1424187492,
+        "id": 1424183290,
         "sku": null,
-        "price": 600,
+        "price": 450,
         "compareAtPrice": null,
         "promotionalPrice": null,
         "stock": 0,
         "available": false,
         "attributes": {
-          "Color": "NEGRA"
+          "Con o Sin Firma": "Con Firma"
         },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg"
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/8-cd-lrds-f4a868e3d50068a73417699003305283-1024-1024.png"
       },
       {
-        "id": 1424187508,
+        "id": 1424183293,
         "sku": null,
-        "price": 600,
+        "price": 350,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 16,
+        "available": true,
         "attributes": {
-          "Color": "BLANCA"
+          "Con o Sin Firma": "Sin Firma"
         },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/9-cd-lrds-66b9318597a15d3dbf17699003290281-1024-1024.png"
       }
     ],
     "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-e327aa60b3534b013b17699004897472-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/9-cd-lrds-66b9318597a15d3dbf17699003290281-1024-1024.png",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/8-cd-lrds-f4a868e3d50068a73417699003305283-1024-1024.png"
     ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/9-cd-lrds-66b9318597a15d3dbf17699003290281-1024-1024.png",
     "weightKg": null,
     "storeName": "Peek Store",
     "storeDomain": "peek-store.com",
@@ -2137,8 +2135,8 @@
     "language": "es",
     "platform": "tiendanube",
     "engine": "next",
-    "lastModified": "2026-11-14T17:05:01.000Z",
-    "scrapedAt": "2026-11-29T19:33:33.458Z"
+    "lastModified": "2026-11-14T15:36:33.000Z",
+    "scrapedAt": "2026-12-01T00:22:01.591Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lunes-de-tejido/",
@@ -2474,66 +2472,68 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:44:09.000Z",
-    "scrapedAt": "2026-11-29T19:33:33.852Z"
+    "scrapedAt": "2026-12-01T00:22:01.667Z"
   },
   {
-    "url": "https://peek-store.com/productos/cd-lrds-p3r2q",
-    "productId": 321285761,
-    "name": "CD LRDS",
+    "url": "https://peek-store.com/productos/tisha-bendiceme",
+    "productId": 321284040,
+    "name": "Tisha Bendíceme",
     "brand": null,
-    "description": "CD físico original de LRDS by Charles Ans",
+    "description": "Icónica canción de Charles Ans ft Juaninacka perteneciente a su disco LADO A. Esta pieza fue creada para el rodaje del videoclip oficial y la trajimos disponible a la tienda para ustedes.",
     "categories": [
       "By Charles Ans"
     ],
     "tags": [],
-    "price": 350,
+    "price": 600,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 350,
-    "priceMax": 450,
+    "priceMin": 600,
+    "priceMax": 600,
     "currency": "MXN",
     "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 16,
+    "availability": "OutOfStock",
+    "inStock": false,
+    "stockTotal": 0,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 2,
     "variants": [
       {
-        "id": 1424183290,
+        "id": 1424187492,
         "sku": null,
-        "price": 450,
+        "price": 600,
         "compareAtPrice": null,
         "promotionalPrice": null,
         "stock": 0,
         "available": false,
         "attributes": {
-          "Con o Sin Firma": "Con Firma"
+          "Color": "NEGRA"
         },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/8-cd-lrds-f4a868e3d50068a73417699003305283-1024-1024.png"
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg"
       },
       {
-        "id": 1424183293,
+        "id": 1424187508,
         "sku": null,
-        "price": 350,
+        "price": 600,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 16,
-        "available": true,
+        "stock": 0,
+        "available": false,
         "attributes": {
-          "Con o Sin Firma": "Sin Firma"
+          "Color": "BLANCA"
         },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/9-cd-lrds-66b9318597a15d3dbf17699003290281-1024-1024.png"
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
       }
     ],
     "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/9-cd-lrds-66b9318597a15d3dbf17699003290281-1024-1024.png",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/8-cd-lrds-f4a868e3d50068a73417699003305283-1024-1024.png"
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-e327aa60b3534b013b17699004897472-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
     ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/9-cd-lrds-66b9318597a15d3dbf17699003290281-1024-1024.png",
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
     "weightKg": null,
     "storeName": "Peek Store",
     "storeDomain": "peek-store.com",
@@ -2541,8 +2541,8 @@
     "language": "es",
     "platform": "tiendanube",
     "engine": "next",
-    "lastModified": "2026-11-14T15:36:33.000Z",
-    "scrapedAt": "2026-11-29T19:33:33.875Z"
+    "lastModified": "2026-11-14T17:05:01.000Z",
+    "scrapedAt": "2026-12-01T00:22:01.673Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/jueves-crochetero-after-office/",
@@ -2684,7 +2684,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:44:04.000Z",
-    "scrapedAt": "2026-11-29T19:33:34.224Z"
+    "scrapedAt": "2026-12-01T00:22:01.984Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-cover-16whb",
@@ -2737,7 +2737,7 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T15:36:33.000Z",
-    "scrapedAt": "2026-11-29T19:33:34.748Z"
+    "scrapedAt": "2026-12-01T00:22:02.697Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-outfit-tom-b-1ae69",
@@ -2791,6 +2791,6 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T09:20:18.000Z",
-    "scrapedAt": "2026-11-29T19:33:35.195Z"
+    "scrapedAt": "2026-12-01T00:22:03.596Z"
   }
 ]
