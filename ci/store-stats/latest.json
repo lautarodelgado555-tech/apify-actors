@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-12-02T09:30:32.176Z",
+  "checkedAt": "2026-12-03T13:54:06.441Z",
   "actors": {
     "florida-sunbiz-scraper": {
       "isPublic": true,
       "totalUsers": 2,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
-      "totalRuns": 102,
-      "lastRunStartedAt": "2026-12-02T09:01:54.584Z",
+      "totalRuns": 103,
+      "lastRunStartedAt": "2026-12-03T13:24:47.618Z",
       "rating": 0,
       "reviews": 0
     },
     "georgia-sos-scraper": {
       "isPublic": true,
       "totalUsers": 7,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 3,
-      "totalRuns": 112,
-      "lastRunStartedAt": "2026-11-25T15:24:34.236Z",
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 2,
+      "totalRuns": 116,
+      "lastRunStartedAt": "2026-12-03T04:31:26.659Z",
       "rating": 0,
       "reviews": 0
     },
@@ -35,19 +35,19 @@
       "isPublic": true,
       "totalUsers": 5,
       "totalUsers7Days": 0,
-      "totalUsers30Days": 2,
-      "totalRuns": 65,
-      "lastRunStartedAt": "2026-11-25T15:24:35.009Z",
+      "totalUsers30Days": 1,
+      "totalRuns": 67,
+      "lastRunStartedAt": "2026-12-02T17:35:43.201Z",
       "rating": 0,
       "reviews": 0
     },
     "tiendanube-scraper": {
       "isPublic": true,
-      "totalUsers": 11,
+      "totalUsers": 12,
       "totalUsers7Days": 1,
       "totalUsers30Days": 4,
-      "totalRuns": 140,
-      "lastRunStartedAt": "2026-11-26T15:03:47.501Z",
+      "totalRuns": 142,
+      "lastRunStartedAt": "2026-12-02T14:20:27.264Z",
       "rating": 0,
       "reviews": 0
     },
