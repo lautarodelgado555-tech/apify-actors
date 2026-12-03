@@ -1,26 +1,20 @@
-2026-12-02T09:01:54.807Z ACTOR: Pulling container image of build 3jS390D2wzCPhdMu8 from registry.
-2026-12-02T09:02:04.680Z ACTOR: Creating container.
-2026-12-02T09:02:04.747Z ACTOR: Starting container.
-2026-12-02T09:02:04.749Z ACTOR: Running under "LIMITED_PERMISSIONS".
-2026-12-02T09:02:04.824Z Running on architecture: x86_64
-2026-12-02T09:02:04.826Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
-2026-12-02T09:02:06.660Z INFO  System info {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.5"}
-2026-12-02T09:02:07.350Z INFO  PlaywrightCrawler: Starting the crawler.
-2026-12-02T09:02:11.797Z WARN  PlaywrightCrawler: Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
-2026-12-02T09:02:11.801Z  {"id":"wFsmENOW5sgCOg1","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=EntityName&inquiryDirectionType=ForwardList&searchNameOrder=PUBLIXSUPERMARKETS&SearchTerm=Publix+Super+Markets","retryCount":1}
-2026-12-02T09:02:11.908Z WARN  PlaywrightCrawler: Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
-2026-12-02T09:02:11.910Z  {"id":"WodyHs6hoAaceir","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=EntityName&inquiryDirectionType=ForwardList&searchNameOrder=ACME&SearchTerm=Acme","retryCount":1}
-2026-12-02T09:02:52.148Z WARN  PlaywrightCrawler: Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
-2026-12-02T09:02:52.151Z  {"id":"wFsmENOW5sgCOg1","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=EntityName&inquiryDirectionType=ForwardList&searchNameOrder=PUBLIXSUPERMARKETS&SearchTerm=Publix+Super+Markets","retryCount":2}
-2026-12-02T09:03:07.351Z INFO  PlaywrightCrawler:Statistics: PlaywrightCrawler request statistics: {"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":null,"requestsFinishedPerMinute":0,"requestsFailedPerMinute":0,"requestTotalDurationMillis":0,"requestsTotal":0,"crawlerRuntimeMillis":60313,"retryHistogram":[]}
-2026-12-02T09:03:07.366Z INFO  PlaywrightCrawler:AutoscaledPool: state {"currentConcurrency":2,"desiredConcurrency":3,"systemStatus":{"isSystemIdle":false,"memInfo":{"isOverloaded":false,"limitRatio":0.2,"actualRatio":0},"eventLoopInfo":{"isOverloaded":false,"limitRatio":0.6,"actualRatio":0.06},"cpuInfo":{"isOverloaded":true,"limitRatio":0.4,"actualRatio":0.517},"clientInfo":{"isOverloaded":false,"limitRatio":0.3,"actualRatio":0}}}
-2026-12-02T09:03:12.672Z WARN  PlaywrightCrawler: Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
-2026-12-02T09:03:12.674Z  {"id":"WodyHs6hoAaceir","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=EntityName&inquiryDirectionType=ForwardList&searchNameOrder=ACME&SearchTerm=Acme","retryCount":2}
-2026-12-02T09:03:33.701Z INFO  "Publix Super Markets": 0 saved, 2 in flight (end of matches)
-2026-12-02T09:03:50.407Z INFO  "Acme": 0 saved, 6 in flight
-2026-12-02T09:04:07.351Z INFO  PlaywrightCrawler:Statistics: PlaywrightCrawler request statistics: {"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":29536,"requestsFinishedPerMinute":1,"requestsFailedPerMinute":0,"requestTotalDurationMillis":88608,"requestsTotal":3,"crawlerRuntimeMillis":120313,"retryHistogram":[1,null,2]}
-2026-12-02T09:04:07.368Z INFO  PlaywrightCrawler:AutoscaledPool: state {"currentConcurrency":3,"desiredConcurrency":3,"systemStatus":{"isSystemIdle":false,"memInfo":{"isOverloaded":false,"limitRatio":0.2,"actualRatio":0},"eventLoopInfo":{"isOverloaded":false,"limitRatio":0.6,"actualRatio":0.087},"cpuInfo":{"isOverloaded":true,"limitRatio":0.4,"actualRatio":0.414},"clientInfo":{"isOverloaded":false,"limitRatio":0.3,"actualRatio":0}}}
-2026-12-02T09:04:46.600Z INFO  PlaywrightCrawler: All requests from the queue have been processed, the crawler will shut down.
-2026-12-02T09:04:48.167Z INFO  PlaywrightCrawler: Final request statistics: {"requestsFinished":10,"requestsFailed":0,"retryHistogram":[8,null,2],"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":20422,"requestsFinishedPerMinute":4,"requestsFailedPerMinute":0,"requestTotalDurationMillis":204215,"requestsTotal":10,"crawlerRuntimeMillis":161130}
-2026-12-02T09:04:48.169Z INFO  PlaywrightCrawler: Finished! Total 10 requests: 10 succeeded, 0 failed. {"terminal":true}
-2026-12-02T09:04:48.171Z INFO  Done. 8 entities saved for 2 search term(s).
+2026-12-03T13:24:47.836Z ACTOR: Pulling container image of build 5bKxC8trebggTkFkT from registry.
+2026-12-03T13:24:58.456Z ACTOR: Creating container.
+2026-12-03T13:24:58.521Z ACTOR: Starting container.
+2026-12-03T13:24:58.523Z ACTOR: Running under "LIMITED_PERMISSIONS".
+2026-12-03T13:24:58.604Z Running on architecture: x86_64
+2026-12-03T13:24:58.607Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
+2026-12-03T13:25:00.451Z INFO  System info {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.5"}
+2026-12-03T13:25:01.057Z INFO  PlaywrightCrawler: Starting the crawler.
+2026-12-03T13:25:07.691Z WARN  PlaywrightCrawler: Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+2026-12-03T13:25:07.693Z  {"id":"wFsmENOW5sgCOg1","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=EntityName&inquiryDirectionType=ForwardList&searchNameOrder=PUBLIXSUPERMARKETS&SearchTerm=Publix+Super+Markets","retryCount":1}
+2026-12-03T13:25:07.870Z WARN  PlaywrightCrawler: Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+2026-12-03T13:25:07.872Z  {"id":"WodyHs6hoAaceir","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=EntityName&inquiryDirectionType=ForwardList&searchNameOrder=ACME&SearchTerm=Acme","retryCount":1}
+2026-12-03T13:25:32.439Z INFO  "Acme": 0 saved, 6 in flight
+2026-12-03T13:25:32.530Z INFO  "Publix Super Markets": 0 saved, 2 in flight (end of matches)
+2026-12-03T13:26:01.057Z INFO  PlaywrightCrawler:Statistics: PlaywrightCrawler request statistics: {"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":12667,"requestsFinishedPerMinute":6,"requestsFailedPerMinute":0,"requestTotalDurationMillis":75999,"requestsTotal":6,"crawlerRuntimeMillis":60320,"retryHistogram":[4,2]}
+2026-12-03T13:26:01.132Z INFO  PlaywrightCrawler:AutoscaledPool: state {"currentConcurrency":1,"desiredConcurrency":1,"systemStatus":{"isSystemIdle":false,"memInfo":{"isOverloaded":false,"limitRatio":0.2,"actualRatio":0},"eventLoopInfo":{"isOverloaded":false,"limitRatio":0.6,"actualRatio":0.04},"cpuInfo":{"isOverloaded":true,"limitRatio":0.4,"actualRatio":0.414},"clientInfo":{"isOverloaded":false,"limitRatio":0.3,"actualRatio":0}}}
+2026-12-03T13:26:43.528Z INFO  PlaywrightCrawler: All requests from the queue have been processed, the crawler will shut down.
+2026-12-03T13:26:45.139Z INFO  PlaywrightCrawler: Final request statistics: {"requestsFinished":10,"requestsFailed":0,"retryHistogram":[8,2],"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":12984,"requestsFinishedPerMinute":6,"requestsFailedPerMinute":0,"requestTotalDurationMillis":129842,"requestsTotal":10,"crawlerRuntimeMillis":104402}
+2026-12-03T13:26:45.179Z INFO  PlaywrightCrawler: Finished! Total 10 requests: 10 succeeded, 0 failed. {"terminal":true}
+2026-12-03T13:26:45.182Z INFO  Done. 8 entities saved for 2 search term(s).
