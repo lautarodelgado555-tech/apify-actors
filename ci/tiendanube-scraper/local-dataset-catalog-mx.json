@@ -10,7 +10,7 @@
       "Materiales para Crochet & Agujas"
     ],
     "tags": [],
-    "price": 49,
+    "price": 180,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
@@ -26,7 +26,7 @@
     },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 52,
+    "stockTotal": 95,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 93,
@@ -37,8 +37,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
+        "stock": 0,
+        "available": false,
         "attributes": {
           "Color": "Azul marino",
           "formato": "50 gramos"
@@ -51,8 +51,8 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 1,
+        "available": true,
         "attributes": {
           "Color": "Azul marino",
           "formato": "250 gramos"
@@ -79,7 +79,7 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 6,
+        "stock": 9,
         "available": true,
         "attributes": {
           "Color": "Gris Oxford",
@@ -121,8 +121,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 7,
+        "available": true,
         "attributes": {
           "Color": "Azul rey",
           "formato": "50 gramos"
@@ -135,8 +135,8 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 2,
+        "available": true,
         "attributes": {
           "Color": "Azul rey",
           "formato": "250 gramos"
@@ -177,8 +177,8 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 1,
+        "available": true,
         "attributes": {
           "Color": "Uva",
           "formato": "250 gramos"
@@ -247,8 +247,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 5,
+        "available": true,
         "attributes": {
           "Color": "Mango",
           "formato": "50 gramos"
@@ -261,8 +261,8 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 2,
+        "available": true,
         "attributes": {
           "Color": "Mango",
           "formato": "250 gramos"
@@ -331,8 +331,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
+        "stock": 0,
+        "available": false,
         "attributes": {
           "Color": "Rosa mexicano",
           "formato": "50 gramos"
@@ -457,8 +457,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 7,
+        "available": true,
         "attributes": {
           "Color": "verde claro",
           "formato": "50 gramos"
@@ -471,8 +471,8 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 2,
+        "available": true,
         "attributes": {
           "Color": "verde claro",
           "formato": "250 gramos"
@@ -499,8 +499,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 6,
+        "available": true,
         "attributes": {
           "Color": "terracota",
           "formato": "50 gramos"
@@ -513,8 +513,8 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 2,
+        "available": true,
         "attributes": {
           "Color": "terracota",
           "formato": "250 gramos"
@@ -541,7 +541,7 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
+        "stock": 4,
         "available": true,
         "attributes": {
           "Color": "Rojo",
@@ -597,8 +597,8 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 2,
+        "available": true,
         "attributes": {
           "Color": "Negro",
           "formato": "250 gramos"
@@ -625,8 +625,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
+        "stock": 0,
+        "available": false,
         "attributes": {
           "Color": "Rosa Pastel",
           "formato": "50 gramos"
@@ -667,8 +667,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 1,
+        "available": true,
         "attributes": {
           "Color": "Verde Bandera",
           "formato": "50 gramos"
@@ -751,7 +751,7 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 1,
+        "stock": 3,
         "available": true,
         "attributes": {
           "Color": "Turquesa",
@@ -835,8 +835,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 5,
+        "available": true,
         "attributes": {
           "Color": "Aqua",
           "formato": "50 gramos"
@@ -849,8 +849,8 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 2,
+        "available": true,
         "attributes": {
           "Color": "Aqua",
           "formato": "250 gramos"
@@ -877,7 +877,7 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
+        "stock": 1,
         "available": true,
         "attributes": {
           "Color": "Azul Acero",
@@ -961,8 +961,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 4,
-        "available": true,
+        "stock": 0,
+        "available": false,
         "attributes": {
           "Color": "Verde Bosque",
           "formato": "50 gramos"
@@ -1045,7 +1045,7 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 4,
+        "stock": 3,
         "available": true,
         "attributes": {
           "Color": "Musgo",
@@ -1171,8 +1171,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
+        "stock": 0,
+        "available": false,
         "attributes": {
           "Color": "Avellana",
           "formato": "50 gramos"
@@ -1283,8 +1283,8 @@
         "price": 150,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 1,
+        "available": true,
         "attributes": {
           "Color": "Gris natural",
           "formato": "500 gramos"
@@ -1377,7 +1377,7 @@
       "https://acdn-us.mitiendanube.com/stores/001/305/440/products/00177e7c-2881-4ab3-9b5a-c286340fe45f-b7faccabeb19a30eca17873484064316-1024-1024.webp"
     ],
     "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_77471-c6f27ed5ef98c00a2b16232977062679-1024-1024.webp",
-    "weightKg": 0.25,
+    "weightKg": 0.3,
     "storeName": "Taller Textil Dos Coyotes",
     "storeDomain": "tallertextildoscoyotes.mitiendanube.com",
     "country": "MX",
@@ -1385,138 +1385,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-24T00:51:37.000Z",
-    "scrapedAt": "2026-12-03T13:51:27.136Z"
-  },
-  {
-    "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilaza-almidonada-en-malla/",
-    "productId": 274976015,
-    "name": "Hilaza almidonada en malla",
-    "brand": null,
-    "description": "HIlaza Almidonada 100% algodónHecho en México Por el momento estamos trabajando este material bajo pedido, pregunta por nuestros precios de mayoreo. Esta hilaza es ideal para tapices, escultura, texturas, hojas de macramé, etc., tiene una textura rígida porque está almidonada y la puedes peinar con cualquier peine.Presentaciones:Hilaza Almidonada XL en malla- esta hilaza es un hilo de línea y viene cubierta con una malla que le ayuda a estar completamente peinada (te vas a ahorrar mucho tiempo de trabajo). Las mallas estan tejidas con diferentes hilos de acuerdo a la existencia. El metraje por kilo es variable, es entre 5 y 5.5 metros y es un hilo continuo de acuerdo a tu pedido. El color natural del algodón y del teñido cambia ligeramente entre partidas, ten en cuenta esto para tu pedido. Si tienes alguna duda escríbenos. Cotizaciones de mayoreo arriba de 20 kilos.",
-    "categories": [
-      "Materiales",
-      "Materiales para Macramé"
-    ],
-    "tags": [],
-    "price": 350,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 350,
-    "priceMax": 399,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 1,
-      "maxInterestFreeInstallments": 1,
-      "interestFreeInstallmentValue": null,
-      "processor": null
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 13,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 6,
-    "variants": [
-      {
-        "id": 1228582630,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "negro"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp"
-      },
-      {
-        "id": 1228582631,
-        "sku": null,
-        "price": 350,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 9,
-        "available": true,
-        "attributes": {
-          "Color": "crudo"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0629-a97c506df07eeaa52117492594653580-1024-1024.webp"
-      },
-      {
-        "id": 1228582632,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "capuchino"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9510-3a03915733f730ca3c17492594990088-1024-1024.webp"
-      },
-      {
-        "id": 1228582634,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "café"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9511-23edd57c2de64755e017492594989863-1024-1024.webp"
-      },
-      {
-        "id": 1228582636,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 3,
-        "available": true,
-        "attributes": {
-          "Color": "gris acero"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-405470aa081a32717017492596168260-1024-1024.webp"
-      },
-      {
-        "id": 1228582639,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {
-          "Color": "gris azulado"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-2502c225885f66712717492596154527-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0629-a97c506df07eeaa52117492594653580-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9511-23edd57c2de64755e017492594989863-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9510-3a03915733f730ca3c17492594990088-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-405470aa081a32717017492596168260-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-2502c225885f66712717492596154527-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/0e75edc2-760e-4d8f-8721-327ae45a4297-b728744df83f2c5c9d17492602922253-1024-1024.webp"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp",
-    "weightKg": 1.2,
-    "storeName": "Taller Textil Dos Coyotes",
-    "storeDomain": "tallertextildoscoyotes.mitiendanube.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-22T17:54:44.000Z",
-    "scrapedAt": "2026-12-03T13:51:27.676Z"
+    "scrapedAt": "2026-12-04T19:53:55.870Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lana-mexicana-en-crudo/",
@@ -1545,7 +1414,7 @@
     },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 2,
+    "stockTotal": 9,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 5,
@@ -1556,7 +1425,7 @@
         "price": 250,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
+        "stock": 3,
         "available": true,
         "attributes": {
           "Tipo de Hilo": "Crudo 2-3 mm"
@@ -1569,8 +1438,8 @@
         "price": 250,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 2,
+        "available": true,
         "attributes": {
           "Tipo de Hilo": "Gris 2-3 mm"
         },
@@ -1582,8 +1451,8 @@
         "price": 350,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 2,
+        "available": true,
         "attributes": {
           "Tipo de Hilo": "Negra 2-3 mm"
         },
@@ -1608,8 +1477,8 @@
         "price": 350,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 2,
+        "available": true,
         "attributes": {
           "Tipo de Hilo": "1 mm hilo torcido"
         },
@@ -1639,7 +1508,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-22T22:59:53.000Z",
-    "scrapedAt": "2026-12-03T13:51:27.869Z"
+    "scrapedAt": "2026-12-04T19:53:56.116Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/taller-de-tejido-de-frazadas-xl/",
@@ -1879,7 +1748,138 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:45:15.000Z",
-    "scrapedAt": "2026-12-03T13:51:28.050Z"
+    "scrapedAt": "2026-12-04T19:53:56.768Z"
+  },
+  {
+    "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilaza-almidonada-en-malla/",
+    "productId": 274976015,
+    "name": "Hilaza almidonada en malla",
+    "brand": null,
+    "description": "HIlaza Almidonada 100% algodónHecho en México Por el momento estamos trabajando este material bajo pedido, pregunta por nuestros precios de mayoreo. Esta hilaza es ideal para tapices, escultura, texturas, hojas de macramé, etc., tiene una textura rígida porque está almidonada y la puedes peinar con cualquier peine.Presentaciones:Hilaza Almidonada XL en malla- esta hilaza es un hilo de línea y viene cubierta con una malla que le ayuda a estar completamente peinada (te vas a ahorrar mucho tiempo de trabajo). Las mallas estan tejidas con diferentes hilos de acuerdo a la existencia. El metraje por kilo es variable, es entre 5 y 5.5 metros y es un hilo continuo de acuerdo a tu pedido. El color natural del algodón y del teñido cambia ligeramente entre partidas, ten en cuenta esto para tu pedido. Si tienes alguna duda escríbenos. Cotizaciones de mayoreo arriba de 20 kilos.",
+    "categories": [
+      "Materiales",
+      "Materiales para Macramé"
+    ],
+    "tags": [],
+    "price": 350,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 350,
+    "priceMax": 399,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 1,
+      "maxInterestFreeInstallments": 1,
+      "interestFreeInstallmentValue": null,
+      "processor": null
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 10,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 6,
+    "variants": [
+      {
+        "id": 1228582630,
+        "sku": null,
+        "price": 399,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "negro"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp"
+      },
+      {
+        "id": 1228582631,
+        "sku": null,
+        "price": 350,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 6,
+        "available": true,
+        "attributes": {
+          "Color": "crudo"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0629-a97c506df07eeaa52117492594653580-1024-1024.webp"
+      },
+      {
+        "id": 1228582632,
+        "sku": null,
+        "price": 399,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "capuchino"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9510-3a03915733f730ca3c17492594990088-1024-1024.webp"
+      },
+      {
+        "id": 1228582634,
+        "sku": null,
+        "price": 399,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "café"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9511-23edd57c2de64755e017492594989863-1024-1024.webp"
+      },
+      {
+        "id": 1228582636,
+        "sku": null,
+        "price": 399,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {
+          "Color": "gris acero"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-405470aa081a32717017492596168260-1024-1024.webp"
+      },
+      {
+        "id": 1228582639,
+        "sku": null,
+        "price": 399,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 1,
+        "available": true,
+        "attributes": {
+          "Color": "gris azulado"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-2502c225885f66712717492596154527-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0629-a97c506df07eeaa52117492594653580-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9511-23edd57c2de64755e017492594989863-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9510-3a03915733f730ca3c17492594990088-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-405470aa081a32717017492596168260-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-2502c225885f66712717492596154527-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/0e75edc2-760e-4d8f-8721-327ae45a4297-b728744df83f2c5c9d17492602922253-1024-1024.webp"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp",
+    "weightKg": 1.2,
+    "storeName": "Taller Textil Dos Coyotes",
+    "storeDomain": "tallertextildoscoyotes.mitiendanube.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-22T17:54:44.000Z",
+    "scrapedAt": "2026-12-04T19:53:56.950Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-baby-ibn43",
@@ -1947,7 +1947,77 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T18:42:12.000Z",
-    "scrapedAt": "2026-12-03T13:51:28.921Z"
+    "scrapedAt": "2026-12-04T19:53:57.736Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/tisha-bendiceme",
+    "productId": 321284040,
+    "name": "Tisha Bendíceme",
+    "brand": null,
+    "description": "Icónica canción de Charles Ans ft Juaninacka perteneciente a su disco LADO A. Esta pieza fue creada para el rodaje del videoclip oficial y la trajimos disponible a la tienda para ustedes.",
+    "categories": [
+      "By Charles Ans"
+    ],
+    "tags": [],
+    "price": 600,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 600,
+    "priceMax": 600,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "OutOfStock",
+    "inStock": false,
+    "stockTotal": 0,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 2,
+    "variants": [
+      {
+        "id": 1424187492,
+        "sku": null,
+        "price": 600,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "NEGRA"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg"
+      },
+      {
+        "id": 1424187508,
+        "sku": null,
+        "price": 600,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "BLANCA"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-e327aa60b3534b013b17699004897472-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-11-14T17:05:01.000Z",
+    "scrapedAt": "2026-12-04T19:53:58.040Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-trio-1kg8e",
@@ -2068,7 +2138,7 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T18:00:09.000Z",
-    "scrapedAt": "2026-12-03T13:51:29.126Z"
+    "scrapedAt": "2026-12-04T19:53:58.218Z"
   },
   {
     "url": "https://peek-store.com/productos/cd-lrds-p3r2q",
@@ -2136,7 +2206,7 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T15:36:33.000Z",
-    "scrapedAt": "2026-12-03T13:51:29.686Z"
+    "scrapedAt": "2026-12-04T19:53:58.390Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lunes-de-tejido/",
@@ -2472,77 +2542,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:44:09.000Z",
-    "scrapedAt": "2026-12-03T13:51:29.759Z"
-  },
-  {
-    "url": "https://peek-store.com/productos/tisha-bendiceme",
-    "productId": 321284040,
-    "name": "Tisha Bendíceme",
-    "brand": null,
-    "description": "Icónica canción de Charles Ans ft Juaninacka perteneciente a su disco LADO A. Esta pieza fue creada para el rodaje del videoclip oficial y la trajimos disponible a la tienda para ustedes.",
-    "categories": [
-      "By Charles Ans"
-    ],
-    "tags": [],
-    "price": 600,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 600,
-    "priceMax": 600,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "OutOfStock",
-    "inStock": false,
-    "stockTotal": 0,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 2,
-    "variants": [
-      {
-        "id": 1424187492,
-        "sku": null,
-        "price": 600,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "NEGRA"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg"
-      },
-      {
-        "id": 1424187508,
-        "sku": null,
-        "price": 600,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "BLANCA"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-e327aa60b3534b013b17699004897472-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-11-14T17:05:01.000Z",
-    "scrapedAt": "2026-12-03T13:51:29.829Z"
+    "scrapedAt": "2026-12-04T19:53:58.470Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/jueves-crochetero-after-office/",
@@ -2684,7 +2684,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:44:04.000Z",
-    "scrapedAt": "2026-12-03T13:51:30.013Z"
+    "scrapedAt": "2026-12-04T19:53:58.722Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-cover-16whb",
@@ -2737,7 +2737,7 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T15:36:33.000Z",
-    "scrapedAt": "2026-12-03T13:51:30.658Z"
+    "scrapedAt": "2026-12-04T19:53:59.328Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-outfit-tom-b-1ae69",
@@ -2791,6 +2791,6 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T09:20:18.000Z",
-    "scrapedAt": "2026-12-03T13:51:31.169Z"
+    "scrapedAt": "2026-12-04T19:53:59.819Z"
   }
 ]
