@@ -1,18 +1,30 @@
 {
-  "checkedAt": "2026-12-04T19:55:36.853Z",
-  "previousCheckedAt": "2026-12-03T13:54:06.441Z",
+  "checkedAt": "2026-12-05T19:33:34.458Z",
+  "previousCheckedAt": "2026-12-04T19:55:36.853Z",
   "changes": [
     {
       "actor": "florida-sunbiz-scraper",
       "field": "totalRuns",
-      "before": 103,
-      "after": 104
+      "before": 104,
+      "after": 105
     },
     {
-      "actor": "georgia-sos-scraper",
+      "actor": "telegram-channel-scraper",
+      "field": "totalUsers",
+      "before": 5,
+      "after": 6
+    },
+    {
+      "actor": "telegram-channel-scraper",
+      "field": "totalUsers30Days",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "actor": "telegram-channel-scraper",
       "field": "totalRuns",
-      "before": 116,
-      "after": 121
+      "before": 67,
+      "after": 71
     }
   ]
 }
