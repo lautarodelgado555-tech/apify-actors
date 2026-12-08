@@ -20,8 +20,8 @@
     "source": "Colorado Secretary of State via data.colorado.gov (Business Entities in Colorado)",
     "sourceUrl": "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20171362116",
     "mode": "opendata",
-    "dataFreshness": "2026-12-07T13:12:54.000Z",
-    "checkedAt": "2026-12-08T01:49:13.016Z",
+    "dataFreshness": "2026-12-08T12:15:03.000Z",
+    "checkedAt": "2026-12-08T23:27:38.088Z",
     "details": {
       "entityTypeCode": "FPC",
       "jurisdictionOfFormation": "DE",
@@ -67,7 +67,7 @@
     "sourceUrl": "https://data.texas.gov/resource/9cir-efmm.json?taxpayer_number=32073591276",
     "mode": "opendata",
     "dataFreshness": "2026-12-05T12:36:31.000Z",
-    "checkedAt": "2026-12-08T01:49:13.016Z",
+    "checkedAt": "2026-12-08T23:27:38.088Z",
     "details": {
       "taxpayerNumber": "32073591276",
       "sosFileNumber": "0803562210",
@@ -108,7 +108,7 @@
       "label": null
     },
     "charged": false,
-    "checkedAt": "2026-12-08T01:49:13.016Z"
+    "checkedAt": "2026-12-08T23:27:38.088Z"
   },
   {
     "recordType": "entity-check",
@@ -131,8 +131,8 @@
     "source": "Connecticut Secretary of the State via data.ct.gov (Business Registry - Business Master)",
     "sourceUrl": "https://data.ct.gov/resource/n7gp-d28j.json?accountnumber=0074441",
     "mode": "opendata",
-    "dataFreshness": "2026-12-07T09:58:46.000Z",
-    "checkedAt": "2026-12-08T01:49:13.016Z",
+    "dataFreshness": "2026-12-08T09:49:25.000Z",
+    "checkedAt": "2026-12-08T23:27:38.088Z",
     "details": {
       "registryRecordId": "001t000000WmVHCAA3",
       "businessTypeCode": "Stock",
@@ -179,8 +179,8 @@
     "source": "Oregon Secretary of State via data.oregon.gov (Active Businesses)",
     "sourceUrl": "https://data.oregon.gov/resource/tckn-sxa6.json?registry_number=149629495",
     "mode": "opendata",
-    "dataFreshness": "2026-12-01T15:50:54.000Z",
-    "checkedAt": "2026-12-08T01:49:13.016Z",
+    "dataFreshness": "2026-12-08T16:07:28.000Z",
+    "checkedAt": "2026-12-08T23:27:38.088Z",
     "details": {
       "jurisdiction": "DE",
       "entityTypeCode": "FLLC"
@@ -224,8 +224,8 @@
     "source": "DC Department of Licensing and Consumer Protection via Open Data DC (Corporate Registration)",
     "sourceUrl": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/FeatureServer/0/query?outFields=*&returnGeometry=false&f=json&where=FILE_NUMBER%3D'932195'",
     "mode": "opendata",
-    "dataFreshness": "2026-12-07T12:47:59.000Z",
-    "checkedAt": "2026-12-08T01:49:13.016Z",
+    "dataFreshness": "2026-12-08T12:48:15.000Z",
+    "checkedAt": "2026-12-08T23:27:38.088Z",
     "details": {
       "locale": "Foreign",
       "businessAddress": "7750 Wisconsin Avenue, Bethesda, MD 20814",
@@ -260,6 +260,6 @@
       "label": null
     },
     "charged": false,
-    "checkedAt": "2026-12-08T01:49:13.016Z"
+    "checkedAt": "2026-12-08T23:27:38.088Z"
   }
 ]
