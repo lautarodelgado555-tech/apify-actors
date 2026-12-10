@@ -1,71 +1,92 @@
 [
   {
-    "channel": "contest",
-    "channelTitle": "Telegram Contests",
-    "channelSubscribers": 295000,
-    "messageId": 463,
-    "url": "https://t.me/contest/463",
-    "date": "2026-11-11T20:52:39.000Z",
-    "text": "💲2️⃣0️⃣0️⃣🔣0️⃣0️⃣0️⃣\n(Two hundred thousand dollars) for content creators.\n\nThe Boss approved a new series of contests for content creators. Details later this month.",
-    "views": 92500,
-    "reactions": [],
-    "reactionsTotal": 0,
-    "forwardedFrom": null,
-    "replyTo": null,
-    "author": null,
-    "viaBot": null,
-    "isService": false,
-    "edited": false,
-    "linkPreview": {
-      "url": "https://t.me/durov",
-      "siteName": "Telegram",
-      "title": "Pavel Durov",
-      "description": "Founder/CEO/Owner of Telegram.\n\nFounder of TON/Gram.\n\nHalf-part troll.",
-      "imageUrl": "https://cdn4.telesco.pe/file/ZTex-PQLluMgStMCwMe_LL137K4_ek1qyB4IqTEqcjgsc-iUKPFLHy4gvV32UPwdq8ikNWvoe0DY6G4dzv-yItA9BzlAktIiAnZz-gqpzWvAVHC59v8GFM0KbBJ4agzWmAVK5zDy-ycfbYuXyhlLuJBi0hOn9HPzlBmrigujLX0M6gWJfzFI3TNCgA7GSvqTUPxsZhnI5_ICORrJFc5pKqmiXEOYrmCRlmdlDmzRhnRGqyHtpeM76IYjcJjHSRYBoY3lRwDEOn9kjZKyHguiYjvE9zDGrGICqRnSVeNrXfsrKSEOYoiw6j6msCE9mD_n56x9nZb5ytuGYFw37e2oQQ.jpg"
-    },
-    "media": [],
-    "mediaTypes": [],
-    "poll": null,
-    "html": "💲2️⃣0️⃣0️⃣🔣0️⃣0️⃣0️⃣ <br><i>(Two hundred thousand dollars)</i> for content creators.<br><br><a href=\"http://t.me/durov\">The Boss</a> approved a <b>new series</b> of contests for <b>content creators</b>. Details later <b>this month</b>.",
-    "links": [
-      "http://t.me/durov"
-    ],
-    "mentions": [],
-    "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.206Z"
-  },
-  {
     "channel": "durov",
     "channelTitle": "Pavel Durov",
-    "channelSubscribers": 9770000,
-    "messageId": 583,
-    "url": "https://t.me/durov/583",
-    "date": "2026-12-08T15:54:31.000Z",
-    "text": "Locked out of your Telegram account?\n\nWe’ve set up a recovery page to help you get back in:\n\nhttps://telegram.org/restore\n\nMy DMs can finally retire from account recovery. 😌",
-    "views": 516000,
+    "channelSubscribers": 9750000,
+    "messageId": 584,
+    "url": "https://t.me/durov/584",
+    "date": "2026-12-09T19:30:05.000Z",
+    "text": "AI lets you build an app in minutes.\nBut Apple can still take months to approve it.\nThat review process won't survive the AI age.\n\nOn Telegram, you can launch and update Mini Apps instantly.\nUsers don't need to sign up. Monetization and viral mechanics are already built in.",
+    "views": 393000,
     "reactions": [
       {
         "emoji": "⭐",
-        "count": 2570,
+        "count": 5470,
         "paid": true
       },
       {
         "emoji": null,
-        "count": 14000,
+        "count": 10100,
         "customEmojiId": "5334575279731909928"
       },
       {
         "emoji": null,
-        "count": 5450,
+        "count": 4550,
         "customEmojiId": "5399847211989246390"
       },
       {
         "emoji": null,
-        "count": 4280,
+        "count": 3260,
         "customEmojiId": "5373223594484587136"
       }
     ],
-    "reactionsTotal": 26300,
+    "reactionsTotal": 23380,
+    "forwardedFrom": null,
+    "replyTo": null,
+    "author": "Pavel Durov",
+    "viaBot": null,
+    "isService": false,
+    "edited": true,
+    "linkPreview": null,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/fDcWzFsk67nvdUAMxIdWnAPbF3mROpDfIJDzyqB09_83RuCWbcANqM7ch0iD-KLmGpfUByeg0yxrU_WzGV3i2rFh3oiAuAp-E-S3bRrJ5NP6iGp8KAdR8ANlfmn8ZZax3doIdjTovtCHWgf8kBGBLxJslsX7Waz5eQBSOqjzaK6ms-TNutYSly5BdmjqvQqyUS84LHA2XDdrLuF3e9wNTzrLpDguoOIu755Jx1XTZF6_VEHN6AgD9UKbqUMxzSS9kDqkguI2ogWLgbpKmkUPubJLWb684utqcMbrd1Q8ehQGBS30gn9MOMIqjcLrLf_KxA21FLw3gvLanUPzfowLkg.jpg",
+        "messageUrl": "https://t.me/durov/584"
+      }
+    ],
+    "mediaTypes": [
+      "photo"
+    ],
+    "poll": null,
+    "html": "AI lets you build an app in minutes.<br>But Apple can still take months to approve it.<br>That review process won't survive the AI age.<br><br>On Telegram, you can launch and update Mini Apps instantly.<br>Users don't need to sign up. Monetization and viral mechanics are already built in.",
+    "links": [],
+    "mentions": [],
+    "hashtags": [],
+    "scrapedAt": "2026-12-10T01:46:01.633Z"
+  },
+  {
+    "channel": "durov",
+    "channelTitle": "Pavel Durov",
+    "channelSubscribers": 9750000,
+    "messageId": 583,
+    "url": "https://t.me/durov/583",
+    "date": "2026-12-08T15:54:31.000Z",
+    "text": "Locked out of your Telegram account?\n\nWe’ve set up a recovery page to help you get back in:\n\nhttps://telegram.org/restore\n\nMy DMs can finally retire from account recovery. 😌",
+    "views": 879000,
+    "reactions": [
+      {
+        "emoji": "⭐",
+        "count": 2870,
+        "paid": true
+      },
+      {
+        "emoji": null,
+        "count": 19500,
+        "customEmojiId": "5334575279731909928"
+      },
+      {
+        "emoji": null,
+        "count": 7240,
+        "customEmojiId": "5399847211989246390"
+      },
+      {
+        "emoji": null,
+        "count": 5660,
+        "customEmojiId": "5373223594484587136"
+      }
+    ],
+    "reactionsTotal": 35270,
     "forwardedFrom": null,
     "replyTo": null,
     "author": "Pavel Durov",
@@ -88,17 +109,17 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.263Z"
+    "scrapedAt": "2026-12-10T01:46:01.640Z"
   },
   {
     "channel": "contest",
     "channelTitle": "Telegram Contests",
     "channelSubscribers": 295000,
-    "messageId": 462,
-    "url": "https://t.me/contest/462",
-    "date": "2026-09-06T13:41:41.000Z",
-    "text": null,
-    "views": 241000,
+    "messageId": 463,
+    "url": "https://t.me/contest/463",
+    "date": "2026-11-11T20:52:39.000Z",
+    "text": "💲2️⃣0️⃣0️⃣🔣0️⃣0️⃣0️⃣\n(Two hundred thousand dollars) for content creators.\n\nThe Boss approved a new series of contests for content creators. Details later this month.",
+    "views": 93800,
     "reactions": [],
     "reactionsTotal": 0,
     "forwardedFrom": null,
@@ -107,48 +128,56 @@
     "viaBot": null,
     "isService": false,
     "edited": false,
-    "linkPreview": null,
+    "linkPreview": {
+      "url": "https://t.me/durov",
+      "siteName": "Telegram",
+      "title": "Pavel Durov",
+      "description": "Founder/CEO/Owner of Telegram.\n\nFounder of TON/Gram.\n\nHalf-part troll.",
+      "imageUrl": "https://cdn4.telesco.pe/file/h899UfRA4kg3QNg_9P1hRg8M7NmdgqxCZiqLV0McWgfvhk0ec4u_vOu_9CiJLtrcctObWmzuXj71qlXvZ_8Zs1BPEa6u5B0zXZhgtEbRfFMsT64vNA44S7__Dt3s4-d2-Rk-P4bqbWkKpcHl5zOfq_-OfWc5AsJaj_btzhU9s-J5EXS4OZS6bFfYFdzRSbqOmpBzZy8D5BpSER0ZNbKzEU6ztMHxhGPxSpxqn52Tcq3e4Ev3C4Nqev0XHyoMFwuXoMHnOcN3oxEeEG3mwlBdemyU_2B7HJRj1DzOHOmUstjiMb9_5e7C5_D6BbaSrNoC9wr1UTRnXAbshsZA54hGCg.jpg"
+    },
     "media": [],
     "mediaTypes": [],
     "poll": null,
-    "html": null,
-    "links": [],
+    "html": "💲2️⃣0️⃣0️⃣🔣0️⃣0️⃣0️⃣ <br><i>(Two hundred thousand dollars)</i> for content creators.<br><br><a href=\"http://t.me/durov\">The Boss</a> approved a <b>new series</b> of contests for <b>content creators</b>. Details later <b>this month</b>.",
+    "links": [
+      "http://t.me/durov"
+    ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.267Z"
+    "scrapedAt": "2026-12-10T01:46:01.749Z"
   },
   {
     "channel": "durov",
     "channelTitle": "Pavel Durov",
-    "channelSubscribers": 9770000,
+    "channelSubscribers": 9750000,
     "messageId": 582,
     "url": "https://t.me/durov/582",
     "date": "2026-12-07T16:49:16.000Z",
     "text": "🎅🏼 Believing in the “independent press\" is like believing in Santa: someone else is paying, and the magic lasts only until you ask who pays.\n\nSanta’s still better than the \"independent press\":\n\n🤡 Only fools you once a year\n🆓 Doesn’t charge for his bullshit\n🎁 Delivers",
-    "views": 821000,
+    "views": 1010000,
     "reactions": [
       {
         "emoji": "⭐",
-        "count": 2820,
+        "count": 2830,
         "paid": true
       },
       {
         "emoji": null,
-        "count": 13700,
+        "count": 14800,
         "customEmojiId": "5399847211989246390"
       },
       {
         "emoji": null,
-        "count": 4680,
+        "count": 5070,
         "customEmojiId": "5373223594484587136"
       },
       {
         "emoji": null,
-        "count": 4100,
+        "count": 4400,
         "customEmojiId": "5334575279731909928"
       }
     ],
-    "reactionsTotal": 25300,
+    "reactionsTotal": 27100,
     "forwardedFrom": null,
     "replyTo": null,
     "author": "Pavel Durov",
@@ -171,17 +200,17 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.268Z"
+    "scrapedAt": "2026-12-10T01:46:01.755Z"
   },
   {
     "channel": "contest",
     "channelTitle": "Telegram Contests",
     "channelSubscribers": 295000,
-    "messageId": 461,
-    "url": "https://t.me/contest/461",
-    "date": "2026-08-31T19:08:23.000Z",
-    "text": "🏆 Digital Freedom Contest: Results\n\n🍆 Our judges have completed their evaluation and are pleased to confirm that the entire prize pool of $200,000 has been distributed.\n\n🫠 With several hundred winners, we are now completing the technical formalities and will update you in this channel and on contest.com within the next few days.\n\n💸 Stay tuned for updates, and congratulations to all the winners.",
-    "views": 197000,
+    "messageId": 462,
+    "url": "https://t.me/contest/462",
+    "date": "2026-09-06T13:41:41.000Z",
+    "text": null,
+    "views": 242000,
     "reactions": [],
     "reactionsTotal": 0,
     "forwardedFrom": null,
@@ -194,46 +223,44 @@
     "media": [],
     "mediaTypes": [],
     "poll": null,
-    "html": "🏆 <b>Digital Freedom Contest: Results</b><br><br>🍆 Our judges have completed their evaluation and are pleased to confirm that the <b>entire prize pool of $200,000</b> has been distributed.<br><br>🫠 With <b>several hundred winners</b>, we are now completing the technical formalities and will update you in this channel and on <a href=\"http://contest.com/\">contest.com</a> <b>within the next few days</b>.<br><br>💸 Stay tuned for updates, and congratulations to all the winners.",
-    "links": [
-      "http://contest.com/"
-    ],
+    "html": null,
+    "links": [],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.269Z"
+    "scrapedAt": "2026-12-10T01:46:01.755Z"
   },
   {
     "channel": "durov",
     "channelTitle": "Pavel Durov",
-    "channelSubscribers": 9770000,
+    "channelSubscribers": 9750000,
     "messageId": 581,
     "url": "https://t.me/durov/581",
     "date": "2026-12-07T13:34:44.000Z",
     "text": "The \"RCE\" was an FFmpeg bug, fixed this summer in 8.1.2.\n\nTelegram iOS/Android moved to it months ago, so updated apps are safe.\n\nMost apps that play audio or video use FFmpeg (Instagram, TikTok, WA etc) — so the issue wasn't Telegram-specific.\n\nKeep calm — and keep your apps updated 😌",
-    "views": 900000,
+    "views": 1050000,
     "reactions": [
       {
         "emoji": "⭐",
-        "count": 2330,
+        "count": 2340,
         "paid": true
       },
       {
         "emoji": null,
-        "count": 11700,
+        "count": 12300,
         "customEmojiId": "5399847211989246390"
       },
       {
         "emoji": null,
-        "count": 4080,
+        "count": 4280,
         "customEmojiId": "5373223594484587136"
       },
       {
         "emoji": null,
-        "count": 3260,
+        "count": 3420,
         "customEmojiId": "5334575279731909928"
       }
     ],
-    "reactionsTotal": 21370,
+    "reactionsTotal": 22340,
     "forwardedFrom": null,
     "replyTo": null,
     "author": "Pavel Durov",
@@ -256,7 +283,84 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.269Z"
+    "scrapedAt": "2026-12-10T01:46:01.756Z"
+  },
+  {
+    "channel": "contest",
+    "channelTitle": "Telegram Contests",
+    "channelSubscribers": 295000,
+    "messageId": 461,
+    "url": "https://t.me/contest/461",
+    "date": "2026-08-31T19:08:23.000Z",
+    "text": "🏆 Digital Freedom Contest: Results\n\n🍆 Our judges have completed their evaluation and are pleased to confirm that the entire prize pool of $200,000 has been distributed.\n\n🫠 With several hundred winners, we are now completing the technical formalities and will update you in this channel and on contest.com within the next few days.\n\n💸 Stay tuned for updates, and congratulations to all the winners.",
+    "views": 198000,
+    "reactions": [],
+    "reactionsTotal": 0,
+    "forwardedFrom": null,
+    "replyTo": null,
+    "author": null,
+    "viaBot": null,
+    "isService": false,
+    "edited": false,
+    "linkPreview": null,
+    "media": [],
+    "mediaTypes": [],
+    "poll": null,
+    "html": "🏆 <b>Digital Freedom Contest: Results</b><br><br>🍆 Our judges have completed their evaluation and are pleased to confirm that the <b>entire prize pool of $200,000</b> has been distributed.<br><br>🫠 With <b>several hundred winners</b>, we are now completing the technical formalities and will update you in this channel and on <a href=\"http://contest.com/\">contest.com</a> <b>within the next few days</b>.<br><br>💸 Stay tuned for updates, and congratulations to all the winners.",
+    "links": [
+      "http://contest.com/"
+    ],
+    "mentions": [],
+    "hashtags": [],
+    "scrapedAt": "2026-12-10T01:46:01.757Z"
+  },
+  {
+    "channel": "durov",
+    "channelTitle": "Pavel Durov",
+    "channelSubscribers": 9750000,
+    "messageId": 580,
+    "url": "https://t.me/durov/580",
+    "date": "2026-12-01T19:16:53.000Z",
+    "text": "Speed gains across Telegram apps in the last 7 weeks:\n\n💬 Chat updates — 5× faster\n🚀 Video downloads — 4× faster\n👥 Opening groups — 8× faster\n📞 Call connection — 3× faster\n⚡️ File uploads — 3× faster\n\nThe fastest messaging app got faster.\nOur loading spinner is job-hunting 🥲",
+    "views": 1920000,
+    "reactions": [
+      {
+        "emoji": "⭐",
+        "count": 7330,
+        "paid": true
+      },
+      {
+        "emoji": null,
+        "count": 42000,
+        "customEmojiId": "5334575279731909928"
+      },
+      {
+        "emoji": null,
+        "count": 16000,
+        "customEmojiId": "5399847211989246390"
+      },
+      {
+        "emoji": null,
+        "count": 11700,
+        "customEmojiId": "5373223594484587136"
+      }
+    ],
+    "reactionsTotal": 77030,
+    "forwardedFrom": null,
+    "replyTo": null,
+    "author": "Pavel Durov",
+    "viaBot": null,
+    "isService": false,
+    "edited": true,
+    "linkPreview": null,
+    "media": [],
+    "mediaTypes": [],
+    "poll": null,
+    "html": "Speed gains across Telegram apps in the last <b>7 weeks</b>:<br><br>💬 Chat updates — <b>5×</b> faster<br>🚀 Video downloads — <b>4×</b> faster<br>👥 Opening groups — <b>8×</b> faster<br>📞 Call connection — <b>3×</b> faster<br>⚡️ File uploads — <b>3× </b>faster<br><br>The fastest messaging app got faster.<br>Our loading spinner is job-hunting 🥲",
+    "links": [],
+    "mentions": [],
+    "hashtags": [],
+    "scrapedAt": "2026-12-10T01:46:01.758Z"
   },
   {
     "channel": "contest",
@@ -322,55 +426,7 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.270Z"
-  },
-  {
-    "channel": "durov",
-    "channelTitle": "Pavel Durov",
-    "channelSubscribers": 9770000,
-    "messageId": 580,
-    "url": "https://t.me/durov/580",
-    "date": "2026-12-01T19:16:53.000Z",
-    "text": "Speed gains across Telegram apps in the last 7 weeks:\n\n💬 Chat updates — 5× faster\n🚀 Video downloads — 4× faster\n👥 Opening groups — 8× faster\n📞 Call connection — 3× faster\n⚡️ File uploads — 3× faster\n\nThe fastest messaging app got faster.\nOur loading spinner is job-hunting 🥲",
-    "views": 1810000,
-    "reactions": [
-      {
-        "emoji": "⭐",
-        "count": 7320,
-        "paid": true
-      },
-      {
-        "emoji": null,
-        "count": 41500,
-        "customEmojiId": "5334575279731909928"
-      },
-      {
-        "emoji": null,
-        "count": 15800,
-        "customEmojiId": "5399847211989246390"
-      },
-      {
-        "emoji": null,
-        "count": 11600,
-        "customEmojiId": "5373223594484587136"
-      }
-    ],
-    "reactionsTotal": 76220,
-    "forwardedFrom": null,
-    "replyTo": null,
-    "author": "Pavel Durov",
-    "viaBot": null,
-    "isService": false,
-    "edited": true,
-    "linkPreview": null,
-    "media": [],
-    "mediaTypes": [],
-    "poll": null,
-    "html": "Speed gains across Telegram apps in the last <b>7 weeks</b>:<br><br>💬 Chat updates — <b>5×</b> faster<br>🚀 Video downloads — <b>4×</b> faster<br>👥 Opening groups — <b>8×</b> faster<br>📞 Call connection — <b>3×</b> faster<br>⚡️ File uploads — <b>3× </b>faster<br><br>The fastest messaging app got faster.<br>Our loading spinner is job-hunting 🥲",
-    "links": [],
-    "mentions": [],
-    "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.270Z"
+    "scrapedAt": "2026-12-10T01:46:01.759Z"
   },
   {
     "channel": "contest",
@@ -402,62 +458,6 @@
       "@username"
     ],
     "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.271Z"
-  },
-  {
-    "channel": "durov",
-    "channelTitle": "Pavel Durov",
-    "channelSubscribers": 9770000,
-    "messageId": 579,
-    "url": "https://t.me/durov/579",
-    "date": "2026-11-30T21:53:05.000Z",
-    "text": "Everyone I know in Spain is celebrating. Sánchez lost.\n\nHe tried to weaponize investigations.\nNow he may get one of his own.\n\nMacron and his clique are next in 2027.\n\nThis is the kind of European integration I support 🫶",
-    "views": 1870000,
-    "reactions": [
-      {
-        "emoji": "⭐",
-        "count": 5300,
-        "paid": true
-      },
-      {
-        "emoji": null,
-        "count": 27200,
-        "customEmojiId": "5399847211989246390"
-      },
-      {
-        "emoji": null,
-        "count": 7630,
-        "customEmojiId": "5373223594484587136"
-      },
-      {
-        "emoji": null,
-        "count": 6190,
-        "customEmojiId": "5334575279731909928"
-      }
-    ],
-    "reactionsTotal": 46320,
-    "forwardedFrom": null,
-    "replyTo": null,
-    "author": "Pavel Durov",
-    "viaBot": null,
-    "isService": false,
-    "edited": false,
-    "linkPreview": {
-      "url": "https://t.me/durov/578",
-      "siteName": "Telegram",
-      "title": "Pavel Durov",
-      "description": "🇪🇸 In February, we warned users in Spain about Sánchez’s attacks on digital freedom.\n\nNow his regulator is “investigating” Telegram — claiming our warning may have violated GDPR.\n\nIf the goal was silence, expect disappointment.\n\nGDPR protects privacy. Not…",
-      "imageUrl": null
-    },
-    "media": [],
-    "mediaTypes": [],
-    "poll": null,
-    "html": "Everyone I know in Spain is celebrating. Sánchez lost.<br><br>He tried to <a href=\"https://t.me/durov/578\">weaponize</a> investigations.<br>Now he may get one of his own.<br><br>Macron and his clique are next in 2027.<br><br>This is the kind of European integration I support 🫶",
-    "links": [
-      "https://t.me/durov/578"
-    ],
-    "mentions": [],
-    "hashtags": [],
-    "scrapedAt": "2026-12-08T22:38:49.272Z"
+    "scrapedAt": "2026-12-10T01:46:01.762Z"
   }
 ]
