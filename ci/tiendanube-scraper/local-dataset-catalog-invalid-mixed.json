@@ -54,7 +54,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": null,
-    "scrapedAt": "2026-12-10T01:44:50.712Z"
+    "scrapedAt": "2026-12-11T04:45:31.387Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilo-de-lana-50-gramos/",
@@ -83,7 +83,7 @@
     },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 2,
+    "stockTotal": 42,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 6,
@@ -94,7 +94,7 @@
         "price": 30,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
+        "stock": 12,
         "available": true,
         "attributes": {
           "Tipo de Hilo": "2-3 mm crudo"
@@ -107,8 +107,8 @@
         "price": 30,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 10,
+        "available": true,
         "attributes": {
           "Tipo de Hilo": "2-3 mm gris"
         },
@@ -120,8 +120,8 @@
         "price": 30,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 10,
+        "available": true,
         "attributes": {
           "Tipo de Hilo": "2-3 mm café"
         },
@@ -133,8 +133,8 @@
         "price": 35,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 10,
+        "available": true,
         "attributes": {
           "Tipo de Hilo": "1 mm hilo torcido"
         },
@@ -187,6 +187,6 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": null,
-    "scrapedAt": "2026-12-10T01:44:50.800Z"
+    "scrapedAt": "2026-12-11T04:45:31.580Z"
   }
 ]

@@ -1,178 +1,5 @@
 [
   {
-    "url": "https://peek-store.com/productos/cd-smile-1icsm",
-    "productId": 321284876,
-    "name": "CD SMILE",
-    "brand": null,
-    "description": "CD físico original de SMILE by Charles Ans",
-    "categories": [
-      "By Charles Ans"
-    ],
-    "tags": [],
-    "price": 450,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 450,
-    "priceMax": 450,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 32,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1424173745,
-        "sku": null,
-        "price": 450,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 32,
-        "available": true,
-        "attributes": {},
-        "image": null
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-12-07T21:22:06.000Z",
-    "scrapedAt": "2026-12-10T01:44:54.294Z"
-  },
-  {
-    "url": "https://peek-store.com/productos/cd-cta-1pbh9",
-    "productId": 321285513,
-    "name": "CD CTA",
-    "brand": null,
-    "description": "CD físico original de CTA by Charles Ans",
-    "categories": [
-      "By Charles Ans"
-    ],
-    "tags": [],
-    "price": 350,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 350,
-    "priceMax": 450,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 14,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 2,
-    "variants": [
-      {
-        "id": 1424180496,
-        "sku": null,
-        "price": 450,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Con o Sin Firma": "Con Firma"
-        },
-        "image": null
-      },
-      {
-        "id": 1424180502,
-        "sku": null,
-        "price": 350,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 14,
-        "available": true,
-        "attributes": {
-          "Con o Sin Firma": "Sin Firma"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/7-cd-cta-c9281989714ad00b1717698998781656-1024-1024.png"
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/6-cd-cta-5edb99f14cddc58b7517698998631688-1024-1024.png",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/7-cd-cta-c9281989714ad00b1717698998781656-1024-1024.png"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/6-cd-cta-5edb99f14cddc58b7517698998631688-1024-1024.png",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-12-02T01:40:51.000Z",
-    "scrapedAt": "2026-12-10T01:44:54.490Z"
-  },
-  {
-    "url": "https://peek-store.com/productos/libro-d-b-y-o-h",
-    "productId": 321284059,
-    "name": "Libro D.B.Y.O.H.",
-    "brand": null,
-    "description": "Libro escrito por Carlos Segura Ramirez, y arte de Ebeth Roldan Perez. En este libro encontrarás, la letra de cada canción del disco junto con su arte y un texto en el que Carlos te explica su inspiración o pensamientos de cada letra. Incluye carta de agradecimiento firmada con mucho cariño.",
-    "categories": [
-      "By Charles Ans"
-    ],
-    "tags": [],
-    "price": 1300,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 1300,
-    "priceMax": 1300,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 9,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1424167342,
-        "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 9,
-        "available": true,
-        "attributes": {},
-        "image": null
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-13p-m-38abd569bde2f03ca917761375908948-1024-1024.png"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-11-23T20:06:07.000Z",
-    "scrapedAt": "2026-12-10T01:44:54.798Z"
-  },
-  {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilo-de-lana-mexicana-colores/",
     "productId": 70550286,
     "name": "Hilo de lana mexicana",
@@ -199,7 +26,7 @@
     },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 94,
+    "stockTotal": 88,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 93,
@@ -252,7 +79,7 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 9,
+        "stock": 4,
         "available": true,
         "attributes": {
           "Color": "Gris Oxford",
@@ -378,8 +205,8 @@
         "price": 49,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
-        "available": true,
+        "stock": 0,
+        "available": false,
         "attributes": {
           "Color": "Gris claro",
           "formato": "50 gramos"
@@ -1498,8 +1325,8 @@
         "price": 250,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 1,
+        "available": true,
         "attributes": {
           "Color": "Café natural",
           "formato": "500 gramos"
@@ -1558,75 +1385,138 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-06T18:27:49.000Z",
-    "scrapedAt": "2026-12-10T01:44:55.310Z"
+    "scrapedAt": "2026-12-11T04:45:34.809Z"
   },
   {
-    "url": "https://peek-store.com/productos/mystery-baby-ibn43",
-    "productId": 381066462,
-    "name": "Mistery: BABY BOX.",
+    "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilaza-almidonada-en-malla/",
+    "productId": 274976015,
+    "name": "Hilaza almidonada en malla",
     "brand": null,
-    "description": "3 piezas especiales para tu peque , puedes elegir para mayor o menor de 18 meses!",
+    "description": "HIlaza Almidonada 100% algodónHecho en México Por el momento estamos trabajando este material bajo pedido, pregunta por nuestros precios de mayoreo. Esta hilaza es ideal para tapices, escultura, texturas, hojas de macramé, etc., tiene una textura rígida porque está almidonada y la puedes peinar con cualquier peine.Presentaciones:Hilaza Almidonada XL en malla- esta hilaza es un hilo de línea y viene cubierta con una malla que le ayuda a estar completamente peinada (te vas a ahorrar mucho tiempo de trabajo). Las mallas estan tejidas con diferentes hilos de acuerdo a la existencia. El metraje por kilo es variable, es entre 5 y 5.5 metros y es un hilo continuo de acuerdo a tu pedido. El color natural del algodón y del teñido cambia ligeramente entre partidas, ten en cuenta esto para tu pedido. Si tienes alguna duda escríbenos. Cotizaciones de mayoreo arriba de 20 kilos.",
     "categories": [
-      "By Charles Ans",
-      "Peek Kiddos"
+      "Materiales",
+      "Materiales para Macramé"
     ],
     "tags": [],
-    "price": 50,
+    "price": 399,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 50,
-    "priceMax": 50,
+    "priceMin": 350,
+    "priceMax": 399,
     "currency": "MXN",
-    "installments": null,
+    "installments": {
+      "maxInstallments": 1,
+      "maxInterestFreeInstallments": 1,
+      "interestFreeInstallmentValue": null,
+      "processor": null
+    },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 1,
+    "stockTotal": 18,
     "stockUnlimited": false,
     "sku": null,
-    "variantCount": 2,
+    "variantCount": 6,
     "variants": [
       {
-        "id": 1639104160,
+        "id": 1228582630,
         "sku": null,
-        "price": 50,
+        "price": 399,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 3,
+        "available": true,
         "attributes": {
-          "Talla": "+18M"
+          "Color": "negro"
         },
-        "image": null
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp"
       },
       {
-        "id": 1639104161,
+        "id": 1228582631,
         "sku": null,
-        "price": 50,
+        "price": 350,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 12,
+        "available": true,
+        "attributes": {
+          "Color": "crudo"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0629-a97c506df07eeaa52117492594653580-1024-1024.webp"
+      },
+      {
+        "id": 1228582632,
+        "sku": null,
+        "price": 399,
         "compareAtPrice": null,
         "promotionalPrice": null,
         "stock": 1,
         "available": true,
         "attributes": {
-          "Talla": "-18M"
+          "Color": "capuchino"
         },
-        "image": null
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9510-3a03915733f730ca3c17492594990088-1024-1024.webp"
+      },
+      {
+        "id": 1228582634,
+        "sku": null,
+        "price": 399,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "café"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9511-23edd57c2de64755e017492594989863-1024-1024.webp"
+      },
+      {
+        "id": 1228582636,
+        "sku": null,
+        "price": 399,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 2,
+        "available": true,
+        "attributes": {
+          "Color": "gris acero"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-405470aa081a32717017492596168260-1024-1024.webp"
+      },
+      {
+        "id": 1228582639,
+        "sku": null,
+        "price": 399,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "gris azulado"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-2502c225885f66712717492596154527-1024-1024.webp"
       }
     ],
     "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-e4b7f6e3aa2bb2f20417946113239127-1024-1024.jpg"
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0629-a97c506df07eeaa52117492594653580-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9511-23edd57c2de64755e017492594989863-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9510-3a03915733f730ca3c17492594990088-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-405470aa081a32717017492596168260-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-2502c225885f66712717492596154527-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/0e75edc2-760e-4d8f-8721-327ae45a4297-b728744df83f2c5c9d17492602922253-1024-1024.webp"
     ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-e4b7f6e3aa2bb2f20417946113239127-1024-1024.jpg",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
+    "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp",
+    "weightKg": 1.2,
+    "storeName": "Taller Textil Dos Coyotes",
+    "storeDomain": "tallertextildoscoyotes.mitiendanube.com",
     "country": "MX",
-    "language": "es",
+    "language": "es_MX",
     "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-11-14T18:42:12.000Z",
-    "scrapedAt": "2026-12-10T01:44:55.326Z"
+    "engine": "classic",
+    "lastModified": "2026-12-03T17:00:38.000Z",
+    "scrapedAt": "2026-12-11T04:45:35.354Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilazas-200-gr/",
@@ -2022,138 +1912,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-03T17:00:38.000Z",
-    "scrapedAt": "2026-12-10T01:44:55.482Z"
-  },
-  {
-    "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilaza-almidonada-en-malla/",
-    "productId": 274976015,
-    "name": "Hilaza almidonada en malla",
-    "brand": null,
-    "description": "HIlaza Almidonada 100% algodónHecho en México Por el momento estamos trabajando este material bajo pedido, pregunta por nuestros precios de mayoreo. Esta hilaza es ideal para tapices, escultura, texturas, hojas de macramé, etc., tiene una textura rígida porque está almidonada y la puedes peinar con cualquier peine.Presentaciones:Hilaza Almidonada XL en malla- esta hilaza es un hilo de línea y viene cubierta con una malla que le ayuda a estar completamente peinada (te vas a ahorrar mucho tiempo de trabajo). Las mallas estan tejidas con diferentes hilos de acuerdo a la existencia. El metraje por kilo es variable, es entre 5 y 5.5 metros y es un hilo continuo de acuerdo a tu pedido. El color natural del algodón y del teñido cambia ligeramente entre partidas, ten en cuenta esto para tu pedido. Si tienes alguna duda escríbenos. Cotizaciones de mayoreo arriba de 20 kilos.",
-    "categories": [
-      "Materiales",
-      "Materiales para Macramé"
-    ],
-    "tags": [],
-    "price": 350,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 350,
-    "priceMax": 399,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 1,
-      "maxInterestFreeInstallments": 1,
-      "interestFreeInstallmentValue": null,
-      "processor": null
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 10,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 6,
-    "variants": [
-      {
-        "id": 1228582630,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "negro"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp"
-      },
-      {
-        "id": 1228582631,
-        "sku": null,
-        "price": 350,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 6,
-        "available": true,
-        "attributes": {
-          "Color": "crudo"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0629-a97c506df07eeaa52117492594653580-1024-1024.webp"
-      },
-      {
-        "id": 1228582632,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "capuchino"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9510-3a03915733f730ca3c17492594990088-1024-1024.webp"
-      },
-      {
-        "id": 1228582634,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "café"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9511-23edd57c2de64755e017492594989863-1024-1024.webp"
-      },
-      {
-        "id": 1228582636,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 3,
-        "available": true,
-        "attributes": {
-          "Color": "gris acero"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-405470aa081a32717017492596168260-1024-1024.webp"
-      },
-      {
-        "id": 1228582639,
-        "sku": null,
-        "price": 399,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {
-          "Color": "gris azulado"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-2502c225885f66712717492596154527-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0629-a97c506df07eeaa52117492594653580-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9511-23edd57c2de64755e017492594989863-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_9510-3a03915733f730ca3c17492594990088-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-405470aa081a32717017492596168260-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d860e90a-188e-4a59-ab14-37048fde0cb1-2502c225885f66712717492596154527-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/0e75edc2-760e-4d8f-8721-327ae45a4297-b728744df83f2c5c9d17492602922253-1024-1024.webp"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_0630-2a51359c9527c306a817492594389393-1024-1024.webp",
-    "weightKg": 1.2,
-    "storeName": "Taller Textil Dos Coyotes",
-    "storeDomain": "tallertextildoscoyotes.mitiendanube.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-12-03T17:00:38.000Z",
-    "scrapedAt": "2026-12-10T01:44:55.845Z"
+    "scrapedAt": "2026-12-11T04:45:35.639Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilo-de-lana-50-gramos/",
@@ -2182,7 +1941,7 @@
     },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 2,
+    "stockTotal": 42,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 6,
@@ -2193,7 +1952,7 @@
         "price": 30,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
+        "stock": 12,
         "available": true,
         "attributes": {
           "Tipo de Hilo": "2-3 mm crudo"
@@ -2206,8 +1965,8 @@
         "price": 30,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 10,
+        "available": true,
         "attributes": {
           "Tipo de Hilo": "2-3 mm gris"
         },
@@ -2219,8 +1978,8 @@
         "price": 30,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 10,
+        "available": true,
         "attributes": {
           "Tipo de Hilo": "2-3 mm café"
         },
@@ -2232,8 +1991,8 @@
         "price": 35,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
+        "stock": 10,
+        "available": true,
         "attributes": {
           "Tipo de Hilo": "1 mm hilo torcido"
         },
@@ -2286,7 +2045,248 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-29T07:00:15.000Z",
-    "scrapedAt": "2026-12-10T01:44:56.139Z"
+    "scrapedAt": "2026-12-11T04:45:35.727Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/cd-smile-1icsm",
+    "productId": 321284876,
+    "name": "CD SMILE",
+    "brand": null,
+    "description": "CD físico original de SMILE by Charles Ans",
+    "categories": [
+      "By Charles Ans"
+    ],
+    "tags": [],
+    "price": 450,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 450,
+    "priceMax": 450,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 31,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1424173745,
+        "sku": null,
+        "price": 450,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 31,
+        "available": true,
+        "attributes": {},
+        "image": null
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-12-10T08:47:35.000Z",
+    "scrapedAt": "2026-12-11T04:45:36.230Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/cd-cta-1pbh9",
+    "productId": 321285513,
+    "name": "CD CTA",
+    "brand": null,
+    "description": "CD físico original de CTA by Charles Ans",
+    "categories": [
+      "By Charles Ans"
+    ],
+    "tags": [],
+    "price": 350,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 350,
+    "priceMax": 450,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 14,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 2,
+    "variants": [
+      {
+        "id": 1424180496,
+        "sku": null,
+        "price": 450,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Con o Sin Firma": "Con Firma"
+        },
+        "image": null
+      },
+      {
+        "id": 1424180502,
+        "sku": null,
+        "price": 350,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 14,
+        "available": true,
+        "attributes": {
+          "Con o Sin Firma": "Sin Firma"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/7-cd-cta-c9281989714ad00b1717698998781656-1024-1024.png"
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/6-cd-cta-5edb99f14cddc58b7517698998631688-1024-1024.png",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/7-cd-cta-c9281989714ad00b1717698998781656-1024-1024.png"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/6-cd-cta-5edb99f14cddc58b7517698998631688-1024-1024.png",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-12-02T01:40:51.000Z",
+    "scrapedAt": "2026-12-11T04:45:36.522Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/libro-d-b-y-o-h",
+    "productId": 321284059,
+    "name": "Libro D.B.Y.O.H.",
+    "brand": null,
+    "description": "Libro escrito por Carlos Segura Ramirez, y arte de Ebeth Roldan Perez. En este libro encontrarás, la letra de cada canción del disco junto con su arte y un texto en el que Carlos te explica su inspiración o pensamientos de cada letra. Incluye carta de agradecimiento firmada con mucho cariño.",
+    "categories": [
+      "By Charles Ans"
+    ],
+    "tags": [],
+    "price": 1300,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 1300,
+    "priceMax": 1300,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 9,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1424167342,
+        "sku": null,
+        "price": 1300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 9,
+        "available": true,
+        "attributes": {},
+        "image": null
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-13p-m-38abd569bde2f03ca917761375908948-1024-1024.png"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-11-23T20:06:07.000Z",
+    "scrapedAt": "2026-12-11T04:45:36.910Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/mystery-baby-ibn43",
+    "productId": 381066462,
+    "name": "Mistery: BABY BOX.",
+    "brand": null,
+    "description": "3 piezas especiales para tu peque , puedes elegir para mayor o menor de 18 meses!",
+    "categories": [
+      "By Charles Ans",
+      "Peek Kiddos"
+    ],
+    "tags": [],
+    "price": 50,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 50,
+    "priceMax": 50,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "OutOfStock",
+    "inStock": false,
+    "stockTotal": 0,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 2,
+    "variants": [
+      {
+        "id": 1639104160,
+        "sku": null,
+        "price": 50,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Talla": "+18M"
+        },
+        "image": null
+      },
+      {
+        "id": 1639104161,
+        "sku": null,
+        "price": 50,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Talla": "-18M"
+        },
+        "image": null
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-e4b7f6e3aa2bb2f20417946113239127-1024-1024.jpg"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-e4b7f6e3aa2bb2f20417946113239127-1024-1024.jpg",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-12-10T08:47:35.000Z",
+    "scrapedAt": "2026-12-11T04:45:37.118Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lana-mexicana-en-crudo/",
@@ -2326,7 +2326,7 @@
         "price": 250,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 3,
+        "stock": 4,
         "available": true,
         "attributes": {
           "Tipo de Hilo": "Crudo 2-3 mm"
@@ -2352,7 +2352,7 @@
         "price": 350,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
+        "stock": 1,
         "available": true,
         "attributes": {
           "Tipo de Hilo": "Negra 2-3 mm"
@@ -2409,77 +2409,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-22T22:59:53.000Z",
-    "scrapedAt": "2026-12-10T01:44:57.258Z"
-  },
-  {
-    "url": "https://peek-store.com/productos/tisha-bendiceme",
-    "productId": 321284040,
-    "name": "Tisha Bendíceme",
-    "brand": null,
-    "description": "Icónica canción de Charles Ans ft Juaninacka perteneciente a su disco LADO A. Esta pieza fue creada para el rodaje del videoclip oficial y la trajimos disponible a la tienda para ustedes.",
-    "categories": [
-      "By Charles Ans"
-    ],
-    "tags": [],
-    "price": 600,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 600,
-    "priceMax": 600,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "OutOfStock",
-    "inStock": false,
-    "stockTotal": 0,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 2,
-    "variants": [
-      {
-        "id": 1424187492,
-        "sku": null,
-        "price": 600,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "NEGRA"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg"
-      },
-      {
-        "id": 1424187508,
-        "sku": null,
-        "price": 600,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Color": "BLANCA"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-e327aa60b3534b013b17699004897472-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-11-14T17:05:01.000Z",
-    "scrapedAt": "2026-12-10T01:44:57.356Z"
+    "scrapedAt": "2026-12-11T04:45:37.844Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/taller-de-tejido-de-frazadas-xl/",
@@ -2719,7 +2649,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:45:15.000Z",
-    "scrapedAt": "2026-12-10T01:44:57.575Z"
+    "scrapedAt": "2026-12-11T04:45:38.109Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-trio-1kg8e",
@@ -2840,6 +2770,76 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-11-14T18:00:09.000Z",
-    "scrapedAt": "2026-12-10T01:44:57.599Z"
+    "scrapedAt": "2026-12-11T04:45:38.286Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/tisha-bendiceme",
+    "productId": 321284040,
+    "name": "Tisha Bendíceme",
+    "brand": null,
+    "description": "Icónica canción de Charles Ans ft Juaninacka perteneciente a su disco LADO A. Esta pieza fue creada para el rodaje del videoclip oficial y la trajimos disponible a la tienda para ustedes.",
+    "categories": [
+      "By Charles Ans"
+    ],
+    "tags": [],
+    "price": 600,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 600,
+    "priceMax": 600,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "OutOfStock",
+    "inStock": false,
+    "stockTotal": 0,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 2,
+    "variants": [
+      {
+        "id": 1424187492,
+        "sku": null,
+        "price": 600,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "NEGRA"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg"
+      },
+      {
+        "id": 1424187508,
+        "sku": null,
+        "price": 600,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "BLANCA"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-e327aa60b3534b013b17699004897472-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-11-14T17:05:01.000Z",
+    "scrapedAt": "2026-12-11T04:45:38.448Z"
   }
 ]
