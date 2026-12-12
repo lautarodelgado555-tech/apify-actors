@@ -1,55 +1,60 @@
 [
   {
-    "channel": "telegram",
-    "channelTitle": "Telegram News",
-    "channelSubscribers": 8970000,
-    "messageId": 460,
-    "url": "https://t.me/telegram/460",
-    "date": "2026-08-26T19:12:34.000Z",
-    "text": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog:\nhttps://telegram.org/blog/welcome-messages-buttons-TG-13\n\nAugust Features\n1 • 2 • 3 • 4 • 5 • More",
-    "views": 3130000,
-    "reactions": [],
-    "reactionsTotal": 0,
-    "forwardedFrom": null,
-    "replyTo": null,
-    "author": null,
-    "viaBot": null,
-    "isService": false,
-    "edited": false,
-    "linkPreview": {
-      "url": "https://telegram.org/blog/welcome-messages-buttons-TG-13",
-      "siteName": "Telegram",
-      "title": "Welcome Messages, Buttons in Messages and Signed Gifts",
-      "description": "Introducing Welcome Messages to greet new members of groups or channels, Buttons in Messages to make any text interactive, Inline Documents in Messages and much more.",
-      "imageUrl": "https://cdn4.telesco.pe/file/GTiVOnxP9Wp2qNAZPkMeiH7GZugbFcbKbUZFOt_mhSUZU1G2_6MN6VkaTw8aOKDnrE0H7gJ6q7PgjVBjqzDLnNmyV8_qXMeRza1gJxf6X4UYVaY5_ZFPsaX-MGdbwgtaSeGPH30h4s5cug_9tPV-pBLutR1_3_q9auvEZBOqEFLR_AXQBIDVKy4QyQLL803Qxk4HgFmwUenrBK9BOfdYVytr5-seFwwx6df7HM4CSz_ebhSTumoiPeJaWt3fMDQR4fGzYdnmxBMG8oewlSV4wd8SgHmFlw35Zh_Jrw2w9HLnxt9EEXvYuIoRy8EHCJOdUaIxmzM-zJA18ipnm8Br-g.jpg"
-    },
-    "media": [],
-    "mediaTypes": [],
-    "poll": null,
-    "html": "For all the info from today's update and a look back at <b>13 years of Telegram features</b> — check out our blog:<br><a href=\"https://telegram.org/blog/welcome-messages-buttons-TG-13\">https://telegram.org/blog/welcome-messages-buttons-TG-13</a><br><br>August Features<br><a href=\"https://t.me/telegram/455\">1</a> •&nbsp;<a href=\"https://t.me/telegram/456\">2</a> •&nbsp;<a href=\"https://t.me/telegram/457\">3</a> •&nbsp;<a href=\"https://t.me/telegram/458\">4</a> •&nbsp;<a href=\"https://t.me/telegram/459\">5</a> •&nbsp;<b>More</b>",
-    "links": [
-      "https://telegram.org/blog/welcome-messages-buttons-TG-13",
-      "https://t.me/telegram/455",
-      "https://t.me/telegram/456",
-      "https://t.me/telegram/457",
-      "https://t.me/telegram/458",
-      "https://t.me/telegram/459"
+    "channel": "tginfo",
+    "channelTitle": "Telegram Info",
+    "channelSubscribers": 86000,
+    "messageId": 4467,
+    "url": "https://t.me/tginfo/4467",
+    "date": "2026-12-11T11:50:59.000Z",
+    "text": "Приём платежей для онлайн-проектов: что предлагает platega.io\n\nЕсли вы запустили Telegram-бота, сайт или онлайн-сервис, для монетизации нужно настроить приём оплаты. В platega.io можно принимать платежи в боте, на сайте или по ссылке.\n\nЗа последнее время сервис заметно вырос: им пользуются уже более 11 500 проектов.\n\nВ platega.io через единый личный кабинет доступны:\n • оплата банковскими картами и через СБП;\n • приём криптовалюты;\n • рекуррентные платежи (автосписания по подписке).\n\nИз последних обновлений сервиса:\n • подключён Alipay для иностранных и российских пользователей;\n • вывод на банковский счёт по номеру телефона через СБП;\n • бот уведомлений о выводах, сбоях и входах в аккаунт.\n\nПодключить сервис к проекту можно через готовые конструкторы для сайтов и ботов или напрямую по API. При наличии оборота комиссия снижается индивидуально.\n\nПодробнее о сервисе и тарифах: platega.io\n\n#промо",
+    "views": 8050,
+    "reactions": [
+      {
+        "emoji": "🤡",
+        "count": 81
+      },
+      {
+        "emoji": "👍",
+        "count": 47
+      },
+      {
+        "emoji": "🎉",
+        "count": 34
+      },
+      {
+        "emoji": "👎",
+        "count": 26
+      },
+      {
+        "emoji": "👏",
+        "count": 25
+      },
+      {
+        "emoji": "🤬",
+        "count": 5
+      },
+      {
+        "emoji": "😱",
+        "count": 4
+      },
+      {
+        "emoji": "😍",
+        "count": 4
+      },
+      {
+        "emoji": "🆒",
+        "count": 4
+      },
+      {
+        "emoji": "🍾",
+        "count": 2
+      },
+      {
+        "emoji": "🥰",
+        "count": 1
+      }
     ],
-    "mentions": [],
-    "hashtags": [],
-    "scrapedAt": "2026-12-11T04:47:08.449Z"
-  },
-  {
-    "channel": "telegram",
-    "channelTitle": "Telegram News",
-    "channelSubscribers": 8970000,
-    "messageId": 458,
-    "url": "https://t.me/telegram/458",
-    "date": "2026-08-26T19:12:04.000Z",
-    "text": "Placeholders for App Updates. If a user with an outdated app encounters a new feature, they can now instantly tap to download the latest update.\n\nAugust Features\n1 • 2 • 3 • 4 • 5 • More",
-    "views": 1690000,
-    "reactions": [],
-    "reactionsTotal": 0,
+    "reactionsTotal": 233,
     "forwardedFrom": null,
     "replyTo": null,
     "author": null,
@@ -60,82 +65,80 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn1.telesco.pe/file/dEKhn2OutPh2nKheeijqgVUmncCgNIJThzJ-f7Uz4poNeOBVo5bfaB1FLu8nhotSGzZc3axIykR5QfiSrDIakxbr9GhuetJPwiRvUPAww5w1fK7tdPmyUvAf4QTQz0JRE5sS8UMHBdzEajZ-d-wyFugQivxR9YckKPpWwgKIXLY5Ln7EtcCNleLmQ4Gmw1QsSiaIesn62TuntGVJM2oXPW-KJQtmd27oJjbPYTw_OJr16zxn1MwSFJIfrFUwdM-0mo8FM4tVyquGR-_tEmcZ_GwxvF8X7vEBDOc8fGwWRWeEMBB1FvykItdx83fvbvMWXqToxsBRh8Pr6oFt13HOkQ.jpg",
-        "messageUrl": "https://t.me/telegram/458"
+        "url": "https://cdn4.telesco.pe/file/N-JpRUCMRgyASgHJJlNBPFKLa2VwQdOokvnHrNYLqBsfoLCL13ZXb88MTtigbOjVkhJiZW7PaJyS_3Vawx5r0qUNFJblSuVZSOPzH_QMk6uw1HGOZILYj29TB-MXgoAfd-2PVMpcskHOlb0KlgkQHqylcEeleetX3GkfwAHyBSX6rvWMd5EZFQhEoUfCccF7zaLjNijOYLk-okqal0MD3dxe2FLN11Q3C39ueEeRaswqiwhBKkXw6IQJIwrWXMtrq5HkAcHF5ZcicptMI0pywYiI2cUmONXDTPPJLgCdW9CLs0a2hvexVUU8UmSBXIla3rt6kd44vP8AikaCGKF2tw.jpg",
+        "messageUrl": "https://t.me/tginfo/4467"
       }
     ],
     "mediaTypes": [
       "photo"
     ],
     "poll": null,
-    "html": "<b>Placeholders for App Updates.</b> If a user with an <b>outdated app</b> encounters a new feature, they can now <b>instantly tap</b> to download the latest update.<br><br>August Features<br><a href=\"https://t.me/telegram/455\">1</a> •&nbsp;<a href=\"https://t.me/telegram/456\">2</a> •&nbsp;<a href=\"https://t.me/telegram/457\">3</a> •&nbsp;<b>4</b> •&nbsp;<a href=\"https://t.me/telegram/459\">5</a> •&nbsp;<a href=\"https://t.me/telegram/460\">More</a>",
+    "html": "<b>Приём платежей для онлайн-проектов: что предлагает </b><a href=\"https://platega.io/ru?utm_source=tg&amp;amp;utm_medium=cpc&amp;amp;utm_campaign=tginfo4\"><b>platega.io</b></a><b><br></b><br>Если вы запустили Telegram-бота, сайт или онлайн-сервис, для монетизации нужно настроить приём оплаты. В <a href=\"https://platega.io/ru?utm_source=tg&amp;amp;utm_medium=cpc&amp;amp;utm_campaign=tginfo4\">platega.io</a> можно принимать платежи в боте, на сайте или по ссылке.<br><br>За последнее время сервис заметно вырос: им пользуются уже более 11 500 проектов. <br><br>В <a href=\"https://platega.io/ru?utm_source=tg&amp;amp;utm_medium=cpc&amp;amp;utm_campaign=tginfo4\">platega.io</a> через единый личный кабинет доступны:<br> • оплата банковскими картами и через СБП;<br> • приём криптовалюты;<br> • рекуррентные платежи (автосписания по подписке).<br><br>Из последних обновлений сервиса:<br> • подключён Alipay для иностранных и российских пользователей;<br> • вывод на банковский счёт по номеру телефона через СБП;<br> • бот уведомлений о выводах, сбоях и входах в аккаунт.<br><br>Подключить сервис к проекту можно через готовые конструкторы для сайтов и ботов или напрямую по API. При наличии оборота комиссия снижается индивидуально. <br><br>Подробнее о сервисе и тарифах: <a href=\"https://platega.io/ru?utm_source=tg&amp;amp;utm_medium=cpc&amp;amp;utm_campaign=tginfo4\">platega.io</a><br><br><a href=\"?q=%23%D0%BF%D1%80%D0%BE%D0%BC%D0%BE\">#промо</a>",
     "links": [
-      "https://t.me/telegram/455",
-      "https://t.me/telegram/456",
-      "https://t.me/telegram/457",
-      "https://t.me/telegram/459",
-      "https://t.me/telegram/460"
+      "https://platega.io/ru?utm_source=tg&amp;utm_medium=cpc&amp;utm_campaign=tginfo4"
     ],
     "mentions": [],
-    "hashtags": [],
-    "scrapedAt": "2026-12-11T04:47:08.468Z"
+    "hashtags": [
+      "#промо"
+    ],
+    "scrapedAt": "2026-12-12T04:32:15.790Z"
   },
   {
     "channel": "tginfo",
     "channelTitle": "Telegram Info",
-    "channelSubscribers": 85800,
+    "channelSubscribers": 86000,
     "messageId": 4466,
     "url": "https://t.me/tginfo/4466",
     "date": "2026-12-08T10:36:39.000Z",
     "text": "Telegram продолжает показывать рекламу в новостной ленте подписчикам Premium\n\nГлавным нововведением последнего обновления Telegram стала лента новостей. Сейчас она доступна только подписчикам Premium, но Telegram уже делает всё, чтобы пользователи с лентой не могли игнорировать новую функцию.\n\nНеожиданностью для пользователей стало то, что такие объявления показываются даже подписчикам Premium — несмотря на то, что отключение рекламы изначально заявлялось как одно из главных преимуществ платной подписки.\n\nTelegram Premium по-прежнему скрывает спонсируемые сообщения в публичных каналах и ботах, однако на новостную ленту это правило не распространяется: там реклама показывается как во вкладке «Для вас», так и в секции «Добавлены».\n\nМожно ли отключить рекламу в ленте?\n\nСпособ скрыть объявления есть, но работает он не у всех:\n\n • Некоторые пользователи сообщают, что при зажатии рекламного поста появляется кнопка «Пожаловаться», внутри которой доступен пункт «Я не хочу видеть рекламу». После его выбора объявления в ленте исчезают.\n\n • Вернуть показ рекламы обратно можно, если включить и снова выключить переключатель «Показывать рекламу» в настройках «Telegram для бизнеса».\n\n • Однако у некоторых пользователей кнопки «Пожаловаться» на таких постах нет вообще. От каких именно факторов зависит её наличие, на данный момент неизвестно.\n\n • Для тех, у кого нет кнопки «Пожаловаться» на спонсируемое сообщение, сейчас единственный способ не видеть эту рекламу — не пользоваться новостной лентой и каждый раз выбирать опцию «Добавить в чаты» при вступлении в новые каналы.\n\nСлучайность или намеренная стратегия?\n\nКоманда Telegram пока не комментировала это поведение.\n\nВ период тестирования новостной ленты @tginfo отмечало, что этот формат может стать для Telegram инструментом для увеличения показов официальной рекламы. Затем редакция нашего канала обратила внимание на показ рекламы в ленте для платных подписчиков ещё на этапе релиза функции.\n\nТо, что логика отображения объявлений так и не была изменена, может свидетельствовать о преднамеренности решения со стороны мессенджера, тем более что сама новостная лента сейчас доступна только пользователям с Telegram Premium.\n\nТеперь же компания подталкивает аудиторию к переходу на новый раздел: у пользователей, которым доступна лента (то есть Premium-подписчикам), в клиентах для iOS, macOS и в Telegram Desktop привычная кнопка «Присоединиться» в каналах была заменена на «Добавить в новости».\n\n#лента #реклама #каналы",
-    "views": 12400,
+    "views": 16200,
     "reactions": [
       {
         "emoji": "🤡",
-        "count": 241
+        "count": 248
       },
       {
         "emoji": "👍",
-        "count": 168
+        "count": 198
       },
       {
         "emoji": "👏",
-        "count": 142
+        "count": 165
       },
       {
         "emoji": "🎉",
-        "count": 119
+        "count": 124
       },
       {
         "emoji": "🤬",
-        "count": 92
+        "count": 94
       },
       {
         "emoji": "👎",
-        "count": 47
+        "count": 49
       },
       {
         "emoji": "🍾",
-        "count": 17
+        "count": 19
       },
       {
         "emoji": "😱",
         "count": 13
       },
       {
+        "emoji": "😍",
+        "count": 11
+      },
+      {
         "emoji": "🥰",
         "count": 10
       },
       {
-        "emoji": "😍",
-        "count": 10
-      },
-      {
         "emoji": "🆒",
-        "count": 7
+        "count": 9
       }
     ],
-    "reactionsTotal": 866,
+    "reactionsTotal": 940,
     "forwardedFrom": null,
     "replyTo": null,
     "author": "Sominemo",
@@ -146,7 +149,7 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/FUN_kyAHoj74MTJ1STbJRfVfLhg4LrKROX9Dlz02bKkS06qSy5QiLbLSaP7iApRWq6ARnIyqpgsxlcndZqj6q5bSwal571WSgqMe7s8v3RIRqA70s_xBrcYfg_9-lVrlyK1-gEQd6_EkVXdCCnyn-Axq-9bRkZsUYNsRZjfEi1BgqcBoNN1LiDI8PuM-6jn4TXbzcDL0z9lTIa7Dt_27Qz3SfH910dyFzBqbA2sXzracojeFur1ktIidYUvw3DhfcxYHDRHSGNzEFkolr5nZH5tUf_bRQWAITDghT2SAgh0XldyqZsm4wrLzA2FmZPepb03arL01PO3JX5vv_bR4BQ.jpg",
+        "url": "https://cdn4.telesco.pe/file/jKTtAK65vs4_jYLpxO3wYmE2U3Xre9RnSJESyuUbXuH3ysaOdM1ljPTNmImHNaTYtma0Cde1XzMZk4Zy83huEcQboZUJKP2ltMsrMDIOY0YwJy7hbd6qmYSbinkD9XgqlC5LY0eFxDpz0jQVS32igpTeD-cQJPxoBOdZryHkuMKGiZZTyCvPMwikcTOVd1xjil64JQZDnB49wS6wAIqiosWk7mFz7TipENCMKchTBfEpcB2ge_km_tq0TPAwOr_D9GKtQ26zntM4ztd82UnjtAA-1iZH2ETVBSZLxSw56-Zg4Wra_SOgOpveYuxtXnUzIQZbHvK0CdAGD5BDl4FEPg.jpg",
         "messageUrl": "https://t.me/tginfo/4466"
       }
     ],
@@ -168,60 +171,21 @@
       "#реклама",
       "#каналы"
     ],
-    "scrapedAt": "2026-12-11T04:47:08.590Z"
-  },
-  {
-    "channel": "telegram",
-    "channelTitle": "Telegram News",
-    "channelSubscribers": 8970000,
-    "messageId": 454,
-    "url": "https://t.me/telegram/454",
-    "date": "2026-07-19T17:58:20.000Z",
-    "text": "For all the details on these new features, check out our blog:\nhttps://telegram.org/blog/communities-editor-invisible-messages\n\nJuly Features\n1 • 2 • 3 • 4 • More",
-    "views": 2830000,
-    "reactions": [],
-    "reactionsTotal": 0,
-    "forwardedFrom": null,
-    "replyTo": null,
-    "author": null,
-    "viaBot": null,
-    "isService": false,
-    "edited": false,
-    "linkPreview": {
-      "url": "https://telegram.org/blog/communities-editor-invisible-messages",
-      "siteName": "Telegram",
-      "title": "Rich Text Editor, Communities, Ephemeral Messages in Groups, 350 Million GIFs",
-      "description": "Introducing a rich text editor to format and generate text, Telegram Communities linking together several groups, channels and bots, ephemeral bot messages in groups, search for over 350 million GIFs and much more.",
-      "imageUrl": "https://cdn4.telesco.pe/file/fqshe1fkHVqr2Rm6QPsqo9Ii4v_zGvQNoNys05_zU1KlS4ws5Rlcuk8xwROk6P4Vqy4N3fOIgCnSrNzUGQni6Hh1VsYmwXtWNGZ5KjxKZC9IS6KIoXsaw2XEqpSlXVgu1LnqrmTa4n1UA9x6nS7vGRJBWzGKU530xkdxBI7lRc6GEzhcTdqVU3gZn3V9iu2MwzH5CZxsa0MuMyT0fEt4f9ATGLPdHltyz8tZM_t4zN_UCnILpDG-qa0o0lJtUuT0wD5nN2YEAw3Uu0vt_HY9bJvceP8INQChQgDY89CacyPGyaZ6yOeMEsKBVkoTK1IJFo3QQqhvaHLoD_ajC2NrPg.jpg"
-    },
-    "media": [],
-    "mediaTypes": [],
-    "poll": null,
-    "html": "For all the details on these new features, check out our blog:<br><a href=\"https://telegram.org/blog/communities-editor-invisible-messages\">https://telegram.org/blog/communities-editor-invisible-messages</a><br><br>July Features<br><a href=\"https://t.me/telegram/450\">1</a> • <a href=\"https://t.me/telegram/451\">2</a> •&nbsp;<a href=\"https://t.me/telegram/452\">3</a> •&nbsp;<a href=\"https://t.me/telegram/453\">4</a> •&nbsp;<b>More</b>",
-    "links": [
-      "https://telegram.org/blog/communities-editor-invisible-messages",
-      "https://t.me/telegram/450",
-      "https://t.me/telegram/451",
-      "https://t.me/telegram/452",
-      "https://t.me/telegram/453"
-    ],
-    "mentions": [],
-    "hashtags": [],
-    "scrapedAt": "2026-12-11T04:47:08.591Z"
+    "scrapedAt": "2026-12-12T04:32:15.796Z"
   },
   {
     "channel": "tginfo",
     "channelTitle": "Telegram Info",
-    "channelSubscribers": 85800,
+    "channelSubscribers": 86000,
     "messageId": 4465,
     "url": "https://t.me/tginfo/4465",
     "date": "2026-12-07T10:20:24.000Z",
     "text": "Новый способ связи с администрацией Telegram\n\nНа сайте Telegram появилась новая страница для пользователей, которые потеряли доступ к своим аккаунтам или чьи аккаунты были скомпрометированы: https://telegram.org/restore.\n\nНовая страница предлагает пользователям пошагово описать свою ситуацию и отправить соответствующее обращение в адрес администрации платформы.\n\nTelegram рекомендует заполнять анкету с использованием устройства и интернет-соединения, которые вы обычно используете для доступа к своему аккаунту.",
-    "views": 18000,
+    "views": 20800,
     "reactions": [
       {
         "emoji": "👍",
-        "count": 284
+        "count": 290
       },
       {
         "emoji": "🥰",
@@ -237,7 +201,7 @@
       },
       {
         "emoji": "👏",
-        "count": 22
+        "count": 21
       },
       {
         "emoji": "🆒",
@@ -253,7 +217,7 @@
       },
       {
         "emoji": "😍",
-        "count": 8
+        "count": 9
       },
       {
         "emoji": "🍾",
@@ -264,7 +228,7 @@
         "count": 6
       }
     ],
-    "reactionsTotal": 516,
+    "reactionsTotal": 522,
     "forwardedFrom": null,
     "replyTo": null,
     "author": "DbSergey",
@@ -275,7 +239,7 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/TD0IHGw0ZgEMS96vzf-YmStfNEsCmMJdZaepnTVDayGr9UlUruAk1qsm5M4mWSSDG759AhVjNthkb8a2ykD0rQKV0PZWhze-wqu9sHQjElpx1eo5g9pgvPX0rf3rZF6pVyBqQZPSEcIAeGjO2kE2EAuE3tYEqjRRTTKyg-NiVJ20iNJnCQOmmOcDI3BQFiPvcEpxmcZ2qnEse8Jd1Vz6FQYOMAZRM-SYFyVbjjrwRKQjOjQGgdstkrS1iE5QzOrJcZwj5ykNyPT26Cit7AZhCsuGc0gehwhEJmhGSzu6gZls5UTY_jEouzXDFGbtws5pFzSotAi3WISSgJEu7uCXUw.jpg",
+        "url": "https://cdn4.telesco.pe/file/SRz1TMC-YYXSbl0gwWCVW-LwN-hPZ1snx46mHp6o4_6WNPx8praLn0CvR1WO9GMYQZh28u7WCBxcsr72brZY7hoBCd1Kysp-qGMWcBsNrnz_JeGe94L8aMidaDHYJno-PAtzQJ9-OhnX-8s5DXGILmL21KeYwdXRT7uIp7QhYZaGTkILnF7UWL5CJbDgKgsQgIweVO1fX77hnwDHUr-PGTaLB9t-X5TokDeAUrLJzaP_JTTb8BK4M4F3cHKbnWZe__BUyWDiYXQcsfHS6_mFa7zWY9WOaiqBG2xH_2gzs_pvCeZKN3UpmN1M982NJhry3hfBAJe3wuCRy_-Nh7t8NA.jpg",
         "messageUrl": "https://t.me/tginfo/4465"
       }
     ],
@@ -289,59 +253,17 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-11T04:47:08.592Z"
-  },
-  {
-    "channel": "telegram",
-    "channelTitle": "Telegram News",
-    "channelSubscribers": 8970000,
-    "messageId": 453,
-    "url": "https://t.me/telegram/453",
-    "date": "2026-07-19T17:58:17.000Z",
-    "text": "350 Million GIFs. The GIF panel now contains over 350 million GIFs in 36 languages.\n\nYour Telegram GIF searches are entirely private and do not rely on any third parties.\n\nJuly Features\n1 • 2 • 3 • 4 • More",
-    "views": 2200000,
-    "reactions": [],
-    "reactionsTotal": 0,
-    "forwardedFrom": null,
-    "replyTo": null,
-    "author": null,
-    "viaBot": null,
-    "isService": false,
-    "edited": false,
-    "linkPreview": null,
-    "media": [
-      {
-        "type": "video",
-        "url": "https://cdn1.telesco.pe/file/e07208aa9b.mp4?token=LYdVpcEhBcT77PaZaDRaYZbiXk9ff6cAhUf2cmyNRYEvIMJ91A2CIq-0n_fJCCmAd1u6w-eeFTMUw7WBVd-jBH8i5HpWSSWtVr6J5JhWpmWF8a0dy1AbSFtuQeGFFQC4NcLXRYralRX__t4u0B5Z4M64qZW5sIaSuv5BrcYZt72MUpB9OpOwJhg-FvMGalG_zBPjsDyS10A3GfOHBT7wwVouh2nOtbNHN7KqPBgASEuIXFx9tNfO-poJaMRLGT1PxX5DvZZEPS3RBBaBbIwPzeTfG6zltof21ZsEy-aIWFmAWWXd_VDOhv7Z-B8Hs4zArhhpSWY4tWUau9Nthz13Nw",
-        "thumbnailUrl": "https://cdn1.telesco.pe/file/DnCmFlNcT7zsU0lxCjpc66alkQFs6T2N2yHXGguGchRD6FQQsajJIaoF34iZrrCU6tjsZvt2qEGXXvcP51kgYe8115iwOWEsuAaEaM56TK5isyAR3pkZyqNYl-HW0FK0j9AmnuA9W1iNZemciNfo-NKMcykPbiTobT66XgNV6-u_42mi4IIwBjrHfkb24IzC-TWrBuAtQQPegKSbL47yba8qpwz8rRxht94z1BksCw7y6l_x3defWDtuifMTovHTbmWnOBWJVl5gjakbRWYRJ1Ss79QCj4zvcoFsTBgr0eSAeQ0tiDwymmAT6-SCtbUP83h9ngOvgjqhhQVr6UrgGQ",
-        "duration": "0:09",
-        "messageUrl": "https://t.me/telegram/453"
-      }
-    ],
-    "mediaTypes": [
-      "video"
-    ],
-    "poll": null,
-    "html": "<b>350 Million GIFs.</b> The GIF panel now contains over 350 million GIFs <b>in 36 languages</b>.<br><br>Your Telegram GIF searches are <b>entirely private</b> and <b>do not rely</b> on any third parties.<br><br>July Features<br><a href=\"https://t.me/telegram/450\">1</a> • <a href=\"https://t.me/telegram/451\">2</a> •&nbsp;<a href=\"https://t.me/telegram/452\">3</a> •&nbsp;<b>4</b> •&nbsp;<a href=\"https://t.me/telegram/454\">More</a>",
-    "links": [
-      "https://t.me/telegram/450",
-      "https://t.me/telegram/451",
-      "https://t.me/telegram/452",
-      "https://t.me/telegram/454"
-    ],
-    "mentions": [],
-    "hashtags": [],
-    "scrapedAt": "2026-12-11T04:47:08.593Z"
+    "scrapedAt": "2026-12-12T04:32:15.797Z"
   },
   {
     "channel": "tginfo",
     "channelTitle": "Telegram Info",
-    "channelSubscribers": 85800,
+    "channelSubscribers": 86000,
     "messageId": 4464,
     "url": "https://t.me/tginfo/4464",
     "date": "2026-12-02T20:33:10.000Z",
     "text": "В Telegram появилась алгоритмическая лента новостей\n\nTelegram для Android обновился до версии 13.4.2, а Telegram для iOS — до 13.5\n\nВ Telegram появился отдельный экран «Новости» для просмотра публикаций из каналов в формате единой ленты. Лента расположилась в нижней навигационной панели приложения и заменила собой вкладку с контактами.\n\nНовостная вкладка разделена на две отдельные подборки — «For You» («Для вас») и «Added» («Добавленные»):\n\n • В разделе «Добавленные» пользователи могут вручную формировать свою ленту, добавляя и удаляя выбранные каналы с помощью отдельных действий в интерфейсе. Здесь отображаются в том числе каналы из Архива, поэтому скрыть канал, не отписавшись от него, нельзя.\n\n • Секция «Для вас» подбирает публикации на основе существующих подписок и небольшого списка категорий, которые можно выбирать самостоятельно и менять со временем. В рекомендательную ленту попадают посты в основном из каналов, на которые пользователь не подписан. Эта вкладка всегда открывается по умолчанию при нажатии на кнопку «Новости».\n\n⭐ В настоящее время лента новостей включена только для пользователей с подпиской Telegram Premium. Вероятно, в ближайшее время доступ к этой функции получат все остальные пользователи.\n\nЧто меняется с появлением ленты?\n\nСообщество Telegram выявило несколько ключевых изменений, связанных с приходом в мессенджер алгоритмической ленты новостей. Она кардинально меняет логику работы определённых механик, которой приложение придерживалось с самого их внедрения.\n\n • Новый принцип подписки на каналы: Если открыть канал из ленты рекомендаций, кнопка «Подписаться» заменяется на «Добавить в новости». Чтобы добавить канал в список своих чатов, потребуется совершить дополнительное действие в интерфейсе.\n\n⚠️ В отличие от Android, на iOS кнопка «Добавить в новости» заменила собой кнопку «Подписаться» везде. Неизвестно, является ли это багом.\n\n • Новый принцип подсчёта подписчиков: Теперь таковым считается пользователь, который не заходит в канал и не читает его ленту целиком, а просматривает публикации в новостной ленте с добавленными каналами. Это означает, что пользователю подписываться на канал больше не обязательно, чтобы Telegram счёл его подписчиком — достаточно вручную внести канал во вкладку «Новости».\n\n ⚠️ Показ рекламы в ленте для Premium: Пользователи обнаружили, что Telegram стал отображать рекламные публикации в их алгоритмических лентах, несмотря на то, что у них активна платная подписка, которая предусматривает скрытие рекламы от Telegram. Пока неизвестно, является ли это намеренным решением.\n\n • Сброс счётчика непрочитанных сообщений: Ранее при просмотре секции «Добавленные» счётчики непрочитанных сообщений в каналах сбрасывались, но Telegram отключил это поведение. Неизвестно, может ли оно вернуться в будущем.\n\nПрочие изменения:\n • Появилась возможность добавлять субтитры в редактируемые видеоролики (в том числе в историях).\n • Появилась возможность генерировать субтитры для просматриваемых видеороликов.\n • Добавлена опция генерации изображений внутри историй с помощью ИИ (на iOS устройствах с Apple Intelligence).\n • Добавлена встроенная поддержка файлов формата .pkpass.\n • Усовершенствована расшифровка речи в текст, добавлены новые языки в настройках функции.\n • Внедрён стейкинг GRAM во встроенном кошельке мессенджера.\n\nСкачать обновление\n • Android: Google Play, APK с официального сайта или верифицированного канала.\n • iOS: App Store.\n\n#обновление #Android #iOS",
-    "views": 27100,
+    "views": 29500,
     "reactions": [
       {
         "emoji": "⭐",
@@ -350,11 +272,11 @@
       },
       {
         "emoji": "🤡",
-        "count": 260
+        "count": 261
       },
       {
         "emoji": "👍",
-        "count": 204
+        "count": 208
       },
       {
         "emoji": "👎",
@@ -362,27 +284,27 @@
       },
       {
         "emoji": "👏",
-        "count": 92
+        "count": 93
       },
       {
         "emoji": "🤬",
-        "count": 68
+        "count": 67
+      },
+      {
+        "emoji": "😱",
+        "count": 22
       },
       {
         "emoji": "🥰",
         "count": 21
       },
       {
-        "emoji": "😱",
-        "count": 21
-      },
-      {
         "emoji": "🎉",
-        "count": 19
+        "count": 20
       },
       {
         "emoji": "🍾",
-        "count": 14
+        "count": 15
       },
       {
         "emoji": "😍",
@@ -390,10 +312,10 @@
       },
       {
         "emoji": "🆒",
-        "count": 5
+        "count": 7
       }
     ],
-    "reactionsTotal": 805,
+    "reactionsTotal": 815,
     "forwardedFrom": null,
     "replyTo": null,
     "author": "Sominemo",
@@ -404,7 +326,7 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/O8NiO7wzhLsuymsJI9imykEeTXsbuFp55RLYZ3gR09XSnfZclRH378OxDxUpQ3GKQMKi7aoRHFtu7Mc4bj5Ph8u8ddSlSRMYCJgm1miwA3BXsaZ1E6d4WrheJXGiopChUIqHlQzN3T8OQ0Gj2CvouKutTmpUsCFiGXWWgGP03dLQKl9ioy5YRNKbfNGollmcAyvrc5-npnVQu7ENGB2Oudw2AmAkw4gVFShEf_CFIupSAkKJUvt03A51eWnayL6ykRqYH2zDOH4ilWycV_DIP68uoe8ZepqJhOr69OZveWa68tRrKjkYUQV_TEciyfRTarcisVnFymaZtH0M_AfweQ.jpg",
+        "url": "https://cdn4.telesco.pe/file/jq-HZFUcvF_Qq7_rW3OkcKbDk4aXRQOE6CZhQ6U1wojz_xy1dBydpCbCmTMky7fp0GaDYVwcwYo_abnwcAIQQupuLgpK3PAEoih8kpcf_oueJvLYWtJFymeZYC5NgjEAq1A_u7kG3VHpq4Hz0P4UKC1C35A8IXcvA0znwihvMEH_YH1Xn7DS7_FLU2nlZs5KnDW0CRZogjFGtIrnkJq_Q7haGHdn7WUkFISzh0BhgMHsGmlSlh6wRCDB79lyH2s2Q6mxDTi9XBFfxjF2Tog43vkPvRmzgop3YijJZazv-qQKjllN6Se6q9mnjlsdcG2En1DjiE_qoo8GWtdxd_l9Kw.jpg",
         "messageUrl": "https://t.me/tginfo/4464"
       }
     ],
@@ -429,59 +351,17 @@
       "#Android",
       "#iOS"
     ],
-    "scrapedAt": "2026-12-11T04:47:08.594Z"
-  },
-  {
-    "channel": "telegram",
-    "channelTitle": "Telegram News",
-    "channelSubscribers": 8970000,
-    "messageId": 451,
-    "url": "https://t.me/telegram/451",
-    "date": "2026-07-19T17:57:29.000Z",
-    "text": "Telegram Communities. Several groups, channels and bots can now be linked together in a single community, where members can view and join other chats instantly.\n\nJuly Features\n1 • 2 • 3 • 4 • More",
-    "views": 1600000,
-    "reactions": [],
-    "reactionsTotal": 0,
-    "forwardedFrom": null,
-    "replyTo": null,
-    "author": null,
-    "viaBot": null,
-    "isService": false,
-    "edited": false,
-    "linkPreview": null,
-    "media": [
-      {
-        "type": "video",
-        "url": "https://cdn1.telesco.pe/file/6ca2d20645.mp4?token=tjSDSFMkkwAGKB9FxqPRm1JqRCTMoGiJY6yxiq3kyMfgx4v6GKAFGw-fBjLVvFxIVLg-w_wIg5ymfhZ2Xc2s1hzGFDVmTD8-kIll6Y_fAJvEdVQENXBOiUlzELJoPN4DKXc-72vJDYXMlISx5iqNWnPzpqYH81EQHu3iNpiLn3azHx4mWnDv8HO1XkOsMNyH3aWlgYpWdmsyLG0Xl0nwlLeRKtRQajaAgbpX5rkToxgbjG57NYyJLPUYd0AXC-QCa1ELWjlZNfVwFAN9Bpjhcv3Sn5zcchB4R-22pajVgECFBFoIsZPS5ntMT5oDo37w00x7cmTQASLnt2uZV-Ze0jzoLYYGMqknLXWitR9ENcuYlvuH2_duRcW1gSNrDutwJRiNb4oohoOr2QiJZhWoYyGpijaw_6z9cGAq5qraeb67jIHbQJRGf3qFSIx1nXYKlYBH2IGEFbmyeDQT784STQ5YPI-eEt4U2NpNTzs5qqOhyJVQlX8AwFaoOXyE8JMF1U5N6F2kgYRk9lSL-fG7i4rS94h3rQJ8XKuOf9GXGF6tJT-wZRWgCS1AQJnzDxJQ0sz9GR52DM9Ho7mOsVJxsH0JrprSkZ-jLGCuNWz4izHcr0djjMAgjRxHVogYUkwXcmv5R27x7EdgEMGthHOr_gJwSqXM3BRMKCcD7HrBjy0",
-        "thumbnailUrl": "https://cdn1.telesco.pe/file/LIfznaO58fRuW6wuBYr98m40Ha4EcMcpgXW5bPZvoQXhgTXOQD8LvZzMHLRiw7r8mtb6wSlacNAPOWoFDxri-xZ_JCW8uQhyLjoqS4iu7udjOQLgZwsfZkinDUPHyaglzSTjWmtFUjdm9gyK_39ZN6r6MmkOt9TzzydfAwK1Jx_C8gBuBeECt3BITkyG0z52PK9zTmouGLTP4xyUvfR6af6MYeBdE7MlSJx30mb-rfoGiGv9G_rmXqwH_I6y-9gElNhGjGzjZVMibhjW0O0N-Etejtk-GpwyXJQ9gx9OpJ0t85ny2dZ2DtX-W7JpdgqCtUe4IL_gaeq1XaFuhqspTg",
-        "duration": "0:18",
-        "messageUrl": "https://t.me/telegram/451"
-      }
-    ],
-    "mediaTypes": [
-      "video"
-    ],
-    "poll": null,
-    "html": "<b>Telegram Communities.</b> Several groups, channels and bots can now be <b>linked together</b> in a single community, where members can view and <b>join other chats</b> instantly.<br><br>July Features<br><a href=\"https://t.me/telegram/450\">1</a> • <b>2</b> •&nbsp;<a href=\"https://t.me/telegram/452\">3</a> •&nbsp;<a href=\"https://t.me/telegram/453\">4</a> •&nbsp;<a href=\"https://t.me/telegram/454\">More</a>",
-    "links": [
-      "https://t.me/telegram/450",
-      "https://t.me/telegram/452",
-      "https://t.me/telegram/453",
-      "https://t.me/telegram/454"
-    ],
-    "mentions": [],
-    "hashtags": [],
-    "scrapedAt": "2026-12-11T04:47:08.595Z"
+    "scrapedAt": "2026-12-12T04:32:15.798Z"
   },
   {
     "channel": "tginfo",
     "channelTitle": "Telegram Info",
-    "channelSubscribers": 85800,
+    "channelSubscribers": 86000,
     "messageId": 4463,
     "url": "https://t.me/tginfo/4463",
     "date": "2026-11-29T07:17:51.000Z",
     "text": "Обновите iOS до 27.2.1, пока вас не взломали — это серьёзно\n\nTelegram рассылает владельцам iPhone предупреждения с призывом обновить iOS — сообщения получают в том числе пользователи устройств на iOS 27.0. Подлинность рассылки подтвердил Павел Дуров, заявив о массовых взломах пользователей iPhone.\n\nРечь идёт именно об обновлении iOS, а не самого приложения Telegram: нужно открыть Настройки › Основные › Обновление ПО и установить последнюю доступную версию системы (27.2.1 и новее).\n\n⚠️ Отнеситесь к предупреждению серьёзно, так как новые уязвимости касаются всех: например, злоумышленники могут украсть ваши пароли, переписки и деньги, если вы откроете обычный сайт с заражённым рекламным баннером.\n\nЧасть пользователей приняла рассылку за фишинг, однако это подлинное уведомление от команды мессенджера. Как ранее разъясняла редакция @tginfo, у официального сервисного аккаунта под именем вместо статуса «в сети» отображается надпись «служебные уведомления».\n\nВероятно, поводом для предупреждения стали недавно раскрытые критические уязвимости iOS в Safari и ядре системы. Эксперты отмечают, что зловред DarkSword, который использует эти уязвимости, в том числе похищает данные из приложения Telegram.\n\nЧто, если я не могу обновиться?\n\nРедакция @tginfo настаивает на срочном обновлении iOS до актуальной версии (не ниже 27.2.1).\n\nЕсли установить обновление прямо сейчас невозможно, в системных настройках смартфона следует активировать «Режим блокировки» (Lockdown Mode). Это не даёт полной защиты, но позволяет выиграть немного времени. Главные источники опасности: любые сайты в любом браузере, а также приложения от неизвестных разработчиков.\n\nВ случае компрометации самого устройства даже установленный облачный пароль не защитит аккаунт, а в разделе Настройки › Устройства не появится новый сеанс — злоумышленники получат доступ через уже активную сессию.\n\nЕсли вы заметили подозрительную активность или потеряли аккаунт, воспользуйтесь инструкцией: «Что делать, если украли аккаунт Telegram?»\n\n#iOS #безопасность",
-    "views": 33100,
+    "views": 33700,
     "reactions": [
       {
         "emoji": "⭐",
@@ -489,16 +369,16 @@
         "paid": true
       },
       {
+        "emoji": "👍",
+        "count": 124
+      },
+      {
         "emoji": "😱",
         "count": 123
       },
       {
-        "emoji": "👍",
-        "count": 119
-      },
-      {
         "emoji": "👏",
-        "count": 80
+        "count": 81
       },
       {
         "emoji": "🤡",
@@ -510,19 +390,19 @@
       },
       {
         "emoji": "🥰",
-        "count": 14
+        "count": 15
+      },
+      {
+        "emoji": "🤬",
+        "count": 11
       },
       {
         "emoji": "😍",
         "count": 11
       },
       {
-        "emoji": "🤬",
-        "count": 10
-      },
-      {
         "emoji": "🍾",
-        "count": 10
+        "count": 9
       },
       {
         "emoji": "👎",
@@ -533,7 +413,7 @@
         "count": 4
       }
     ],
-    "reactionsTotal": 476,
+    "reactionsTotal": 483,
     "forwardedFrom": null,
     "replyTo": null,
     "author": "Sominemo",
@@ -544,7 +424,7 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/g1KZQY_JIfwXcJTNTlF_A-9LfuyzmTzz3CglQgrC8P63tlbRECutpW4IJ4ji3powyPCHcHbaR00jAkWWIjMvLCRwAJMviXYyfxR5f6DhcxVMmxJFdeaLYbb338mmT_DeGVCFJh_D6ntxC5E-blXyK1Ag6yaKqadN7V-QWo97ZD769GBCm14d-ecNXRFit2E4C7mF4slbCRFeqRR5sVkB5tmiu5oQvSlnyX4U2Pt9cx7lFN4fSuTlD1UACOeOFvdtE1RIj9DrPcwAW0JXiPv_0EeYvXRkC216fGfhGgCUu5A17cIauS_zxdoGRTB7IFHvjHDFsUxrI9JhsH4Flwghlw.jpg",
+        "url": "https://cdn4.telesco.pe/file/UAL9nffr6iOQKKejieDfrG4FgXZ4mb14sUk81bYD1XSLSJ2KhTUZ-3V-Lc2sTMd8On8y-qbTGD3kDlm4gFA0oUZCwr0LervosP0FCyvDJ9vsT9ntwCch8AjxADbFse9_hTvQ-2g3MRLNlfhK7QY9VsoGFxkaTEsydMXJ4MzSzQqK45BRx6I9JSWrgqJddm8OPCC3eO2VGzriEwoWsepMGNvmacD0TZxe6KJhZdjBzgS9pdOTs-Ama-SQAL1mVl7ROm7whhFnyXRMigPWh5iltsgVGhJFWOxb7j2GPtdNS_D0mNAtpptV_QMxnzwbSf5QjoQ7n08H_3GGcFOD2-n25g.jpg",
         "messageUrl": "https://t.me/tginfo/4463"
       }
     ],
@@ -567,94 +447,210 @@
       "#iOS",
       "#безопасность"
     ],
-    "scrapedAt": "2026-12-11T04:47:08.596Z"
+    "scrapedAt": "2026-12-12T04:32:15.798Z"
   },
   {
-    "channel": "tginfo",
-    "channelTitle": "Telegram Info",
-    "channelSubscribers": 85800,
-    "messageId": 4462,
-    "url": "https://t.me/tginfo/4462",
-    "date": "2026-11-23T13:19:02.000Z",
-    "text": "Bot API обновился до версии 10.5\n\nTelegram продолжает расширять автономность ботов и инструменты для работы с их интерфейсом: свежее обновление снимает необходимость в ручной настройке части параметров, упрощает онбординг пользователей в личных чатах и делает расширенное форматирование ещё гибче.\n\nНастройки ботов\n • Боты теперь могут полностью автоматизировать собственную настройку — от параметров приватности в группах до включения взаимодействия между ботами. Ранее подобные режимы приходилось активировать вручную через @BotFather.\n • Разработчики могут выбирать способ получения callback-запросов из сообщений, включая возможность получать идентификаторы инлайн-сообщений (inline message ID) даже за пределами инлайн-режима.\n\nЛичные чаты\n • Владельцы ботов получили возможность приглашать до 10 пользователей одновременно по специальным ссылкам — это заметно упрощает подключение команды или группы тестировщиков.\n • За каждого приглашённого пользователя бот получает служебное сообщение и может сразу отправить ему приветствие.\n • Боты теперь могут отображать темы в боковой панели для более удобной навигации.\n\nРасширенные сообщения (Rich Messages)\n • Сворачиваемые цитаты теперь поддерживают любые блоки расширенного форматирования, включая таблицы и медиафайлы. Напомним, изучить устройство сообщений с различными видами расширенного форматирования можно в интерактивном демо @RichTextDemoBot.\n\nПолный список изменений — на официальном сайте.\n\n#BotAPI",
-    "views": 29100,
-    "reactions": [
-      {
-        "emoji": "👍",
-        "count": 211
-      },
-      {
-        "emoji": "👏",
-        "count": 97
-      },
-      {
-        "emoji": "🎉",
-        "count": 50
-      },
-      {
-        "emoji": "🤡",
-        "count": 17
-      },
-      {
-        "emoji": "🥰",
-        "count": 15
-      },
-      {
-        "emoji": "🆒",
-        "count": 15
-      },
-      {
-        "emoji": "😍",
-        "count": 14
-      },
-      {
-        "emoji": "🤬",
-        "count": 13
-      },
-      {
-        "emoji": "🍾",
-        "count": 13
-      },
-      {
-        "emoji": "😱",
-        "count": 10
-      },
-      {
-        "emoji": "👎",
-        "count": 9
-      }
-    ],
-    "reactionsTotal": 464,
+    "channel": "telegram",
+    "channelTitle": "Telegram News",
+    "channelSubscribers": 8970000,
+    "messageId": 460,
+    "url": "https://t.me/telegram/460",
+    "date": "2026-08-26T19:12:34.000Z",
+    "text": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog:\nhttps://telegram.org/blog/welcome-messages-buttons-TG-13\n\nAugust Features\n1 • 2 • 3 • 4 • 5 • More",
+    "views": 3150000,
+    "reactions": [],
+    "reactionsTotal": 0,
     "forwardedFrom": null,
     "replyTo": null,
-    "author": "Sominemo",
+    "author": null,
     "viaBot": null,
     "isService": false,
-    "edited": true,
+    "edited": false,
+    "linkPreview": {
+      "url": "https://telegram.org/blog/welcome-messages-buttons-TG-13",
+      "siteName": "Telegram",
+      "title": "Welcome Messages, Buttons in Messages and Signed Gifts",
+      "description": "Introducing Welcome Messages to greet new members of groups or channels, Buttons in Messages to make any text interactive, Inline Documents in Messages and much more.",
+      "imageUrl": "https://cdn4.telesco.pe/file/glMUz9z0md5JphsYN3RKG8fVF2tGKD5ahrkuAsfI6DXknKZ5eYVQCbun0GneaBL7p828NBz5kOMbjpjeuD0Op5Lb5CkpeXPP3Y0BZwCfaliO2-DXlCgnHG08pogf0pMTqNscmjsuPANcQMiPwkMKxSrh6vVx3vdYUpyQLaBjzfnS3jlsSwsZOKE5XWEfDo9yf4rwUpcDNmL1yNLNNTs_tdfAwbt5YgOAHHh1N2yUSq528LVPtQs1aKPIbRc6UDaql7GJkAXEQsrk3ya9H2W4w-3Sc9OIcqMSwz4QmftznpuXqhdMH2o2iprQdxlvP2z8jMU5FeA1jP_PTlotXFnSkQ.jpg"
+    },
+    "media": [],
+    "mediaTypes": [],
+    "poll": null,
+    "html": "For all the info from today's update and a look back at <b>13 years of Telegram features</b> — check out our blog:<br><a href=\"https://telegram.org/blog/welcome-messages-buttons-TG-13\">https://telegram.org/blog/welcome-messages-buttons-TG-13</a><br><br>August Features<br><a href=\"https://t.me/telegram/455\">1</a> •&nbsp;<a href=\"https://t.me/telegram/456\">2</a> •&nbsp;<a href=\"https://t.me/telegram/457\">3</a> •&nbsp;<a href=\"https://t.me/telegram/458\">4</a> •&nbsp;<a href=\"https://t.me/telegram/459\">5</a> •&nbsp;<b>More</b>",
+    "links": [
+      "https://telegram.org/blog/welcome-messages-buttons-TG-13",
+      "https://t.me/telegram/455",
+      "https://t.me/telegram/456",
+      "https://t.me/telegram/457",
+      "https://t.me/telegram/458",
+      "https://t.me/telegram/459"
+    ],
+    "mentions": [],
+    "hashtags": [],
+    "scrapedAt": "2026-12-12T04:32:16.078Z"
+  },
+  {
+    "channel": "telegram",
+    "channelTitle": "Telegram News",
+    "channelSubscribers": 8970000,
+    "messageId": 458,
+    "url": "https://t.me/telegram/458",
+    "date": "2026-08-26T19:12:04.000Z",
+    "text": "Placeholders for App Updates. If a user with an outdated app encounters a new feature, they can now instantly tap to download the latest update.\n\nAugust Features\n1 • 2 • 3 • 4 • 5 • More",
+    "views": 1700000,
+    "reactions": [],
+    "reactionsTotal": 0,
+    "forwardedFrom": null,
+    "replyTo": null,
+    "author": null,
+    "viaBot": null,
+    "isService": false,
+    "edited": false,
     "linkPreview": null,
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/pkpZ87wfFsY1zRHo-1nDBnyNthj4SOlclzPdUD3fBRqShIqblINPfGAcKjThRyKJSFzCwq7sCSBeU7sGZxNKPetI0ykvW7F01Z8y06wKdGZvXWJr6Fun4YWTXUb15nC5AawMq20lms20u4SMm5x758O5ufEEHYr8eIZWRKJ4fNKlBva7rO1-PJ-LERm7ZsehmGdH_JjSk2ICmntd473ZSVlYMPveFtxIwAEpLrRwM4vgzLvKAFf1BEq_0rHphtZEtHVsZcvoPaerfaVruPZbj8Zufy6C0S9E_dbELxE-a7ueKGlhvofvN1R7qQnQBa4rlV-V7kdy82K1U4ZDSov9wA.jpg",
-        "messageUrl": "https://t.me/tginfo/4462"
+        "url": "https://cdn1.telesco.pe/file/cet0mmH6tIqtZbHcdrEGZhESb0aUNGXDJrMFFKZk3TIHvH5pANbvj8Yo6VWx7cSG2i_z7xO4nq4GEqQuzGMAX2GyBBVtShK_ieFb80q6vrLlZDR8y-ntxvKrp2Wi6SGZkokdIn050dNROZ01MOpC96B4Z6d9GcKt3WEOZ-17BiipC6TbUT6bqXKcSdvwEigWn-wztc2iYkXBjKki_VNrneJfSpxxKSlbHSP4pbro5XjiO55R9xAiiydzcEwoLq4_QAwAVoBBvytRVTpiKRaoF72UJqmRdE0ervPFniRzCP6z8-XNmIRMte_vARGYza6FUsxhr8gNcHahTqrT4tYjqQ.jpg",
+        "messageUrl": "https://t.me/telegram/458"
       }
     ],
     "mediaTypes": [
       "photo"
     ],
     "poll": null,
-    "html": "<b>Bot API обновился до версии 10.5</b><br><br>Telegram продолжает расширять автономность ботов и инструменты для работы с их интерфейсом: свежее обновление снимает необходимость в ручной настройке части параметров, упрощает онбординг пользователей в личных чатах и делает расширенное форматирование ещё гибче.<br><br><b>Настройки ботов</b><br> • Боты теперь могут полностью автоматизировать собственную настройку — от параметров приватности в группах до включения <a href=\"https://t.me/tginfo/4403\">взаимодействия между ботами</a>. Ранее подобные режимы приходилось активировать вручную через <a href=\"https://t.me/BotFather\">@BotFather</a>.<br> • Разработчики могут выбирать способ получения callback-запросов из сообщений, включая возможность получать идентификаторы инлайн-сообщений (inline message ID) даже за пределами инлайн-режима.<br><br><b>Личные чаты</b><br> • Владельцы ботов получили возможность приглашать до 10 пользователей одновременно по специальным ссылкам — это заметно упрощает подключение команды или группы тестировщиков.<br> • За каждого приглашённого пользователя бот получает служебное сообщение и может сразу отправить ему приветствие.<br> • Боты теперь могут отображать темы в боковой панели для более удобной навигации.<br><br><b>Расширенные сообщения (Rich Messages)</b><br> • Сворачиваемые цитаты теперь поддерживают любые блоки расширенного форматирования, включая таблицы и медиафайлы. Напомним, изучить устройство сообщений с различными видами расширенного форматирования можно в интерактивном демо <a href=\"https://t.me/RichTextDemoBot\">@RichTextDemoBot</a>.<br><br>Полный список изменений — <a href=\"https://core.telegram.org/bots/api-changelog#november-22-2026\"><u>на официальном сайте</u></a>.<br><br><a href=\"?q=%23BotAPI\">#BotAPI</a>",
+    "html": "<b>Placeholders for App Updates.</b> If a user with an <b>outdated app</b> encounters a new feature, they can now <b>instantly tap</b> to download the latest update.<br><br>August Features<br><a href=\"https://t.me/telegram/455\">1</a> •&nbsp;<a href=\"https://t.me/telegram/456\">2</a> •&nbsp;<a href=\"https://t.me/telegram/457\">3</a> •&nbsp;<b>4</b> •&nbsp;<a href=\"https://t.me/telegram/459\">5</a> •&nbsp;<a href=\"https://t.me/telegram/460\">More</a>",
     "links": [
-      "https://t.me/tginfo/4403",
-      "https://core.telegram.org/bots/api-changelog#november-22-2026"
+      "https://t.me/telegram/455",
+      "https://t.me/telegram/456",
+      "https://t.me/telegram/457",
+      "https://t.me/telegram/459",
+      "https://t.me/telegram/460"
     ],
-    "mentions": [
-      "@BotFather",
-      "@RichTextDemoBot"
+    "mentions": [],
+    "hashtags": [],
+    "scrapedAt": "2026-12-12T04:32:16.081Z"
+  },
+  {
+    "channel": "telegram",
+    "channelTitle": "Telegram News",
+    "channelSubscribers": 8970000,
+    "messageId": 454,
+    "url": "https://t.me/telegram/454",
+    "date": "2026-07-19T17:58:20.000Z",
+    "text": "For all the details on these new features, check out our blog:\nhttps://telegram.org/blog/communities-editor-invisible-messages\n\nJuly Features\n1 • 2 • 3 • 4 • More",
+    "views": 2830000,
+    "reactions": [],
+    "reactionsTotal": 0,
+    "forwardedFrom": null,
+    "replyTo": null,
+    "author": null,
+    "viaBot": null,
+    "isService": false,
+    "edited": false,
+    "linkPreview": {
+      "url": "https://telegram.org/blog/communities-editor-invisible-messages",
+      "siteName": "Telegram",
+      "title": "Rich Text Editor, Communities, Ephemeral Messages in Groups, 350 Million GIFs",
+      "description": "Introducing a rich text editor to format and generate text, Telegram Communities linking together several groups, channels and bots, ephemeral bot messages in groups, search for over 350 million GIFs and much more.",
+      "imageUrl": "https://cdn4.telesco.pe/file/bh_AKTDVJB0urwa1JfV_KMu601accIaGG7MAFMxMJB3pavFnWehCo57hp4JnGtBhmiliUlHEG_NTQLzzk2qGLchcq8krbu6fvbjdrtsLUXdG999QnwJpZRtgFGmSF_7upd6So3uUYpXdUQpVujkas9bhfN6lIxHc6GanCAZSwVYEEWqSX5s9eU7sqD-M3wqT6Opt1clq3LFK7UZXDvstz_1rhaLlZDyRz1Khl3DbgPVkv96AOjoJjIP4yqCdrArRPM6Pt3hXGMNcv1DbEU9ZoBG_vjvJD10u1NkgFlg-RQnzReVf0_inhhJKUn1_BstHd-D5XZZApb9Y0JEHANcQPA.jpg"
+    },
+    "media": [],
+    "mediaTypes": [],
+    "poll": null,
+    "html": "For all the details on these new features, check out our blog:<br><a href=\"https://telegram.org/blog/communities-editor-invisible-messages\">https://telegram.org/blog/communities-editor-invisible-messages</a><br><br>July Features<br><a href=\"https://t.me/telegram/450\">1</a> • <a href=\"https://t.me/telegram/451\">2</a> •&nbsp;<a href=\"https://t.me/telegram/452\">3</a> •&nbsp;<a href=\"https://t.me/telegram/453\">4</a> •&nbsp;<b>More</b>",
+    "links": [
+      "https://telegram.org/blog/communities-editor-invisible-messages",
+      "https://t.me/telegram/450",
+      "https://t.me/telegram/451",
+      "https://t.me/telegram/452",
+      "https://t.me/telegram/453"
     ],
-    "hashtags": [
-      "#BotAPI"
+    "mentions": [],
+    "hashtags": [],
+    "scrapedAt": "2026-12-12T04:32:16.082Z"
+  },
+  {
+    "channel": "telegram",
+    "channelTitle": "Telegram News",
+    "channelSubscribers": 8970000,
+    "messageId": 453,
+    "url": "https://t.me/telegram/453",
+    "date": "2026-07-19T17:58:17.000Z",
+    "text": "350 Million GIFs. The GIF panel now contains over 350 million GIFs in 36 languages.\n\nYour Telegram GIF searches are entirely private and do not rely on any third parties.\n\nJuly Features\n1 • 2 • 3 • 4 • More",
+    "views": 2200000,
+    "reactions": [],
+    "reactionsTotal": 0,
+    "forwardedFrom": null,
+    "replyTo": null,
+    "author": null,
+    "viaBot": null,
+    "isService": false,
+    "edited": false,
+    "linkPreview": null,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://cdn1.telesco.pe/file/e07208aa9b.mp4?token=Fo4WnCabvPBs1Ud79ze_W1rS4DjiWASR8v4ZNPxdN7X5x1ThJdYst63zAI4aswV-h3OeRXMGMU5XdQs6byds4p00LKkeJH-joNxMHVGjzev6XfutPCiLkSYlVAvDXTyKOKByhh4Yxnv3np45IFIuNWcb9PYM196adMkrmQdqzxyneHy283TAw62B1ikt8syncV_SSj8ViDlxv1z9rbColaAkJsQ9UALw314q0CadD67hhYwXvqYObV_TYK4pT285W5XKZjTZ0_BEabDD4tTeN0Ilc9MEKs1imwQrowXHbpXIfOvwp-Is86KLkiR85j0aJyfYOfW2G2DJ7HMyNKbtTg",
+        "thumbnailUrl": "https://cdn1.telesco.pe/file/qdW7kBu6MxdBFRO8q2CFWaPItmMTggEQfyn5GmMnBTlWu9L8dId4AR0-o4ApITP2Rg164rMNlRl6rPahg8D5fUdaPBVIqqv54rFYJ2CQzMB8NkA83zt8eGr1HIl13aPYHHyYzyagBXcwOiGVhGewDY4rFkYI5jQMA-xSJwEDkAxHSKq-YRCWmYPTbdxRtEjHzjssDKjM6zcINlJNQFffCAzCZlga5USbpmz3Uv-VXE7Iu52CTCXvYS_YquRUpQf4jyWEnzt_k9Alk-tRmiBxngkIcSnDhmhcfJKoP1W5shVsDmXrAsUlAjX0WHHJGwvAU76ijBIp3cT9yYpTPzXsnA",
+        "duration": "0:09",
+        "messageUrl": "https://t.me/telegram/453"
+      }
     ],
-    "scrapedAt": "2026-12-11T04:47:08.598Z"
+    "mediaTypes": [
+      "video"
+    ],
+    "poll": null,
+    "html": "<b>350 Million GIFs.</b> The GIF panel now contains over 350 million GIFs <b>in 36 languages</b>.<br><br>Your Telegram GIF searches are <b>entirely private</b> and <b>do not rely</b> on any third parties.<br><br>July Features<br><a href=\"https://t.me/telegram/450\">1</a> • <a href=\"https://t.me/telegram/451\">2</a> •&nbsp;<a href=\"https://t.me/telegram/452\">3</a> •&nbsp;<b>4</b> •&nbsp;<a href=\"https://t.me/telegram/454\">More</a>",
+    "links": [
+      "https://t.me/telegram/450",
+      "https://t.me/telegram/451",
+      "https://t.me/telegram/452",
+      "https://t.me/telegram/454"
+    ],
+    "mentions": [],
+    "hashtags": [],
+    "scrapedAt": "2026-12-12T04:32:16.083Z"
+  },
+  {
+    "channel": "telegram",
+    "channelTitle": "Telegram News",
+    "channelSubscribers": 8970000,
+    "messageId": 451,
+    "url": "https://t.me/telegram/451",
+    "date": "2026-07-19T17:57:29.000Z",
+    "text": "Telegram Communities. Several groups, channels and bots can now be linked together in a single community, where members can view and join other chats instantly.\n\nJuly Features\n1 • 2 • 3 • 4 • More",
+    "views": 1610000,
+    "reactions": [],
+    "reactionsTotal": 0,
+    "forwardedFrom": null,
+    "replyTo": null,
+    "author": null,
+    "viaBot": null,
+    "isService": false,
+    "edited": false,
+    "linkPreview": null,
+    "media": [
+      {
+        "type": "video",
+        "url": "https://cdn1.telesco.pe/file/6ca2d20645.mp4?token=CA9BxQmqcLQ8AEDM7Z2hBX8Vnj8M7qWnIshMZBGMhn9g19K9AH9Xn2DSwUOoqPjU6b1Rp8XWE4ab_Tsri_og9ySuUkWBnZUQu5MILbt76b5QecqHPozGRXyk3CMvwkUsbDXYvRdntQvNeiJUGTZk11C0S4biKlAkiEgV6S1BsFCXc_f6lkPWNGWyDOb9iJt1nmwa05iGLDd8S6MHKkAnchsbQI1_UcanWVYH1TLZa8xzAt-7_uVYBY03N34qxTval0IPWPRBE-pelGRj14Mgb0dkdPehB6ca8KAo392cQ3_qC34ypqO4T06_yvg4TPUfC5RsA7iqwgkTkL12xZxSaDzoLYYGMqknLXWitR9ENcuYlvuH2_duRcW1gSNrDutwJRiNb4oohoOr2QiJZhWoYyGpijaw_6z9cGAq5qraeb67jIHbQJRGf3qFSIx1nXYKlYBH2IGEFbmyeDQT784STQ5YPI-eEt4U2NpNTzs5qqOhyJVQlX8AwFaoOXyE8JMF1U5N6F2kgYRk9lSL-fG7i4rS94h3rQJ8XKuOf9GXGF6tJT-wZRWgCS1AQJnzDxJQ0sz9GR52DM9Ho7mOsVJxsH0JrprSkZ-jLGCuNWz4izHcr0djjMAgjRxHVogYUkwXcmv5R27x7EdgEMGthHOr_gJwSqXM3BRMKCcD7HrBjy0",
+        "thumbnailUrl": "https://cdn1.telesco.pe/file/WUzFDaz4wU2hvkmBRo0YsU5QXw4S-ikAftI17npFgG7XFDh0cP8Sot5NRZCrBQY4EjniGayrGAN_e2hpM-_yuau3vvMGzuDkfFL-eDxyX0cMhzCbA-jYauAcQImqbkos4ErrJldLGpJFOJFM5K3_Exu4_qCdsZo6N8kb9sBd2QbCQD7CaixETUCTurvrpqLjToU9NDjLPMs-yilsnxJ2q2QWC8BKz5XUhXEAYbpuMbnWFGF2MhKFh7MKEV5uSrFlDT8WyHwsqSSCtM7XFSrJY5x6C-SaWFJyErTR0zdE9f-yM5bU6k5R0AqtaPaKLPhuDZNm4FPbaC2AJmEhnXKR0Q",
+        "duration": "0:18",
+        "messageUrl": "https://t.me/telegram/451"
+      }
+    ],
+    "mediaTypes": [
+      "video"
+    ],
+    "poll": null,
+    "html": "<b>Telegram Communities.</b> Several groups, channels and bots can now be <b>linked together</b> in a single community, where members can view and <b>join other chats</b> instantly.<br><br>July Features<br><a href=\"https://t.me/telegram/450\">1</a> • <b>2</b> •&nbsp;<a href=\"https://t.me/telegram/452\">3</a> •&nbsp;<a href=\"https://t.me/telegram/453\">4</a> •&nbsp;<a href=\"https://t.me/telegram/454\">More</a>",
+    "links": [
+      "https://t.me/telegram/450",
+      "https://t.me/telegram/452",
+      "https://t.me/telegram/453",
+      "https://t.me/telegram/454"
+    ],
+    "mentions": [],
+    "hashtags": [],
+    "scrapedAt": "2026-12-12T04:32:16.084Z"
   }
 ]
