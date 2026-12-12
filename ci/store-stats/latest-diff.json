@@ -1,24 +1,12 @@
 {
-  "checkedAt": "2026-12-11T04:48:29.605Z",
-  "previousCheckedAt": "2026-12-10T01:46:41.060Z",
+  "checkedAt": "2026-12-12T04:34:02.844Z",
+  "previousCheckedAt": "2026-12-11T04:48:29.605Z",
   "changes": [
     {
       "actor": "florida-sunbiz-scraper",
       "field": "totalRuns",
-      "before": 109,
-      "after": 110
-    },
-    {
-      "actor": "georgia-sos-scraper",
-      "field": "totalUsers",
-      "before": 8,
-      "after": 9
-    },
-    {
-      "actor": "georgia-sos-scraper",
-      "field": "totalRuns",
-      "before": 122,
-      "after": 123
+      "before": 110,
+      "after": 111
     }
   ]
 }
