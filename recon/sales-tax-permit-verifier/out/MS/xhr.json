@@ -1,0 +1,32 @@
+[
+  {
+    "m": "GET",
+    "url": "https://tap.dor.ms.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://tap.dor.ms.gov/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://tap.dor.ms.gov/?Check=1",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://tap.dor.ms.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://tap.dor.ms.gov/_/?Load=1&FAST_SCRIPT_VER__=1&FAST_VERLAST__=1.2JHC1VFF._._.xTHRF0BELAxLmADckhzPGMlm3Ro&FAST_VERLAST_SOURCE__=HTML%3A%20_%20%5BPage%3A415423029%5D%20%40%202026-12-13%2016%3A06%3A48.6088&FAST_CLIENT_WHEN__=1797199609173&FAST_CLIENT_WINDOW__=FWDC.WND-3eea-17d5-fa9a&FAST_CLIENT_A",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://tap.dor.ms.gov/_/EventOccurred",
+    "post": "Dd-a=&Dd-b=&Df-f=&LASTFOCUSFIELD__=l_Df-3-15&DOC_MODAL_ID__=0&EVENT__=Df-3-15&TYPE__=0&CLOSECONFIRMED__=false&SCREENWIDTH__=2&SCROLLPOSITIONS__=%7B%22%24window%22%3A%7B%22top%22%3A1047%2C%22left%22%3A0%7D%7D&FAST_SCRIPT_VER__=1&FAST_VERLAST__=2.2JHC1VFF._._._xvmooa2wF8VIr25_zA4-Nm2lEQ&FAST_VERLAST_SOURCE__=_%3APage%3A455087183%20%40%202026-12-13%2016%3A06%3A49.2391&FAST_CLIENT_WHEN__=1797199610119&FAST_CLIENT_WINDOW__=FWDC.WND-3eea-17d5-fa9a&FAST_CLIENT_AJAX_ID__=2&FAST_CLIENT_TRIGGER__=DocFieldLinkClick&FAST_CLIENT_SOURCE_ID__=Df-3-15&FAST_FINGERPRINT__=%7B%22fingerprintVersion%22%3A%222%22%2C%22fingerprintSuccess%22%3Atrue%2C%22fingerprintData%22%3A%5B%7B%22key%22%3A%22webRtc%22%2C%22value%22%3A%7B%22webRtcSupported%22%3Atrue%2C%22hasWebcam%22%3Afalse%2C%22hasMicrophone%22%3Afalse%2C%22hasSpeakers%22%3Afalse%2C%22screenCapturingSupported%22%3Atrue%2C%22sctpDataChannelsSupported%22%3Afalse%2C%22rtpDataChannelsSupported%22%3Afalse%2C%22audioContextSupported%22%3Atrue%2C%22mobileDevice%22%3Afalse%2C%22webSocketsSupported%22%3Atrue%2C%22webSocketsBlocked%22%3Afalse%2C%22canvasSupportsStreamCapturing%22%3Atrue%2C%22videoSupportsStreamCapturing%22%3Atrue%2C%22audioInputDevices%22%3A0%2C%22audioOutputDevices%22%3A0%2C%22videoInputDevices%22%3A0%2C%22osName%22%3A%22Linux%22%2C%22osVersion%22%3A%22-%22%2C%22browserName%22%3A%22Safari%22%2C%22browserVersion%22%3A537%2C%22privateBrowsing%22%3Afalse%7D%7D%2C%7B%22key%22%3A%22userAgent%22%2C%22value%22%3A%22Mozilla%2F5.0%20(X11%3B%20Lin"
+  }
+]

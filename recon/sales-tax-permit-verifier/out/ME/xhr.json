@@ -1,0 +1,42 @@
+[
+  {
+    "m": "GET",
+    "url": "https://revenue.maine.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://revenue.maine.gov/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://revenue.maine.gov/?Check=1",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://revenue.maine.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://revenue.maine.gov/_/?Load=1&FAST_SCRIPT_VER__=1&FAST_VERLAST__=1.P4NOCYIY._._.YjSmt603BYG-R0hmG4mit1jo_Vs&FAST_VERLAST_SOURCE__=HTML%3A%20_%20%5BPage%3A773374329%5D%20%40%202026-12-13%2017%3A07%3A27.5659&FAST_CLIENT_WHEN__=1797199648049&FAST_CLIENT_WINDOW__=FWDC.WND-da77-2349-6f35&FAST_CLIEN",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://revenue.maine.gov/_/EventOccurred",
+    "post": "Dd-a=&Dd-b=&Df-j=&LASTFOCUSFIELD__=l_Df-3-10&DOC_MODAL_ID__=0&EVENT__=Df-3-10&TYPE__=0&CLOSECONFIRMED__=false&SCREENWIDTH__=2&SCROLLPOSITIONS__=%7B%22%24window%22%3A%7B%22top%22%3A531%2C%22left%22%3A0%7D%7D&FAST_SCRIPT_VER__=1&FAST_VERLAST__=2.P4NOCYIY._._.CmTLBtaZfgWB43j7gNuJUvhQJyw&FAST_VERLAST_SOURCE__=_%3APage%3A1632036690%20%40%202026-12-13%2017%3A07%3A28.1194&FAST_CLIENT_WHEN__=1797199648955&FAST_CLIENT_WINDOW__=FWDC.WND-da77-2349-6f35&FAST_CLIENT_AJAX_ID__=2&FAST_CLIENT_TRIGGER__=DocFieldLinkClick&FAST_CLIENT_SOURCE_ID__=Df-3-10&FAST_FINGERPRINT__=%7B%22fingerprintVersion%22%3A%222%22%2C%22fingerprintSuccess%22%3Atrue%2C%22fingerprintData%22%3A%5B%7B%22key%22%3A%22webRtc%22%2C%22value%22%3A%7B%22webRtcSupported%22%3Atrue%2C%22hasWebcam%22%3Afalse%2C%22hasMicrophone%22%3Afalse%2C%22hasSpeakers%22%3Afalse%2C%22screenCapturingSupported%22%3Atrue%2C%22sctpDataChannelsSupported%22%3Afalse%2C%22rtpDataChannelsSupported%22%3Afalse%2C%22audioContextSupported%22%3Atrue%2C%22mobileDevice%22%3Afalse%2C%22webSocketsSupported%22%3Atrue%2C%22webSocketsBlocked%22%3Afalse%2C%22canvasSupportsStreamCapturing%22%3Atrue%2C%22videoSupportsStreamCapturing%22%3Atrue%2C%22audioInputDevices%22%3A0%2C%22audioOutputDevices%22%3A0%2C%22videoInputDevices%22%3A0%2C%22osName%22%3A%22Linux%22%2C%22osVersion%22%3A%22-%22%2C%22browserName%22%3A%22Safari%22%2C%22browserVersion%22%3A537%2C%22privateBrowsing%22%3Afalse%7D%7D%2C%7B%22key%22%3A%22userAgent%22%2C%22value%22%3A%22Mozilla%2F5.0%20(X11%3B%20Lin"
+  },
+  {
+    "m": "GET",
+    "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LdVqlYoAAAAAE9H4pl8gsds05M4SAavgZLq6jBt&co=aHR0cHM6Ly9yZXZlbnVlLm1haW5lLmdvdjo0NDM.&hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=normal&sa=verify&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=5ujq5kk5me4x",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://www.google.com/recaptcha/enterprise/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdVqlYoAAAAAE9H4pl8gsds05M4SAavgZLq6jBt&bft=0dAFcWeA57UZscFzWr-vuVejFHGRxXPQJcPEvwPpHPO4JOSTlLXcZzjsYQKmeHihzmCpHuC9cBrXxcfjBqsRRgaLGdBt5ICBhHgA",
+    "post": ""
+  }
+]

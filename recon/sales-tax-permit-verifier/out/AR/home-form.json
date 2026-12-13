@@ -1,0 +1,38 @@
+{
+  "title": "ATAP - Home",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-5",
+      "name": "Dd-5",
+      "label": "Username"
+    },
+    {
+      "tag": "INPUT",
+      "type": "password",
+      "id": "Dd-6",
+      "name": "Dd-6",
+      "label": "Password"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Df-a",
+      "name": "Df-a",
+      "label": "Search our online services"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Show/Hide Password"
+    },
+    {
+      "id": "Dd-7",
+      "text": "Log in"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\nArkansas Taxpayer Access Portal\nSupport\n\n\nATAP will be unavailable from 8:00 PM (CST) Friday, January 8, 2027 until 5:00 PM (CST) Saturday, January 9, 2027 to perform scheduled maintenance. We apologize for this inconvenience.\n\n\nShow/Hide Password\n\n\nLog in\n\n\nForgot username or password?\n\n\nNew to ATAP?\nSign Up\n\n\n\n\nIndividuals\nActions related to Individual Income Tax.\nLook Up My 1099-G\nSet Up Autopay on a Payment Agreement\nCheck Refund Status\nRespond to Identity Verification Request\n\n\nBusinesses\nRegister a Business or file a Corporate Income Tax Return.\nRegister a Business\nRegister a Remote Seller\nFile Corporation Income Tax\nView Business Closure Orders\nApply for Voluntary Disclosure\nSubmit a 1099 Bulk File\nSubmit a W2 Bulk File\n\n\nReal Estate Transfer Tax\nPurchase or verify a Real Estate Transfer stamp.\nPurchase Real Estate Transfer Stamp\nVerify Real Estate Transfer Stamp\n\n\nPayments\nMake an online payment now.\nMake a Payment (for All Tax Types)\nMake a Credit/Debit Card Payment (Only Available for Individual Income Tax - Third Party Fees Apply)\nRequest a Payment Agreement\n\n\nInquiries\nCheck the status of submitted requests or test a file upload.\nFind a Submission\nXML Return File Validation\nRespond to an Address Verification Request\nRespond to a Tax Filing Inquiry\nRespond to a Letter from DFA\n\n\nSales and Use\nSubmit applications and validations related to Sales and Use accounts.\nValidate Sales Tax Permit/Certificate/Farm ID Card\nSubmit Local Tax Rebate Claims\nApply/Recertify for Non-Profit Exemption Certificate\nApply/Recertify for Data Center Financial Incentive Certificate\nApply/Recertify for Lithium Extraction Financial Incentive Certificate\nApply/Renew for Farmer ID Card\nScroll for More\nDepartment of Finance and Administration\nContact Us Accessibility Privacy Security Acceptable Use FAQs"
+}

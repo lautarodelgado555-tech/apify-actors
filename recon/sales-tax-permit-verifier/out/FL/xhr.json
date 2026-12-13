@@ -1,0 +1,62 @@
+[
+  {
+    "m": "GET",
+    "url": "https://floridarevenue.com/taxes/taxesfees/Pages/annual_resale_certificate_sut.aspx",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-384HY2TB69&gtm=45je6c91v9123076803za208zd9123076803xf1&_p=1797199725629&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=73434433.1797199726&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1280x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://floridarevenue.com/_layouts/15/1033/styles/Themable/corev15.css?rev=mDUzGfgO2aHnLoh30SeNyw%3D%3DTAG0",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://floridarevenue.com/Style%20Library/en-US/Themable/Core%20Styles/controls15.css",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://floridarevenue.com/taxes/SiteAssets/gta.css",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://floridarevenue.com/_catalogs/masterpage/FDOR-Internet/css/style.css?nocache=31115",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://floridarevenue.com/_catalogs/masterpage/FDOR-Internet/css/jquery-ui.css?nocache=31115",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://floridarevenue.com/_catalogs/masterpage/FDOR-Internet/css/flexslider.css",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://floridarevenue.com/taxes/taxesfees/_api/SP.Web.GetContextWebThemeData?lcid=1033",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://floridarevenue.com/_api/web/lists/getbytitle('Alerts')/items?$select=ID,Title,Status,Color,StartDate,OData__EndDate,Link,Link_x0020_Display,Message,Scope&$filter=OData__ModerationStatus%20eq%200&$top=20",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://floridarevenue.com/rb_cbe39680-afcc-4931-8803-5e6dc7268eda?type=js3&sn=v_4_srv_4_sn_AF0C826C2B811B069461F456B592588A_perc_100000_ol_0_mul_1_app-3Aeab21aa5ab89a1e6_1_rcs-3Acss_0&svrid=4&flavor=post&vi=UKNPAQSDDWFMGAGRRCFMCMIKURFTFJOS-0&modifiedSince=1795451415618&bp=3&app=eab21aa5ab89a1e6&crc",
+    "post": "$a=1%7C2%7C_event_%7C1797199725190%7C_nosr_%7Cr%7Cno%2C1%7C3%7C_event_%7C1797199725190%7C_sr_%7Ctype%7Cinit%7Cfh%7CICANQVfqrux%2C1%7C4%7C_event_%7C1797199725194%7C_nosr_%7Cr%7Cnodoc%2C1%7C5%7C_event_%7C1797199725513%7C_sr_%7Ctype%7Cboot%7Csrad%7C0$rId=RID_189058853$rpId=1363050370$domR=1797199726543$tvn=%2Ftaxes%2Ftaxesfees%2FPages%2Fannual_resale_certificate_sut.aspx$tvt=1797199723690$tvm=i1%3Bk0%3Bh0$tvtrg=1$w=1280$h=900$sw=1280$sh=900$fd=b11-50^sgoogleanalytics$url=https%3A%2F%2Ffloridarevenue.com%2Ftaxes%2Ftaxesfees%2FPages%2Fannual_resale_certificate_sut.aspx$title=Florida%20Dept.%20of%20Revenue%20-%20Annual%20Resale%20Certificate%20for%20Sales%20Tax$latC=0$app=eab21aa5ab89a1e6$vi=UKNPAQSDDWFMGAGRRCFMCMIKURFTFJOS-0$fId=199725174_435$v=10343260715123811$vID=1797199725176UIJQJ6P6774FLUHMKB3855IE623HD1I2$nV=1$nVAT=1$rf=https%3A%2F%2Ffloridarevenue.com%2Ftaxes%2Ftaxesfees%2FPages%2Fannual_resale_certificate_sut.aspx$time=1797199727193"
+  },
+  {
+    "m": "POST",
+    "url": "https://floridarevenue.com/rb_cbe39680-afcc-4931-8803-5e6dc7268eda?type=js3&sn=v_4_srv_4_sn_AF0C826C2B811B069461F456B592588A_perc_100000_ol_0_mul_1_app-3Aeab21aa5ab89a1e6_1_rcs-3Acss_0&svrid=4&flavor=post&vi=UKNPAQSDDWFMGAGRRCFMCMIKURFTFJOS-0&modifiedSince=1795451415618&bp=3&app=eab21aa5ab89a1e6&crc",
+    "post": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1797199723690%7C1797199726546%7Cdn%7C452%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%2C2%7C16%7C_event_%7C1797199723690%7C_vc_%7CV%7C2409%5Epc%7CVCD%7C1050%7CVCDS%7C2%7CVCS%7C2908%7CVCO%7C3908%7CVCI%7C0%7CTS%7C0%7CVE%7C1000%5Ep39%5Ep400%5Eps%5Estd%3Anth-of-type%281%29%3Ea%3Afirst-child%3Eimg%3Afirst-child%7CS%7C1983%2C2%7C17%7C_event_%7C1797199723690%7C_wv_%7ClcpE%7CDIV%7ClcpSel%7Cdiv.header_right%7ClcpS%7C95160%7ClcpT%7C2448%7ClcpU%7Chttps%3A%2F%2Ffloridarevenue.com%2F_5Fcatalogs%2Fmasterpage%2FFDOR-Internet%2Fimages%2FDOR_5Fheader1.png%7ClcpLT%7C2339%7Cfcp%7C2432%7Cfp%7C1820%7Ccls%7C0%7Clt%7C0%7CfIS%7C3394%7CfID%7C1%2C2%7C6%7Cx%7Cxhr%7Cx%7C1797199725669%7C1797199725684%7Cdn%7C450%7Cxu%7C%2F_layouts%2F15%2F1033%2Fstyles%2FThemable%2Fcorev15.css%3Frev%3DmDUzGfgO2aHnLoh30SeNyw%253D%253DTAG0%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%7Cxrt%7Cb1797199725672e0f0g0h0i0j0k1l1m2v49271w340788X200T-1z11I1M-40909391V0%7Cxcs%7C14%7Cxce%7C15%2C2%7C7%7Cx%7Cxhr%7Cx%7C1797199725672%7C1797199725769%7Cdn%7C450%7Cxu%7C%2FStyle%2520Library%2Fen-US%2FThemable%2FCore%2520Styles%2Fcontrols15.css%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%7Cxrt%7Cb1797199725674e0f0g0h0i0j0k1l94m94u300v2785w9642X200T-2z11I1M-1582956124V0%7Cxcs%7C96%7Cxce%7C97%2C2%7C8%7Cx%7Cxhr%7Cx%7C1797199725674%7C1797199725881%7Cdn%7C450%7Cxu%7C%2Ftaxes%2FSiteAssets%2Fgta.css%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7"
+  }
+]

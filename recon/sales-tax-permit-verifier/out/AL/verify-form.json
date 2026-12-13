@@ -1,0 +1,40 @@
+{
+  "title": "My Alabama Taxes - MAT",
+  "inputs": [
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "Dd-8",
+      "name": "Dd-8",
+      "label": "Taxpayer ID Type",
+      "options": [
+        "=Required",
+        "FEIN=Federal Employer ID Number",
+        "ITIN=Individual Tax ID Number",
+        "SSN=Social Security Number"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-9",
+      "name": "Dd-9",
+      "label": "Taxpayer ID"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-a",
+      "name": "Dd-a",
+      "label": "Exempt Sales Account Number"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "Dd-b",
+      "text": "Search"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\nHELPCONTACT US\nMy Alabama Taxes\nGo back to\nMy Alabama Taxes\nExemption Certificate Status\nPlease contact the Sales and Use Tax Division at (334) 242-1490 if you have any questions.\nTaxpayer ID Type\nRequired\nFederal Employer ID Number\nIndividual Tax ID Number\nSocial Security Number\nTaxpayer ID\nExempt Sales Account Number\nSearch\n\nCopyright © ALDOR, all rights reserved. Please read our terms of use."
+}

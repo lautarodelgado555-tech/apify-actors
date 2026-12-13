@@ -1,0 +1,43 @@
+{
+  "title": "North Dakota Taxpayer Access Point",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-a",
+      "name": "Dd-a",
+      "label": "Username"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Df-f",
+      "name": "Df-f",
+      "label": "Filter services by keyword"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Open Chat"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "Dd-c",
+      "text": "Log in"
+    },
+    {
+      "id": "Dd-p-1",
+      "text": "Sign in with a passkey"
+    },
+    {
+      "id": "Dd-t",
+      "text": "Sign Up For Access"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\n \nOfficial Portal for\nNorth Dakota Office of State Tax Commissioner\nTAP\nOpen Chat\nSupport\n\n\nLog in\n\n\nForgot username?\n\n\nOr\n\n\nSign in with a passkey\n\n\nSign Up For Access\n\n\n\n\nBusinesses\nServices for your business\nMake a Payment\nApply for a Sales & Use or Withholding Account\nApply for an Alcohol License\nApply for a Fuel License\nPACT Act Reporting\nApply for a Motor Vehicle Additional Lease Charge Account\nTax Clearance Request\nView NDTAP Services for Businesses Brochure\n\n\nIndividuals\nServices for individuals\nMake a Payment\nPrimary Residence Credit\nWhere's My Refund?\nFind My 1099G\nIndividual Income Tax Electronic Filing Options\nWatercraft Use Tax Return\nTax Clearance Request\nView NDTAP Services for Individuals Brochure\n\n\nLookups and Inquiries\nSales & Use Permit Inquiry\nTax Levy Reporting Lookup\nSales & Use Rate Lookup\nAlcohol License Lookup\nMotor Fuels Lookup\nProperty Tax District Lookup\t\n\n\nRefund Services\nLookup and apply for refunds\nWhere's My Refund?\nCanadian Refunds\nLocal Tax Refunds\nSales Tax Refund - Exempt Online Purchases\nMotor Fuel Refunds\n\n\nUpdates and Changes\nMake an update or change to your tax account\nChange an Address\nUpdate Corporate Officers\nRespond to a Letter\n\n\nResources\nHelpful information and tools\nView Frequently Asked Questions\nView NDTAP Services for Individuals Brochure\nView NDTAP Services for Businesses Brochure\nView ND Tax Website\nTest W2 & 1099 Files\nScroll for More\nYour online session will timeout after 30 minutes of inactivity.\n\n\nNorth Dakota Office of State Tax Commissioner\nContact Us\nPrivacy Statement\nCopyright © 2014-2026 State of North Dakota - All rights reserved."
+}

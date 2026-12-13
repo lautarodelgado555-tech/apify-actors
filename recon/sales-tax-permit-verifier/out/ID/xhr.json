@@ -1,0 +1,32 @@
+[
+  {
+    "m": "GET",
+    "url": "https://tap.tax.idaho.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://tap.tax.idaho.gov/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://tap.tax.idaho.gov/?Check=1",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://tap.tax.idaho.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://tap.tax.idaho.gov/_/?Load=1&FAST_SCRIPT_VER__=1&FAST_VERLAST__=1.EVDVIG6L._._.iLMHZmUV9Ea5pI8V5O5UxSKLAgY&FAST_VERLAST_SOURCE__=HTML%3A%20_%20%5BPage%3A1050016242%5D%20%40%202026-12-13%2015%3A06%3A44.3536&FAST_CLIENT_WHEN__=1797199604564&FAST_CLIENT_WINDOW__=FWDC.WND-268b-5196-adda&FAST_CLIE",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://tap.tax.idaho.gov/_/EventOccurred",
+    "post": "Dd-a=&Dd-b=&Df-f=&LASTFOCUSFIELD__=l_Df-3-11&DOC_MODAL_ID__=0&EVENT__=Df-3-11&TYPE__=0&CLOSECONFIRMED__=false&SCREENWIDTH__=2&SCROLLPOSITIONS__=%7B%22%24window%22%3A%7B%22top%22%3A662%2C%22left%22%3A0%7D%7D&FAST_SCRIPT_VER__=1&FAST_VERLAST__=2.EVDVIG6L._._.W7AAabOaZD7bYvjbErjsQZCQf7A&FAST_VERLAST_SOURCE__=_%3APage%3A646055504%20%40%202026-12-13%2015%3A06%3A44.6019&FAST_CLIENT_WHEN__=1797199605355&FAST_CLIENT_WINDOW__=FWDC.WND-268b-5196-adda&FAST_CLIENT_AJAX_ID__=2&FAST_CLIENT_TRIGGER__=DocFieldLinkClick&FAST_CLIENT_SOURCE_ID__=Df-3-11&FAST_FINGERPRINT__=%7B%22fingerprintVersion%22%3A%222%22%2C%22fingerprintSuccess%22%3Atrue%2C%22fingerprintData%22%3A%5B%7B%22key%22%3A%22webRtc%22%2C%22value%22%3A%7B%22webRtcSupported%22%3Atrue%2C%22hasWebcam%22%3Afalse%2C%22hasMicrophone%22%3Afalse%2C%22hasSpeakers%22%3Afalse%2C%22screenCapturingSupported%22%3Atrue%2C%22sctpDataChannelsSupported%22%3Afalse%2C%22rtpDataChannelsSupported%22%3Afalse%2C%22audioContextSupported%22%3Atrue%2C%22mobileDevice%22%3Afalse%2C%22webSocketsSupported%22%3Atrue%2C%22webSocketsBlocked%22%3Afalse%2C%22canvasSupportsStreamCapturing%22%3Atrue%2C%22videoSupportsStreamCapturing%22%3Atrue%2C%22audioInputDevices%22%3A0%2C%22audioOutputDevices%22%3A0%2C%22videoInputDevices%22%3A0%2C%22osName%22%3A%22Linux%22%2C%22osVersion%22%3A%22-%22%2C%22browserName%22%3A%22Safari%22%2C%22browserVersion%22%3A537%2C%22privateBrowsing%22%3Afalse%7D%7D%2C%7B%22key%22%3A%22userAgent%22%2C%22value%22%3A%22Mozilla%2F5.0%20(X11%3B%20Linu"
+  }
+]

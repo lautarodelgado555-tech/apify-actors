@@ -1,0 +1,32 @@
+[
+  {
+    "m": "GET",
+    "url": "https://eservices.dor.nc.gov/salesdatabase/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://eservices.dor.nc.gov/salesdatabase/components/salesDatabaseInput.html",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://eservices.dor.nc.gov/salesdatabase/components/salesDatabasePageButton.html",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://eservices.dor.nc.gov/salesdatabase/components/errorMessages.html",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://eservices.dor.nc.gov/salesdatabase/components/unsupportedBrowserModal.html",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://eservices.dor.nc.gov/salesdatabase/components/previousPageButton.html",
+    "post": ""
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "title": "Oklahoma Taxpayer Access Point",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dc-o",
+      "name": "Dc-o",
+      "label": "Verification Code"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "action_0",
+      "text": "Cancel"
+    },
+    {
+      "id": "action_1",
+      "text": "Next"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\n\n\nSupport\nGo back to\nHome\n\n\nLog In\nPlease enter the verification code you received with your letter.\n\n\nVerification Code\nCancel\nNext\nTaxes\nIndividuals\nBusinesses\nMotor Vehicles\nAd Valorem\nForms\nInformation\nAbout\nNewsroom\nCareers\nReporting & Resources\nCalendar\nAssistance\nHelp Center\nAppointments\nContact Us\nFollow Us\n   \n© 2026 The State of Oklahoma | Terms of Use"
+}

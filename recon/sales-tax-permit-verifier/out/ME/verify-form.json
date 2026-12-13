@@ -1,0 +1,24 @@
+{
+  "title": "Home - Maine Tax Portal",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dc-q",
+      "name": "Dc-q",
+      "label": "One-Time Passcode"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "action_0",
+      "text": "Cancel"
+    },
+    {
+      "id": "action_1",
+      "text": "Next"
+    }
+  ],
+  "captcha": true,
+  "text": "Skip to Main Content\nMaine Revenue Services Online Tax Portal\nOpen Chat\nSupport\nGo back to\nHome\n\n\nLog In\nPlease enter the one-time passcode you received with your letter.\n\n\nOne-Time Passcode\n\n\n \nCancel\nNext\n\n\n\nMaine.gov | Frequently Asked Questions | Contact Information | Maine.gov Privacy Policy | MRS Privacy Policy\n\n\n"
+}

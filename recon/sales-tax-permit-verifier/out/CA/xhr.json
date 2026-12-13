@@ -1,0 +1,42 @@
+[
+  {
+    "m": "GET",
+    "url": "https://onlineservices.cdtfa.ca.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://onlineservices.cdtfa.ca.gov/GetWlbToken?WLB_REDIRECT=_%2f&WLB_SIG=UlR49vvrUcmVgHS95%2bHz9aZM2bQ2CfsRKK9g%2fj5e7Vo%3d",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://onlineservices.cdtfa.ca.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://onlineservices.cdtfa.ca.gov/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://onlineservices.cdtfa.ca.gov/?Check=1",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://onlineservices.cdtfa.ca.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://onlineservices.cdtfa.ca.gov/_/?Load=1&FAST_SCRIPT_VER__=1&FAST_VERLAST__=1._._.Ie8EzD2kzpJt_obWwcY8myzW1bs1&FAST_VERLAST_SOURCE__=HTML%3A+_+%5BPage%3A920901466%5D+%40+2026-12-13+14%3A07%3A31.9374&FAST_CLIENT_WHEN__=1797199652102&FAST_CLIENT_WINDOW__=FWDC.WND-9765-414b-d00c&FAST_CLIENT_AJAX_I",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://onlineservices.cdtfa.ca.gov/_/EventOccurred",
+    "post": "f-6=&f-7=&l-4=&LASTFOCUSFIELD__=l_m-1-4&DOC_MODAL_ID__=0&EVENT__=m-1-4&TYPE__=0&CLOSECONFIRMED__=false&FAST_SCRIPT_VER__=1&FAST_VERLAST__=2._._.ey4eidWZQ6WpiW92yt0IwalBZAM1&FAST_VERLAST_SOURCE__=_%3APage%3A827151415%20%40%202026-12-13%2014%3A07%3A32.1371&FAST_CLIENT_WHEN__=1797199652764&FAST_CLIENT_WINDOW__=FWDC.WND-9765-414b-d00c&FAST_CLIENT_AJAX_ID__=3&FAST_CLIENT_TRIGGER__=DocFieldLinkClick&FAST_CLIENT_SOURCE_ID__=m-1-4"
+  }
+]

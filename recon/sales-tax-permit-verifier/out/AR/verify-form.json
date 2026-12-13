@@ -1,0 +1,31 @@
+{
+  "title": "ATAP - Validate Sales Tax Permit",
+  "inputs": [
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "Dd-3",
+      "name": "Dd-3",
+      "label": "Document ID Type",
+      "options": [
+        "=Required",
+        "DCFIC=Data Center Financial Incentive Certificate",
+        "FARMID=Farm ID Card",
+        "LFIC=Lithium Financial Incentive Certificate",
+        "NPEC=Non-Profit Exemption Certificate",
+        "SITE=Sales & Use Permit",
+        "SST=Streamline Sales Tax ID"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-5",
+      "name": "Dd-5",
+      "label": "Document ID"
+    }
+  ],
+  "buttons": [],
+  "captcha": false,
+  "text": "Skip to Main Content\nArkansas Taxpayer Access Portal\nSupport\nGo back to\nHome\nDocument Inquiry\nDocument ID Type\nRequired\nData Center Financial Incentive Certificate\nFarm ID Card\nLithium Financial Incentive Certificate\nNon-Profit Exemption Certificate\nSales & Use Permit\nStreamline Sales Tax ID\nDocument ID\n\t\nDepartment of Finance and Administration\nContact Us Accessibility Privacy Security Acceptable Use FAQs\nATAP - Validate Sales Tax Permit"
+}

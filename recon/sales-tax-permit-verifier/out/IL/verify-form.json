@@ -1,0 +1,64 @@
+{
+  "title": "MyTax Illinois",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-6",
+      "name": "Dd-6",
+      "label": "Select your account type"
+    },
+    {
+      "tag": "INPUT",
+      "type": "radio",
+      "id": "Dd-8",
+      "name": "Dd-9",
+      "label": "License Number"
+    },
+    {
+      "tag": "INPUT",
+      "type": "radio",
+      "id": "Dd-a",
+      "name": "Dd-9",
+      "label": "City"
+    },
+    {
+      "tag": "INPUT",
+      "type": "radio",
+      "id": "Dd-b",
+      "name": "Dd-9",
+      "label": "County"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-c",
+      "name": "Dd-c",
+      "label": "License Number"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Help"
+    },
+    {
+      "id": "",
+      "text": "Contact"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "",
+      "text": "Toggle Combobox"
+    },
+    {
+      "id": "action_CTLSTD_0",
+      "text": "Search"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\nIDOR Home\nIDES Home\nHelp\nContact\nPrivacy Policy\nSupport\nGo back to\nHome\nGame License Verification\nView has errors.\n\t\t\n\nCheck if a Gaming License is Verified\n\n\nSelect your account type\nToggle Combobox\n\n\n\t\t\n\nSelect one of the following search types\n\n\nLicense Number\nCity\nCounty\n\t\nLicense Number\nSearch"
+}

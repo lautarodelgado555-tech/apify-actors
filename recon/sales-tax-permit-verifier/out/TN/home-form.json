@@ -1,0 +1,31 @@
+{
+  "title": "TNTAP",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-5",
+      "name": "Dd-5",
+      "label": "Username"
+    },
+    {
+      "tag": "INPUT",
+      "type": "password",
+      "id": "Dd-6",
+      "name": "Dd-6",
+      "label": "Password"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Show/Hide Password"
+    },
+    {
+      "id": "Dd-7",
+      "text": "Log in"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\n \nTNTAP\nOpen the Assistant\nSupport\nImportant: Due to statewide IT upgrades scheduled for December 12 and December 13, TNTAP may experience temporary outages. We apologize for any inconvenience.\n\n\nShow/Hide Password\n\n\nLog in\n\n\nForgot username or password?\n\n\nNew to TNTAP?\nCreate a Logon\n\n\nPayments\nMake an online payment towards an existing balance or account.\nMake a Payment\n\n\nReturns\nFile a return.\nView Return Links\n\n\nRegistration\nRenew or register with the Department\nView Registration Links\n\n\nExemptions\nComplete an exemption application\nView Exemption Links\n\n\nApproved Brands & Products\nOfficial listings of approved alcohol and beer brands, and tobacco and vapor products, organized by category and regulatory criteria.\nView Approved Brands and Products Lists\n\n\nInformation / Help\nLook up information, request a refund, or submit a report.\nView Options\nScroll for More\nTN.gov Services TN.gov Directory Transparent TN Web Policies\nAbout Tennessee Title VI Accessibility Help & Contact Survey"
+}

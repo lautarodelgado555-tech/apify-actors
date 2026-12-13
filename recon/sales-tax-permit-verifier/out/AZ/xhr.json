@@ -1,0 +1,37 @@
+[
+  {
+    "m": "GET",
+    "url": "https://www.aztaxes.gov/Home/LicenseVerification",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://www.aztaxes.gov/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.20489220778933181:1797194118:2nkkYkPlC-KY7L6KDMEUHXdpujOYlMj4E9KpUXRGT0U/a69849c8dbe15024",
+    "post": "y8pOteqWnVMseUTrjZS3bMlOCiOac35f2lFaCIj-3-tL6t97g5d9KeaQIamFyNlwOblpsCL0-uXxhfwMSHRATDLlTTFFGjRNE9YnEmAu7bPwgu+RVquvf1icqLP15QExUkATP9EzKRqMAu0LTboCLQrZiQl6bXQixmDx4xEkqto3WCWk-8xNMRgoxU-Xh++QP62YobH-U-RE89E12cAk8ARLg+9JLV47YNlEKtyMW7l2sGKO9N9tbLDxQlvLhJSybtqa5+2+zgSi1fveeIkv7parimBH-wkHkLb0mis5YTwzX8INCNCH1w3cUW756bt8jqtW10s8W8lVU8QWmp9MaJn67FFLAoa5KtrxAm1Lo+CA9iBPqSLXIQKT67CrMk9-gxbKo9A34-dm1H9vxcL7hnoOm-z-3847WtuCCij6TdhmWawTBdyZsu4GYFYUJPJ9SwmsPlQbtqOSZjhxmCcjH29rcNzemsGKNf8aDTdkif5g2-DDw6L-I9HMXrza1AL1SrG18atcPxxnazKMLLcTkVuZLP2Big4WXudGT1yMrRa1hl-sSO3KIJmwfhKy8WQcMuJoCDVaMTeLXdxMOyq5rDnS2gK1v9XoeLn0HELHvPxoAvbiD4t85zz37SsPS+CGnm+RBRBgwAt-GWPaHnwhe7k5xag0KBZRHWY9DSPDE9n9zZdzVQM3D0nD7VB-Gpi2G9bgV++F-TQObWTkmF-0vlIlwQZi+VJq7G4cpoAgxWDDabznwIjy1NVmdc1-ft2vBKqI0NaZCLoIynBars1z2dfvqQ2x8JB6qJbGbhsLg1+2p7lF5pWCNID8aMEJYg-2Cpoe4uZsTL7sdTcxeJ1y9SqaKbUuQYV6kNko0I7JBWbUZCsh8ksAypRthFHQYDfpQMIX9nte+UNcI71JoS2kpXofPrHkFEQ3phSDiTxrm7V8MpouR7y5-w9ueEBFT3tR-TFLsTjuV6TVycPbsgHnHEdYqUa1g0LMRRHKBLKpJc8M5Ha4uHJgdAb8L4Lin9bcTlcTHxuNh+ywArr103kcIbPH4NyEWsszYqwDNAbjD1tV6EwoVFMu6PLxl3ElGRlP3VB2QldSmzCNTVdsSLmCMAAQv3Ph0A13bTgiQMk6mQI8fZSaSxNboEAY0PDT7t0+G7o1+Ut5T8LhbCkOefMKqXVikoZpNmGAolyOU9QiI8B8TPmQPzkey1lb7kkBAAChWfCSMuQLCqfUjRhjeVvnMGPgbli5Tz-kCmSf9sMt2Y-muPztCGEUDjoLcgBAlql+bXvJpl3hzjGTJ4jQ2eMkNIg+UoaX7BDisnmeF--kXbpevgE5zU3o6Fg5v1E9QKXv0Rw+Ep0OlHHp6k8QE7hh8fgh65d-fDWOd52DDFksfjcdJlhjzxI0CTQnP8RUXzZf3g5WncEn3EckN507x2TItH9zLdL+4-ai91N9yNGdOT1kYzgnxVjISpO7I7Qj3N7H2HuyeDH8RJvPaDEXwWGivhjbKXDz"
+  },
+  {
+    "m": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-TLTHTELQMR&gtm=45je6ca0h2v9184190029za208zd9184190029xf1&_p=1797199715535&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=384739133.1797199716&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1280x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://www.aztaxes.gov/cdn-cgi/rum?",
+    "post": "{\"startTime\":1797199714642,\"pageloadId\":\"c573b012-0279-4355-b88f-fc07259f8b47\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://www.aztaxes.gov/Home/LicenseVerification\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"160\",\"bv\":\"160\"},\"memory\":{\"totalJSHeapSize\":16100000,\"usedJSHeapSize\":11900000,\"jsHeapSizeLimit\":3760000000},\"firstPaint\":928,\"firstContentfulPaint\":928,\"timingsV2\":{\"nextHopProtocol\":\"h2\",\"domainLookupStart\":2,\"domainLookupEnd\":22,\"connectStart\":22,\"connectEnd\":42,\"secureConnectionStart\":24,\"requestStart\":43,\"responseStart\":346,\"responseEnd\":348,\"domInteractive\":927,\"domComplete\":3055,\"loadEventStart\":3055,\"loadEventEnd\":3056,\"finalResponseHeadersStart\":346,\"firstInterimResponseStart\":0,\"transferSize\":7168,\"decodedBodySize\":24852},\"siteToken\":\"c1eb1694b2334c8d869573158a3c28d9\",\"st\":2}"
+  },
+  {
+    "m": "GET",
+    "url": "https://www.aztaxes.gov/Home/LicenseVerification",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-TLTHTELQMR&gtm=45je6ca0h2v9184190029za208zd9184190029xf1&_p=1797199720208&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=384739133.1797199716&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1280x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://www.aztaxes.gov/cdn-cgi/rum?",
+    "post": "{\"startTime\":1797199718558,\"pageloadId\":\"2d85854a-0e08-4d1e-988f-073ccc8715f1\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://www.aztaxes.gov/Home/LicenseVerification\",\"referrer\":\"https://www.aztaxes.gov/Home/LicenseVerification\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"160\",\"bv\":\"160\"},\"memory\":{\"totalJSHeapSize\":16100000,\"usedJSHeapSize\":11900000,\"jsHeapSizeLimit\":3760000000},\"firstPaint\":1680,\"firstContentfulPaint\":1680,\"timingsV2\":{\"nextHopProtocol\":\"h2\",\"domainLookupStart\":2,\"domainLookupEnd\":2,\"connectStart\":2,\"connectEnd\":2,\"secureConnectionStart\":2,\"requestStart\":2,\"responseStart\":98,\"responseEnd\":99,\"domInteractive\":1656,\"domComplete\":1769,\"loadEventStart\":1769,\"loadEventEnd\":1770,\"finalResponseHeadersStart\":98,\"firstInterimResponseStart\":0,\"transferSize\":6740,\"decodedBodySize\":23738},\"siteToken\":\"c1eb1694b2334c8d869573158a3c28d9\",\"st\":2}"
+  }
+]

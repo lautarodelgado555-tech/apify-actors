@@ -1,0 +1,24 @@
+{
+  "title": "My Nevada Tax - Verify License or Permit",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-a",
+      "name": "Dd-a",
+      "label": "Enter the location ID listed on the State Tax Permit"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Open Chat"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\nOpen Chat\nSupport\nGo back to\nHome\n\n\nVerify a Permit\n\n\nEnter the location ID listed on the State Tax Permit\n\n\nExample: (##########-### or #############)\nYou can find your Location ID in the top right corner of your permit.\nNevada Department of Taxation\nPrivacy Notice\nNevada ADA Assistance\nContact the Department\n© 2026 State of Nevada Department of Taxation\nMy Nevada Tax - Verify License or Permit"
+}

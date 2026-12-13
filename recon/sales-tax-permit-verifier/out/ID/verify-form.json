@@ -1,0 +1,52 @@
+{
+  "title": "Idaho TAP - Validate a Permit",
+  "inputs": [
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "Dv-a",
+      "name": "Dv-a",
+      "label": "Permit type",
+      "options": [
+        "=Required",
+        "15=Cigarette Tax",
+        "39=E911 Fee",
+        "12=Greater Boise Auditorium Tax",
+        "41=Idaho Falls Auditorium Tax",
+        "44=Mountain Community Auditorium Tax",
+        "43=Nampa Auditorium Tax",
+        "42=Pocatello/Chubbuck Auditorium Tax",
+        "08=Sales & Use Tax",
+        "13=Tobacco Tax",
+        "11=Travel & Convention Tax"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dv-b",
+      "name": "Dv-b",
+      "label": "Permit number"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "action_5",
+      "text": "Cancel"
+    },
+    {
+      "id": "action_6",
+      "text": "Previous"
+    },
+    {
+      "id": "action_7",
+      "text": "Next"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\nIdaho Official Government Website\nIdaho State Tax Commission\nContact Us\nHelp\nTAP\nSupport\nGo back to\nHome\nValidate a Permit\nPermit Information\n\n\nValidate A Permit\n\n\n\n\nPlease select the permit type and enter the permit number you are searching for.\n\nPermit type\nRequired\nCigarette Tax\nE911 Fee\nGreater Boise Auditorium Tax\nIdaho Falls Auditorium Tax\nMountain Community Auditorium Tax\nNampa Auditorium Tax\nPocatello/Chubbuck Auditorium Tax\nSales & Use Tax\nTobacco Tax\nTravel & Convention Tax\n\n\nPermit number\nCancel\nPrevious\nNext\nIdaho.gov\nAccessibility\nCybersecurity\nPrivacy\nLegal Notices\nSecurity\nIdaho TAP - Validate a Permit"
+}

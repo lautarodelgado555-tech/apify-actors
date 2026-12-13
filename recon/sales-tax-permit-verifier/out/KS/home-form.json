@@ -1,0 +1,38 @@
+{
+  "title": "Kansas Department of Revenue || Exemption Certificate",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "s",
+      "name": "query",
+      "label": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "sTaxAcctNum",
+      "name": "sTaxAcctNum",
+      "label": "Your Kansas Tax Registration Number"
+    },
+    {
+      "tag": "INPUT",
+      "type": "submit",
+      "id": "",
+      "name": "",
+      "label": ""
+    }
+  ],
+  "buttons": [
+    {
+      "id": "search_submit",
+      "text": "Search"
+    },
+    {
+      "id": "",
+      "text": "Search"
+    }
+  ],
+  "captcha": true,
+  "text": "HOME\nABOUT\nNEWS\nCONTACT\nCUSTOMER SERVICE CENTER\n Search\nPERSONAL TAX\nTax forms\nFile your state taxes online\nHomestead information and forms\nWhere is my refund\nK-4 Withholding form\nMake a tax payment\nName and address change\nPayment plan requests\nPay Delinquent Tax Debt Online\nCopy of prior-year tax documents\nTax Practitioners\nResolve tax issues\nTax clearance\nFrequently asked questions\nTax Policy and Statistical Reports\nSee all topics here\nBUSINESS TAX\nBusiness tax forms\nCharitable Gaming\nSales tax information\nLocal sales rates and changes\nFile withholding and sales tax online\nDestination-based sales tax information\nBusiness registration online\nExemption Certificates\nLiquor Tax\nTax Policy and Statistical Reports\nAddress tax rate locator\nWeb services\nMake a tax payment\nCopy of prior-year tax documents\nPayment plan requests\nTax clearance\nWithholding tax\nFrequently asked questions\nSee all topics here\nFORMS\nBusiness Tax Forms\nIndividual Tax Forms\nELECTRONIC SERVICES\nMISCELLANEOUS\nList of State holidays when offices are closed\nRecord requests\nI'm being audited, what now?\nEmployment\nTax Delinquencies\nMisclassification\nStatistics\nSpecial Events: Craft Shows, Trade Shows, Etc.\nPetition for Abatement (PFA)\nCopy of prior-year tax documents\nVoluntary Agreements\nExemption Certificate\n\nEnter your Sales or Use Tax Registration number to access the excemption certificate validation page.\n\nYour Kansas Tax Registration Number  (000-0000000000-00)\nQUICK LINKS\nABOUT\nCAREERS\nNEWS\nPOLICY LIBRARY\nCONTACT US\nFOLLOW US\n \n \n\n© COPYRIGHT 2026 . KANSAS DEPARTMENT OF REVENUE. ALL RIGHTS RESERVED. R V T A X W E B 0 3"
+}

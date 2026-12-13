@@ -1,0 +1,35 @@
+{
+  "title": "Mississippi Department of Revenue - TAP",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-5",
+      "name": "Dd-5",
+      "label": "Permit Type"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-6",
+      "name": "Dd-6",
+      "label": "Permit ID"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "",
+      "text": "Toggle Combobox"
+    },
+    {
+      "id": "Dd-9",
+      "text": "Search Permit"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\nSupport\nGo back to\nHome\n\t\n\nMississippi Department of Revenue Permit Lookup\n\n\nPermit Numbers issued by the Department of Revenue may only be used by the business, or entity, they are assigned to. The verification look up does not provide the business identity due to laws governing taxpayer confidentiality. You may wish to obtain a copy of your customer's permit for your tax records.\n\n\nPermit Type\nToggle Combobox\n\t\n\nPermit ID\n\t\n\nSearch Permit\n\t\n\nRegular system updates occur on Sundays. There may be intermittent downtime for 10-15 minutes during these updates.\n\n\nMississippi Department of Revenue | Help | Security | Contact Us"
+}

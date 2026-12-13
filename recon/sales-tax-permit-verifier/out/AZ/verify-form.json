@@ -1,0 +1,31 @@
+{
+  "title": "License Verification",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "LicenseNumber",
+      "name": "LicenseNumber",
+      "label": "Transaction Privilege Tax License Number:"
+    },
+    {
+      "tag": "INPUT",
+      "type": "submit",
+      "id": "idSubmit",
+      "name": "",
+      "label": ""
+    }
+  ],
+  "buttons": [
+    {
+      "id": "idSubmit",
+      "text": "Submit"
+    },
+    {
+      "id": "",
+      "text": ""
+    }
+  ],
+  "captcha": false,
+  "text": "Skip To Main Content\nState of Arizona Department of Revenue\nHome\n \nLicense Verification\n \nIndividual\n \nHelp\n \nAZ Links\n \nLogin\n \nLicense Verification\n\n• Enter the eight digit transaction privilege tax license number that you would like to verify. After entering the number, click Submit.\n\n\n\nTransaction Privilege Tax License Number:\n \n \n \n | \nPrivacy\n | \nAccessibility\n | © 2026 Arizona Department of Revenue"
+}

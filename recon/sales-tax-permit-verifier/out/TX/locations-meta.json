@@ -1,0 +1,450 @@
+{
+  "id" : "3kx8-uryv",
+  "name" : "All Permitted Sales Tax Locations and Local Sales Tax Responsibility",
+  "assetType" : "dataset",
+  "attribution" : "Texas Comptroller of Public Accounts",
+  "attributionLink" : "https://comptroller.texas.gov/",
+  "averageRating" : 0,
+  "createdAt" : 1540478139,
+  "description" : "This file includes all sales tax outlets, and local tax responsibility, in Texas which have been active during the last four years. Inactive outlets will include an Out-of-Business date.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 242187,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 39902646,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1692825640,
+  "publicationGroup" : 15612926,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1796673969,
+  "rowsUpdatedBy" : "rpyr-842j",
+  "tableId" : 19266182,
+  "totalTimesRated" : 0,
+  "viewCount" : 36699,
+  "viewLastModified" : 1782759514,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1565614958,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 5721166,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1565614958,
+    "targetAudience" : "public",
+    "workflowId" : 1858,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1565614958,
+      "failureCount" : 0,
+      "startedAt" : 1565614958,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "fpiq-yg3w",
+      "displayName" : "CIS Team"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 580106741,
+    "name" : "Taxpayer Number",
+    "dataTypeName" : "text",
+    "description" : "A unique account number which is used to identify the taxpayer's account.",
+    "fieldName" : "tp_number",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976771,
+    "format" : { }
+  }, {
+    "id" : 580106742,
+    "name" : "Taxpayer Name",
+    "dataTypeName" : "text",
+    "description" : "Taxpayer's registered name on the account.",
+    "fieldName" : "tp_name",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976775,
+    "format" : { }
+  }, {
+    "id" : 580106743,
+    "name" : "Taxpayer Address",
+    "dataTypeName" : "text",
+    "description" : "Street number and name or Post Office Box used for mailing purposes.",
+    "fieldName" : "tp_address",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976768,
+    "format" : { }
+  }, {
+    "id" : 580106744,
+    "name" : "Taxpayer City",
+    "dataTypeName" : "text",
+    "description" : "City name used for mailing purposes, i.e. postal city.",
+    "fieldName" : "tp_city",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976746,
+    "format" : { }
+  }, {
+    "id" : 580106745,
+    "name" : "Taxpayer State",
+    "dataTypeName" : "text",
+    "description" : "State abbreviation used for mailing purposes, i.e. state.",
+    "fieldName" : "tp_state",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976748,
+    "format" : { }
+  }, {
+    "id" : 580106746,
+    "name" : "Taxpayer Zip Code",
+    "dataTypeName" : "text",
+    "description" : "Five digit Zip Code used for mailing purposes.",
+    "fieldName" : "tp_zip",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976762,
+    "format" : { }
+  }, {
+    "id" : 580106747,
+    "name" : "Taxpayer ZIP +4",
+    "dataTypeName" : "text",
+    "description" : "Four digit code used for mailing purposes.",
+    "fieldName" : "tp_zip4",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976755,
+    "format" : { }
+  }, {
+    "id" : 580106748,
+    "name" : "Taxpayer County",
+    "dataTypeName" : "text",
+    "description" : "County code for mailing purposes. Only Texas counties will have a code listed.",
+    "fieldName" : "tp_county",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976744,
+    "format" : { }
+  }, {
+    "id" : 580106749,
+    "name" : "Organization Type",
+    "dataTypeName" : "text",
+    "description" : "Two character code used to identify type of entity.",
+    "fieldName" : "org_type",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976767,
+    "format" : { }
+  }, {
+    "id" : 580106750,
+    "name" : "Location Number",
+    "dataTypeName" : "text",
+    "description" : "Combined with taxpayer number, a unique number to identify the location.",
+    "fieldName" : "loc_number",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976772,
+    "format" : { }
+  }, {
+    "id" : 580106751,
+    "name" : "Location Name",
+    "dataTypeName" : "text",
+    "description" : "The location's name.",
+    "fieldName" : "loc_name",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976751,
+    "format" : { }
+  }, {
+    "id" : 580106752,
+    "name" : "Location Address Number",
+    "dataTypeName" : "text",
+    "description" : "The location's street number.",
+    "fieldName" : "address_number",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976773,
+    "format" : { }
+  }, {
+    "id" : 580106753,
+    "name" : "Location Address Text",
+    "dataTypeName" : "text",
+    "description" : "The location's street name.",
+    "fieldName" : "address_text",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976759,
+    "format" : { }
+  }, {
+    "id" : 580106754,
+    "name" : "Permit Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date the permit was issued.",
+    "fieldName" : "permit_date",
+    "position" : 15,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80027571,
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 580106755,
+    "name" : "Jurisdiction City",
+    "dataTypeName" : "text",
+    "description" : "The city associated with the location’s physical address.",
+    "fieldName" : "juris_city",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 81191032,
+    "format" : { }
+  }, {
+    "id" : 580106756,
+    "name" : "Postal City",
+    "dataTypeName" : "text",
+    "description" : "The city associated with the location’s postal address.",
+    "fieldName" : "loc_city",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976760,
+    "format" : { }
+  }, {
+    "id" : 580106757,
+    "name" : "Location State",
+    "dataTypeName" : "text",
+    "description" : "The location's state.",
+    "fieldName" : "loc_state",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976769,
+    "format" : { }
+  }, {
+    "id" : 580106758,
+    "name" : "Location Zip Code",
+    "dataTypeName" : "text",
+    "description" : "The location's 5 digit zip code.",
+    "fieldName" : "loc_zip",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976774,
+    "format" : { }
+  }, {
+    "id" : 580106759,
+    "name" : "Location ZIP +4",
+    "dataTypeName" : "text",
+    "description" : "The location's 4 digit zip +4 code.",
+    "fieldName" : "loc_zip4",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976763,
+    "format" : { }
+  }, {
+    "id" : 580106760,
+    "name" : "Location County",
+    "dataTypeName" : "text",
+    "description" : "The location's county.",
+    "fieldName" : "loc_county",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976770,
+    "format" : { }
+  }, {
+    "id" : 580106761,
+    "name" : "NAICS Code",
+    "dataTypeName" : "text",
+    "description" : "North American Industry Classification System code to identify type of business.",
+    "fieldName" : "naics",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976753,
+    "format" : { }
+  }, {
+    "id" : 580106762,
+    "name" : "Inside/Outside City limits",
+    "dataTypeName" : "text",
+    "description" : "Y = Inside city limits; N = Outside city limits",
+    "fieldName" : "loc_juris",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 71175351,
+    "format" : { }
+  }, {
+    "id" : 580106763,
+    "name" : "City Tax Authority ID",
+    "dataTypeName" : "text",
+    "description" : "Unique tax authority code if the location is inside city limits.",
+    "fieldName" : "city_taid",
+    "position" : 24,
+    "renderTypeName" : "text",
+    "tableColumnId" : 71136026,
+    "format" : { }
+  }, {
+    "id" : 580106764,
+    "name" : "Mass Transit Authority 1 ID",
+    "dataTypeName" : "text",
+    "description" : "Unique tax authority code if the location is inside a transit authority.",
+    "fieldName" : "mass_transit_auth1_taid",
+    "position" : 25,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976745,
+    "format" : { }
+  }, {
+    "id" : 580106765,
+    "name" : "Mass Transit Authority 2 ID",
+    "dataTypeName" : "text",
+    "description" : "Unique tax authority code if the location is inside a 2nd transit authority.",
+    "fieldName" : "mass_transit_auth2_taid",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976757,
+    "format" : { }
+  }, {
+    "id" : 580106766,
+    "name" : "County Authority ID ",
+    "dataTypeName" : "text",
+    "description" : "Unique tax authority code if the location is inside a taxing county",
+    "fieldName" : "county_taid",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976758,
+    "format" : { }
+  }, {
+    "id" : 580106767,
+    "name" : "SPD 1 Authority ID",
+    "dataTypeName" : "text",
+    "description" : "Unique tax authority code if the location is inside a taxing special purpose district.",
+    "fieldName" : "special_purp_dist1_taid",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976766,
+    "format" : { }
+  }, {
+    "id" : 580106768,
+    "name" : "SPD 2 Authority ID",
+    "dataTypeName" : "text",
+    "description" : "Unique tax authority code if the location is inside a 2nd taxing special purpose district.",
+    "fieldName" : "special_purp_dist2_taid",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976756,
+    "format" : { }
+  }, {
+    "id" : 580106769,
+    "name" : "SPD 3 Authority ID",
+    "dataTypeName" : "text",
+    "description" : "Unique tax authority code if the location is inside a 3rd taxing special purpose district",
+    "fieldName" : "special_purp_dist3_taid",
+    "position" : 30,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976776,
+    "format" : { }
+  }, {
+    "id" : 580106770,
+    "name" : "SPD 4 Authority ID",
+    "dataTypeName" : "text",
+    "description" : "Unique tax authority code if the location is inside a 4th taxing special purpose district",
+    "fieldName" : "special_purp_dist4_taid",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 83546408,
+    "format" : { }
+  }, {
+    "id" : 580106771,
+    "name" : "Unique Authority ID",
+    "dataTypeName" : "text",
+    "description" : "Unique tax authority code if the location is inside a unique \"combined\" area of taxing city",
+    "fieldName" : "unique_taid",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70976749,
+    "format" : { }
+  }, {
+    "id" : 580106772,
+    "name" : "First Sales Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Date the location started doing business.",
+    "fieldName" : "first_sale_date",
+    "position" : 33,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80018303,
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 580106773,
+    "name" : "Out of Business Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Date the location stopped doing business.",
+    "fieldName" : "out_of_business_date",
+    "position" : 34,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 80018302,
+    "format" : {
+      "view" : "date"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Dataset Category" : {
+        "Agency" : "Texas Comptroller of Public Accounts",
+        "Category Tile" : "Government and Taxes"
+      },
+      "Microsite" : {
+        "Tags" : "Government and Taxes",
+        "Microsite" : "Texas Comptroller of Public Accounts"
+      }
+    },
+    "filterCondition" : {
+      "metadata" : {
+        "advanced" : true,
+        "unifiedVersion" : 2
+      },
+      "type" : "operator",
+      "value" : "AND"
+    },
+    "rowIdentifier" : 580106740,
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "rpyr-842j",
+    "displayName" : "CPA",
+    "screenName" : "CPA",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "rpyr-842j",
+    "displayName" : "CPA",
+    "screenName" : "CPA",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "sales tax", "permit", "permit holders" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

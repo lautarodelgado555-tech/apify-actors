@@ -1,0 +1,37 @@
+[
+  {
+    "m": "GET",
+    "url": "https://mynvtax.nv.gov/tap/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://mynvtax.nv.gov/tap/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://mynvtax.nv.gov/tap/?Check=1",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://mynvtax.nv.gov/tap/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://mynvtax.nv.gov/tap/_/?Load=1&FAST_SCRIPT_VER__=1&FAST_VERLAST__=1.6533CTUN._._.uS0y01GB7BP8VRPHSEF4pVhT8_I&FAST_VERLAST_SOURCE__=HTML%3A%20_%20%5BPage%3A1926755774%5D%20%40%202026-12-13%2014%3A07%3A05.8580&FAST_CLIENT_WHEN__=1797199626262&FAST_CLIENT_WINDOW__=FWDC.WND-6943-4390-7357&FAST_CLI",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://mynvtax.nv.gov/tap/_/SetProperties",
+    "post": "DOC_MODAL_ID__=0&EVENT_TYPE__=0&CONTROL__=Dd&TYPE__=WebAuthNCredentialRequest&TARGET__=Dd-q-1&SCROLLPOSITIONS__=&VALUES%5Bconditional%5D=true&FAST_SCRIPT_VER__=1&FAST_VERLAST__=2.6533CTUN._._.n7xnuB6trcWUTW7by48jPKZiZqE&FAST_VERLAST_SOURCE__=_%3APage%3A35477078%20%40%202026-12-13%2014%3A07%3A06.3445&FAST_CLIENT_WHEN__=1797199626439&FAST_CLIENT_WINDOW__=FWDC.WND-6943-4390-7357&FAST_CLIENT_AJAX_ID__=2&FAST_CLIENT_TRIGGER__=&FAST_CLIENT_SOURCE_ID__="
+  },
+  {
+    "m": "POST",
+    "url": "https://mynvtax.nv.gov/tap/_/EventOccurred",
+    "post": "Dd-a=&Dd-b=&Df-k=&LASTFOCUSFIELD__=l_Df-3-11&DOC_MODAL_ID__=0&EVENT__=Df-3-11&TYPE__=0&CLOSECONFIRMED__=false&SCREENWIDTH__=2&SCROLLPOSITIONS__=%7B%22%24window%22%3A%7B%22top%22%3A991%2C%22left%22%3A0%7D%7D&FAST_SCRIPT_VER__=1&FAST_VERLAST__=3.6533CTUN._._.2C-ZwRxFdcmEly6EA6mP1W8ezLE&FAST_VERLAST_SOURCE__=_%3ASetProperties%3A1200377783%20%40%202026-12-13%2014%3A07%3A06.5537&FAST_CLIENT_WHEN__=1797199627405&FAST_CLIENT_WINDOW__=FWDC.WND-6943-4390-7357&FAST_CLIENT_AJAX_ID__=3&FAST_CLIENT_TRIGGER__=DocFieldLinkClick&FAST_CLIENT_SOURCE_ID__=Df-3-11&FAST_FINGERPRINT__=%7B%22fingerprintVersion%22%3A%222%22%2C%22fingerprintSuccess%22%3Atrue%2C%22fingerprintData%22%3A%5B%7B%22key%22%3A%22webRtc%22%2C%22value%22%3A%7B%22webRtcSupported%22%3Atrue%2C%22hasWebcam%22%3Afalse%2C%22hasMicrophone%22%3Afalse%2C%22hasSpeakers%22%3Afalse%2C%22screenCapturingSupported%22%3Atrue%2C%22sctpDataChannelsSupported%22%3Afalse%2C%22rtpDataChannelsSupported%22%3Afalse%2C%22audioContextSupported%22%3Atrue%2C%22mobileDevice%22%3Afalse%2C%22webSocketsSupported%22%3Atrue%2C%22webSocketsBlocked%22%3Afalse%2C%22canvasSupportsStreamCapturing%22%3Atrue%2C%22videoSupportsStreamCapturing%22%3Atrue%2C%22audioInputDevices%22%3A0%2C%22audioOutputDevices%22%3A0%2C%22videoInputDevices%22%3A0%2C%22osName%22%3A%22Linux%22%2C%22osVersion%22%3A%22-%22%2C%22browserName%22%3A%22Safari%22%2C%22browserVersion%22%3A537%2C%22privateBrowsing%22%3Afalse%7D%7D%2C%7B%22key%22%3A%22userAgent%22%2C%22value%22%3A%22Mozilla%2F5.0%20(X11"
+  }
+]

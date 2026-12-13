@@ -1,0 +1,31 @@
+{
+  "title": "Revenue Online – State of Colorado",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "radio",
+      "id": "Dd-6_0",
+      "name": "Dd-6",
+      "label": "No"
+    },
+    {
+      "tag": "INPUT",
+      "type": "radio",
+      "id": "Dd-6_1",
+      "name": "Dd-6",
+      "label": "Yes"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Ask DORi"
+    },
+    {
+      "id": "",
+      "text": "Help"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\nRevenue Online\nAsk DORi\nHelp\nGo back to\nHome\n\n\nSelect the Number of Licenses or Certificates to Verify\n\n\nVerify a single license? Select \"No\" to verify multiple licenses.\nVerify a single license? Select \"No\" to verify multiple licenses.\nNo\nYes\nState Website\nRevenue Website\nTaxation Website\nPrivacy and Security Policy\nAccessibility\nContact Us\nWebsite Feedback"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Verify Sales Tax Exemption",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "search",
+      "id": "searchip",
+      "name": "stq",
+      "label": "Search"
+    },
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "IDTYPE",
+      "name": "formFields[0].value",
+      "label": "ID Type:",
+      "options": [
+        "=",
+        "900003=CENTRAL REGISTRATION NUMBER",
+        "900004=SALES AND USE TAX EXEMPTION CERTIFICATE NUMBER"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "IDVALUE",
+      "name": "formFields[1].value",
+      "label": "ID Value:"
+    }
+  ],
+  "buttons": [],
+  "captcha": true,
+  "text": "Skip to main content\nTranslate\nMaryland Tax Connect Home\nMaryland Tax Connect Home Verify Sales Tax Exemption\nVerify Sales and Use Tax Registration or Exemption \n\nBusinesses are often confronted with customers who wish to make purchases tax free, either because they intend to resell the item and charge the sales tax or because they are making a purchase for an organization possessing a tax-exempt card issued by the State Comptroller's Office.\n\nSelect the ID type from the drop-down menu. Then enter either an 8-digit Maryland Central Registration number or a Sales and Use Tax exemption certificate number. You cannot search by Federal Employer Identification Number (FEIN).\n\nOther individuals may fall under the Diplomatic Tax Exemption Program, which provides sales and use, occupancy, food, airline, gas, and utility tax exemptions to eligible foreign officials on assignment in the United States. Verification of a Diplomatic Tax Exemption card is available through the Tax Card Verification Database on the U.S Department of State website.\n\nClick here for a list of Direct Pay Permit holders.\n\nSearch Criteria\n* indicates required field\nID Type:\nCENTRAL REGISTRATION NUMBER\nSALES AND USE TAX EXEMPTION CERTIFICATE NUMBER\nID Value:\nClear\nSearch\nCancel\n© 2026 Comptroller of Maryland. All Rights Reserved.\nContact Us\nPrivacy Statement\nAccessibility\nTranslate Disclaimer\n    "
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Registry of Sales and Use Tax Numbers",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "accountID",
+      "name": "accountID",
+      "label": "Account ID/SST ID #"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "tpName",
+      "name": "tpName",
+      "label": "Taxpayer Name"
+    },
+    {
+      "tag": "INPUT",
+      "type": "number",
+      "id": "numOfResults",
+      "name": "numOfResults",
+      "label": "Number of Results"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "submitButton",
+      "text": "Submit"
+    },
+    {
+      "id": "clearButton",
+      "text": "Clear"
+    }
+  ],
+  "captcha": false,
+  "text": "Registry of Sales and Use Tax Numbers\nClose\nHelp and FAQs\nTerms and Conditions\n\n\n\n\nThe Registry of Sales and Use Tax Numbers contains the names and account ID and SST IDs, as applicable, of all active sales and use tax accounts maintained in the Department's records.\n\nThis database may not contain taxpayers who registered with the Department but are not required to file sales and use tax returns. If you are unable to determine the status of an account using this search function you can contact the Department toll-free at 1-877-252-3052 for additional assistance.\n\nAccount ID/SST ID #\nTaxpayer Name\nNumber of Results\nSubmit\nClear\n\nEnter an account ID number, SST ID number or a name for a taxpayer in one of the fields above and press the 'Submit' button to search for account information.  You can control the amount of search results that you will receive by changing the number in the 'Number of Results' box (enter '0' to see all available results). There is a limit of 500 results returned.\n\nIf you search by account ID, you must enter the complete nine-digit sales and use tax account ID number.  If you search by SST ID, you must enter the complete number beginning with an \"S\" followed by an eight-digit number.\n\nIf you search by taxpayer name, you must enter the complete name as it appears in our database.  Our search function allows wildcards before and after a phrase or word. You may use an * if you are uncertain of the exact name.  For example the entry 'DOE*' would return 'DOE INC' and 'DOE JOHN'.  The entry '*DOE*' would return 'JOHN DOE INC'.\n\nSearches by taxpayer name for individuals require that you enter the last name followed by the first name or use an *.   For example to find 'JANE DOE', enter 'DOE JANE', 'DOE*', or '*JANE'."
+}

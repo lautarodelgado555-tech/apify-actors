@@ -1,0 +1,31 @@
+{
+  "title": "MyTax DC",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dc-9",
+      "name": "Dc-9",
+      "label": "Notice Number"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dc-b",
+      "name": "Dc-b",
+      "label": "Last 4 digits of Taxpayer ID"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "Dc-d",
+      "text": "Search"
+    }
+  ],
+  "captcha": false,
+  "text": "Skip to Main Content\nDC Office of Tax and Revenue\nMyTax DC\nSupport\nGo back to\nHome\n\t\n\nClean Hands Certificate Search\n\n\nPlease enter the 10 digit notice number of the certificate (Example: L1234567890) and the last 4 digits of the taxpayer's ID in the fields below, then click 'Search.'\n\n\nNotice Number\n\t\n \n\n\nLast 4 digits of Taxpayer ID\n\t\n \n\n\nSearch\n\t\n Accessibility Privacy and Security Terms and Conditions About DC.Gov "
+}

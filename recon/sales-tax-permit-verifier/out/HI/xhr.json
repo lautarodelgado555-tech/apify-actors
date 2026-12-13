@@ -1,0 +1,37 @@
+[
+  {
+    "m": "GET",
+    "url": "https://hitax.hawaii.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://hitax.hawaii.gov/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://hitax.hawaii.gov/?Check=1",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://hitax.hawaii.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://hitax.hawaii.gov/_/?Load=1&FAST_SCRIPT_VER__=1&FAST_VERLAST__=1.6OGQRGWW._._.BS2bKECY_zFm9NCyVNmGQqqSzFI&FAST_VERLAST_SOURCE__=HTML%3A%20_%20%5BPage%3A1025068080%5D%20%40%202026-12-13%2012%3A07%3A44.6227&FAST_CLIENT_WHEN__=1797199665033&FAST_CLIENT_WINDOW__=FWDC.WND-3393-d091-bc7f&FAST_CLIEN",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://hitax.hawaii.gov/_/SetProperties",
+    "post": "DOC_MODAL_ID__=0&EVENT_TYPE__=0&CONTROL__=Dd&TYPE__=WebAuthNCredentialRequest&TARGET__=Dd-p-1&SCROLLPOSITIONS__=&VALUES%5Bconditional%5D=true&FAST_SCRIPT_VER__=1&FAST_VERLAST__=2.6OGQRGWW._._.JGu-B1hXwj0ovqyHhJ1OoKopRb4&FAST_VERLAST_SOURCE__=_%3APage%3A1097728506%20%40%202026-12-13%2012%3A07%3A45.1199&FAST_CLIENT_WHEN__=1797199665216&FAST_CLIENT_WINDOW__=FWDC.WND-3393-d091-bc7f&FAST_CLIENT_AJAX_ID__=2&FAST_CLIENT_TRIGGER__=&FAST_CLIENT_SOURCE_ID__="
+  },
+  {
+    "m": "POST",
+    "url": "https://hitax.hawaii.gov/_/EventOccurred",
+    "post": "Dd-a=&Dd-b=&Df-k=&LASTFOCUSFIELD__=l_Df-3-22&DOC_MODAL_ID__=0&EVENT__=Df-3-22&TYPE__=0&CLOSECONFIRMED__=false&SCREENWIDTH__=2&SCROLLPOSITIONS__=%7B%22%24window%22%3A%7B%22top%22%3A1454%2C%22left%22%3A0%7D%7D&FAST_SCRIPT_VER__=1&FAST_VERLAST__=3.6OGQRGWW._._.ei4ldiuWa8bEx_IfUlOPlwuPXrA&FAST_VERLAST_SOURCE__=_%3ASetProperties%3A293081714%20%40%202026-12-13%2012%3A07%3A45.3427&FAST_CLIENT_WHEN__=1797199665971&FAST_CLIENT_WINDOW__=FWDC.WND-3393-d091-bc7f&FAST_CLIENT_AJAX_ID__=3&FAST_CLIENT_TRIGGER__=DocFieldLinkClick&FAST_CLIENT_SOURCE_ID__=Df-3-22&FAST_FINGERPRINT__=%7B%22fingerprintVersion%22%3A%222%22%2C%22fingerprintSuccess%22%3Atrue%2C%22fingerprintData%22%3A%5B%7B%22key%22%3A%22webRtc%22%2C%22value%22%3A%7B%22webRtcSupported%22%3Atrue%2C%22hasWebcam%22%3Afalse%2C%22hasMicrophone%22%3Afalse%2C%22hasSpeakers%22%3Afalse%2C%22screenCapturingSupported%22%3Atrue%2C%22sctpDataChannelsSupported%22%3Afalse%2C%22rtpDataChannelsSupported%22%3Afalse%2C%22audioContextSupported%22%3Atrue%2C%22mobileDevice%22%3Afalse%2C%22webSocketsSupported%22%3Atrue%2C%22webSocketsBlocked%22%3Afalse%2C%22canvasSupportsStreamCapturing%22%3Atrue%2C%22videoSupportsStreamCapturing%22%3Atrue%2C%22audioInputDevices%22%3A0%2C%22audioOutputDevices%22%3A0%2C%22videoInputDevices%22%3A0%2C%22osName%22%3A%22Linux%22%2C%22osVersion%22%3A%22-%22%2C%22browserName%22%3A%22Safari%22%2C%22browserVersion%22%3A537%2C%22privateBrowsing%22%3Afalse%7D%7D%2C%7B%22key%22%3A%22userAgent%22%2C%22value%22%3A%22Mozilla%2F5.0%20(X11"
+  }
+]
