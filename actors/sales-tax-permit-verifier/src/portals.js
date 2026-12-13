@@ -111,7 +111,10 @@ async function readResult(page, before, overrides = {}) {
     const after = await bodyText(page);
     const added = newLines(before, after);
     const { pairs } = await tablesOf(page);
-    const fields = mapFields(pairs);
+    // Some portals print the answer as "Label: value" lines (Idaho: "Legal Name: ACME CO").
+    const linePairs = Object.fromEntries(added.split('\n')
+        .map((l) => l.match(/^([A-Za-z][\w ()#/&.'-]{1,40}?)\s*:\s*(\S.{0,200})$/)).filter(Boolean).map((m) => [m[1], m[2]]));
+    const fields = mapFields({ ...linePairs, ...pairs });
     let result = overrides.invalid?.test(added) ? 'invalid' : overrides.valid?.test(added) ? 'valid' : classify(added, fields);
     if (result === 'valid' && overrides.invalid?.test(after)) result = 'invalid';
     const message = added.split('\n').filter((l) => !/^(skip to main|support|go back|open chat|privacy|accessibility)/i.test(l)).slice(0, 8).join(' | ');
