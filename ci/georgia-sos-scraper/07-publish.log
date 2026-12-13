@@ -1,6 +1,6 @@
 publishing lautarodelgado~georgia-sos-scraper from actors/georgia-sos-scraper/.actor/store.json
-current: isPublic=false pricing=["PAY_PER_EVENT"]
-listing ok: Georgia Secretary of State Business Search Scraper | ["BUSINESS","LEAD_GENERATION"]
+current: isPublic=true pricing=["PAY_PER_EVENT"]
+listing ok: Georgia Good Standing & Annual Registration Check | ["BUSINESS","LEAD_GENERATION"]
 pricing already set, leaving it alone
 permissions ok: LIMITED_PERMISSIONS exampleInput=set
-visibility ok: isPublic=false
+visibility ok: isPublic=true
