@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-13T20:17:13.212Z",
+  "name": "tiendanube-scraper",
+  "isPublic": true,
+  "pricing": [
+    "PAY_PER_EVENT"
+  ],
+  "stats": {
+    "totalBuilds": 13,
+    "totalRuns": 142,
+    "totalUsers": 12,
+    "totalUsers7Days": 1,
+    "totalUsers30Days": 4,
+    "totalUsers90Days": 5,
+    "lastRunStartedAt": "2026-12-02T14:20:27.264Z",
+    "actorReviewCount": 0,
+    "actorReviewRating": 0,
+    "bookmarkCount": 0,
+    "publicActorRunStats30Days": {
+      "ABORTED": 1,
+      "FAILED": 1,
+      "SUCCEEDED": 52,
+      "TIMED-OUT": 0,
+      "TOTAL": 54
+    }
+  }
+}
