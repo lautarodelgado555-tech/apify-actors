@@ -31,7 +31,7 @@
     "note": null,
     "source": "Texas Comptroller of Public Accounts, Active Sales Tax Permit Holders (data.texas.gov)",
     "sourceUrl": "https://comptroller.texas.gov/taxes/sales/taxpayer-search.php",
-    "checkedAt": "2026-12-13T22:41:58.364Z"
+    "checkedAt": "2026-12-13T22:48:36.498Z"
   },
   {
     "state": "HI",
@@ -57,15 +57,15 @@
     "note": null,
     "source": "Hawaii Department of Taxation, Hawaii Tax Online, Search Tax Licenses",
     "sourceUrl": "https://hitax.hawaii.gov/_/",
-    "checkedAt": "2026-12-13T22:42:04.225Z"
+    "checkedAt": "2026-12-13T22:48:42.334Z"
   },
   {
     "state": "ID",
     "stateName": "Idaho",
     "permitNumber": "000236926",
     "normalizedNumber": "000236926",
-    "result": "error",
-    "isValid": null,
+    "result": "valid",
+    "isValid": true,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -75,20 +75,20 @@
     "permitType": null,
     "businessNameGiven": "Western States Equipment",
     "businessNameMatches": null,
-    "stateMessage": null,
+    "stateMessage": "Results | Permit Number: 000236926 | This is a valid Sales & Use Tax permit number for: | Legal Name: WESTERN STATES EQUIPMENT CO | This page displays the legal and business (DBA) name associated with a permit number of the sales tax account you enter if that number is valid. This doesn't guarantee that the buyer qualifies for a claimed exemption. | Read our Sales Tax page for more information.",
     "details": null,
-    "note": "Could not get an answer from the Idaho portal (locator.evaluate: Timeout 30000ms exceeded.). Not charged; try again later.",
+    "note": null,
     "source": "Idaho State Tax Commission TAP, Validate a Permit",
     "sourceUrl": "https://tap.tax.idaho.gov/_/",
-    "checkedAt": "2026-12-13T22:43:37.012Z"
+    "checkedAt": "2026-12-13T22:48:49.212Z"
   },
   {
     "state": "ID",
     "stateName": "Idaho",
     "permitNumber": "239347200",
     "normalizedNumber": "239347200",
-    "result": "error",
-    "isValid": null,
+    "result": "invalid",
+    "isValid": false,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -98,11 +98,11 @@
     "permitType": null,
     "businessNameGiven": "Western States Equipment",
     "businessNameMatches": null,
-    "stateMessage": null,
+    "stateMessage": "Results | Permit Number: 239347200 | This is not a valid Sales & Use Tax permit number. | Please verify that your permit number is correct. | This page displays the legal and business (DBA) name associated with a permit number of the sales tax account you enter if that number is valid. This doesn't guarantee that the buyer qualifies for a claimed exemption. | Read our Sales Tax page for more information.",
     "details": null,
-    "note": "Could not get an answer from the Idaho portal (locator.evaluate: Timeout 30000ms exceeded.). Not charged; try again later.",
+    "note": null,
     "source": "Idaho State Tax Commission TAP, Validate a Permit",
     "sourceUrl": "https://tap.tax.idaho.gov/_/",
-    "checkedAt": "2026-12-13T22:45:09.590Z"
+    "checkedAt": "2026-12-13T22:48:56.129Z"
   }
 ]
