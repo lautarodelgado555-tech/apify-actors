@@ -1,0 +1,124 @@
+{
+  "data": {
+    "id": "ojg0Spvxumfh3Rapz",
+    "actId": "WypRBtkwW8fH12dDE",
+    "userId": "ejg6JY7N3cozjC5Ny",
+    "startedAt": "2026-12-13T20:16:49.746Z",
+    "finishedAt": "2026-12-13T20:16:53.714Z",
+    "status": "SUCCEEDED",
+    "statusMessage": "30 messages from 3 channels; free plan limits applied",
+    "isStatusMessageTerminal": true,
+    "meta": {
+      "origin": "API",
+      "userAgent": "curl/8.18.0"
+    },
+    "stats": {
+      "inputBodyLen": 245,
+      "migrationCount": 0,
+      "rebootCount": 0,
+      "restartCount": 0,
+      "durationMillis": 3805,
+      "resurrectCount": 0,
+      "runTimeSecs": 3.805,
+      "metamorph": 0,
+      "computeUnits": 0.0021138888888888887,
+      "memAvgBytes": 64704679.387618184,
+      "memMaxBytes": 108953600,
+      "memCurrentBytes": 0,
+      "cpuAvgUsage": 48.06314835289637,
+      "cpuMaxUsage": 92.3654832596336,
+      "cpuCurrentUsage": 0,
+      "netRxBytes": 133057,
+      "netTxBytes": 47050
+    },
+    "options": {
+      "build": "latest",
+      "timeoutSecs": 900,
+      "memoryMbytes": 2048,
+      "maxTotalChargeUsd": 5,
+      "maxItems": null,
+      "isMaxTotalChargeUsdSetByUser": false,
+      "diskMbytes": 4096
+    },
+    "buildId": "ZDuRSlTh7ah8kYSu9",
+    "exitCode": 0,
+    "defaultKeyValueStoreId": "lpCDtyYpRbtlaIVvd",
+    "defaultDatasetId": "Cco4EdhXMIfliOiHT",
+    "defaultRequestQueueId": "EFOBcotCTGTPmezzF",
+    "storageIds": {
+      "keyValueStores": {
+        "default": "lpCDtyYpRbtlaIVvd"
+      },
+      "datasets": {
+        "default": "Cco4EdhXMIfliOiHT"
+      },
+      "requestQueues": {
+        "default": "EFOBcotCTGTPmezzF"
+      }
+    },
+    "pricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "createdAt": "2026-10-14T02:18:07.395Z",
+      "startedAt": "2026-10-14T02:18:07.395Z",
+      "apifyMarginPercentage": 0.2,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "message": {
+            "eventTitle": "Message returned",
+            "eventDescription": "One message from a public Telegram channel returned to the dataset. Failed channels, private channels and empty results are never charged.",
+            "isPrimaryEvent": true,
+            "eventPriceUsd": 0.001
+          }
+        }
+      }
+    },
+    "chargedEventCounts": {
+      "message": 30
+    },
+    "platformUsageBillingModel": "USER",
+    "accountedChargedEventCounts": {
+      "message": 0
+    },
+    "standby": null,
+    "generalAccess": "FOLLOW_USER_SETTING",
+    "buildNumber": "0.1.19",
+    "containerUrl": "https://5px6qs01kqzk.runs.apify.net",
+    "usage": {
+      "ACTOR_COMPUTE_UNITS": 0.0021138888888888887,
+      "DATASET_READS": 0,
+      "DATASET_WRITES": 30,
+      "KEY_VALUE_STORE_READS": 1,
+      "KEY_VALUE_STORE_WRITES": 2,
+      "KEY_VALUE_STORE_LISTS": 0,
+      "REQUEST_QUEUE_READS": 0,
+      "REQUEST_QUEUE_WRITES": 0,
+      "DATA_TRANSFER_INTERNAL_GBYTES": 0.000029092654585838318,
+      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000029966235160827637,
+      "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+      "PROXY_SERPS": 0,
+      "PROXY_UNBLOCKER_UNITS": 0
+    },
+    "usageTotalUsd": 0.0006852256575392352,
+    "usageUsd": {
+      "ACTOR_COMPUTE_UNITS": 0.0004227777777777778,
+      "DATASET_READS": 0,
+      "DATASET_WRITES": 0.00015000000000000001,
+      "KEY_VALUE_STORE_READS": 0.000005,
+      "KEY_VALUE_STORE_WRITES": 0.0001,
+      "KEY_VALUE_STORE_LISTS": 0,
+      "REQUEST_QUEUE_READS": 0,
+      "REQUEST_QUEUE_WRITES": 0,
+      "DATA_TRANSFER_INTERNAL_GBYTES": 0.000001454632729291916,
+      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000005993247032165528,
+      "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+      "PROXY_SERPS": 0,
+      "PROXY_UNBLOCKER_UNITS": 0
+    },
+    "consoleUrl": "https://console.apify.com/view/runs/ojg0Spvxumfh3Rapz",
+    "output": {
+      "messages": "https://api.apify.com/v2/datasets/Cco4EdhXMIfliOiHT/items?signature=MC4wLjFkelFGcHJzZWwxTUV5Z3g5aDRZSQ",
+      "messagesCsv": "https://api.apify.com/v2/datasets/Cco4EdhXMIfliOiHT/items?format=csv&signature=MC4wLjFkelFGcHJzZWwxTUV5Z3g5aDRZSQ",
+      "summary": "https://api.apify.com/v2/key-value-stores/lpCDtyYpRbtlaIVvd/records/SUMMARY?signature=rE7emkL8OxOrUFldpypc"
+    }
+  }
+}
