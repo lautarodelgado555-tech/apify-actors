@@ -37,7 +37,7 @@ jobs:
       - name: Install Chromium for Playwright
         run: |
           if grep -q '"playwright"' "$ACTOR_DIR/package.json"; then
-            (cd "$ACTOR_DIR" && npx playwright install --with-deps chromium) > "$OUT/03-firefox.log" 2>&1 || echo "exit $?" >> "$OUT/03-firefox.log"
+            (cd "$ACTOR_DIR" && (npx playwright install --with-deps chromium || (echo "with-deps failed, retrying without system deps" && npx playwright install chromium))) > "$OUT/03-firefox.log" 2>&1 || echo "exit $?" >> "$OUT/03-firefox.log"
           else echo "not needed" > "$OUT/03-firefox.log"; fi
       - name: Local runs against the live source
         run: |
