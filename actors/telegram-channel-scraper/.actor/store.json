@@ -8,25 +8,39 @@
   ],
   "seoTitle": "Telegram Channel Scraper - Public Posts & Monitor",
   "seoDescription": "Telegram channel scraper for public channels: complete history, date ranges, keyword filters and incremental monitoring. Views, reactions, forwards, polls, links.",
-  "isPublic": false,
+  "isPublic": true,
   "events": {
     "message": {
       "eventTitle": "Message returned",
       "eventDescription": "One message from a public Telegram channel returned to the dataset. Failed channels, private channels, empty results and the Actor start are never charged.",
       "eventTieredPricingUsd": {
-        "FREE": { "tieredEventPriceUsd": 0.001 },
-        "BRONZE": { "tieredEventPriceUsd": 0.001 },
-        "SILVER": { "tieredEventPriceUsd": 0.0008 },
-        "GOLD": { "tieredEventPriceUsd": 0.0005 },
-        "PLATINUM": { "tieredEventPriceUsd": 0.0005 },
-        "DIAMOND": { "tieredEventPriceUsd": 0.0005 }
+        "FREE": {
+          "tieredEventPriceUsd": 0.001
+        },
+        "BRONZE": {
+          "tieredEventPriceUsd": 0.001
+        },
+        "SILVER": {
+          "tieredEventPriceUsd": 0.0008
+        },
+        "GOLD": {
+          "tieredEventPriceUsd": 0.0005
+        },
+        "PLATINUM": {
+          "tieredEventPriceUsd": 0.0005
+        },
+        "DIAMOND": {
+          "tieredEventPriceUsd": 0.0005
+        }
       },
       "isPrimaryEvent": true
     }
   },
   "permissionLevel": "LIMITED_PERMISSIONS",
   "exampleInput": {
-    "channels": ["telegram"],
+    "channels": [
+      "telegram"
+    ],
     "maxMessages": 20
   }
 }

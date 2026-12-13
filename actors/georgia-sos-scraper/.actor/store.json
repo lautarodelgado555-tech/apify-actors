@@ -1,24 +1,36 @@
 {
-  "title": "Georgia Secretary of State Business Search Scraper",
-  "description": "Search Georgia's eCorp business registry by name, control number, registered agent or officer. Get status and good-standing flag, addresses, registered agent, officers and whether the annual registration is filed, due or late.",
+  "title": "Georgia Good Standing & Annual Registration Check",
+  "description": "Check Georgia companies in the Secretary of State eCorp registry: good standing, annual registration filed, due or late (April 1 deadline, $25 late fee), registered agent and officers. Search by name, control number, agent or officer.",
   "categories": [
     "BUSINESS",
     "LEAD_GENERATION"
   ],
-  "seoTitle": "Georgia SOS Business Search Scraper + Annual Registration",
-  "seoDescription": "Scrape Georgia's Secretary of State eCorp registry: search by name, control number, agent or officer. Get status, good standing, agent, officers and annual registration status.",
-  "isPublic": false,
+  "seoTitle": "Georgia SOS Business Search, Good Standing & Annual Report",
+  "seoDescription": "Check Georgia companies in the SOS eCorp registry: good standing, annual registration due or late, registered agent and officers. For KYB and CPA firms.",
+  "isPublic": true,
   "events": {
     "result": {
       "eventTitle": "Entity record",
       "eventDescription": "One Georgia business entity returned, with details when enabled.",
       "eventTieredPricingUsd": {
-        "FREE": { "tieredEventPriceUsd": 0.005 },
-        "BRONZE": { "tieredEventPriceUsd": 0.005 },
-        "SILVER": { "tieredEventPriceUsd": 0.0045 },
-        "GOLD": { "tieredEventPriceUsd": 0.004 },
-        "PLATINUM": { "tieredEventPriceUsd": 0.004 },
-        "DIAMOND": { "tieredEventPriceUsd": 0.004 }
+        "FREE": {
+          "tieredEventPriceUsd": 0.005
+        },
+        "BRONZE": {
+          "tieredEventPriceUsd": 0.005
+        },
+        "SILVER": {
+          "tieredEventPriceUsd": 0.0045
+        },
+        "GOLD": {
+          "tieredEventPriceUsd": 0.004
+        },
+        "PLATINUM": {
+          "tieredEventPriceUsd": 0.004
+        },
+        "DIAMOND": {
+          "tieredEventPriceUsd": 0.004
+        }
       },
       "isPrimaryEvent": true
     }

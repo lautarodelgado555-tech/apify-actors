@@ -1,4 +1,8 @@
-# Georgia Secretary of State Business Search Scraper
+# Georgia Good Standing & Annual Registration Check (Secretary of State eCorp)
+
+**Is this Georgia company in good standing, and has it filed its annual registration?** Paste one company or a whole client list and get the answer from the Georgia Secretary of State registry in one run, with the April 1 deadline and $25 late fee worked out for you.
+
+**Typical use:** an accounting or compliance firm checks every Georgia client before April 1 and sees at a glance which ones still owe the annual registration (`annualReportStatus` = `due` or `late_fee_applies`). Schedule it monthly to catch status changes.
 
 Search the Georgia Secretary of State Corporations Division registry (**eCorp**) and get clean, structured records: entity status with a normalized **good standing** flag, formation date, jurisdiction, principal office address, registered agent and address, officers, and the **annual registration status** (filed, due, or late).
 
@@ -141,3 +145,7 @@ This Actor reads public records published by the Georgia Secretary of State, Cor
 ## En español
 
 Scraper del registro de empresas de Georgia (EE. UU.): busca por nombre, número de control, agente registrado u oficial y devuelve estado, indicador de buena situación, domicilio, agente registrado, oficiales y el estado del registro anual (presentado, pendiente o con recargo). Sin login ni CAPTCHA, solo datos públicos. No está afiliado ni respaldado por la Secretaría de Estado de Georgia.
+
+---
+
+Found this Actor useful? A quick rating on its Apify Store page helps other people find it. Missing a field or a feature? Open an issue on the Actor page and I'll look at it.

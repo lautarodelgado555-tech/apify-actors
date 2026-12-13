@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "tiendanube-scraper",
   "title": "Tiendanube / Nuvemshop Product & Store Scraper",
-  "description": "Scrape Tiendanube (Nuvemshop in Brazil) stores: products, prices, variants, stock, installments, images and categories, plus public store contacts. Incremental mode returns only new or changed products.",
+  "description": "Scrape any Tiendanube / Nuvemshop store: products, prices, variants, stock and images, or store contacts (email, WhatsApp, Instagram) for prospecting. Track competitor prices with incremental runs that return and charge only changes.",
   "version": "0.1",
   "buildTag": "latest",
   "input": "./input_schema.json",

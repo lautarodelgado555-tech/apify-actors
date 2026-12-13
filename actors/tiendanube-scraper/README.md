@@ -154,3 +154,7 @@ Platform cost of a run (the Actor uses plain HTTP, no browser): a test run on th
 ## More Actors by this developer
 
 - [Florida Sunbiz Scraper](https://apify.com/lautarodelgado/florida-sunbiz-scraper): Florida business entities, status and annual report checks.
+
+---
+
+Found this Actor useful? A quick rating on its Apify Store page helps other people find it. Missing a field or a feature? Open an issue on the Actor page and I'll look at it.

@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "georgia-sos-scraper",
-  "title": "Georgia Secretary of State Business Search Scraper",
-  "description": "Search Georgia's eCorp business registry by name, control number, registered agent or officer. Returns status, good-standing flag, addresses, registered agent, officers and the annual registration status.",
+  "title": "Georgia Good Standing & Annual Registration Check",
+  "description": "Check Georgia companies in the Secretary of State eCorp registry: good standing, annual registration filed, due or late (April 1 deadline, $25 late fee), registered agent and officers. Search by name, control number, agent or officer.",
   "version": "0.1",
   "buildTag": "latest",
   "input": "./input_schema.json",
