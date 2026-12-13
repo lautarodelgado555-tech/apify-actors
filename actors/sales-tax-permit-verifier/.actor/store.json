@@ -1,0 +1,27 @@
+{
+  "title": "Sales Tax Permit & Resale Certificate Verifier",
+  "description": "Verify US sales tax permit and resale certificate numbers against official state registries (TX, CA, ID, NV, MS, AR, ND, NC, HI). Get valid / invalid / inactive, the registered business name and address, and a check that the name matches.",
+  "categories": ["BUSINESS", "AUTOMATION"],
+  "seoTitle": "Resale Certificate & Sales Tax Permit Verification API",
+  "seoDescription": "Verify resale certificates and sales tax permit numbers in bulk against official state registries: valid, invalid or inactive, plus the registered business name.",
+  "isPublic": false,
+  "events": {
+    "verification": {
+      "eventTitle": "Permit verified",
+      "eventDescription": "One permit number checked against the state registry with a definite answer (valid, invalid or inactive). Unsupported states, malformed numbers and portal errors are not charged.",
+      "eventTieredPricingUsd": {
+        "FREE": { "tieredEventPriceUsd": 0.04 },
+        "BRONZE": { "tieredEventPriceUsd": 0.04 },
+        "SILVER": { "tieredEventPriceUsd": 0.035 },
+        "GOLD": { "tieredEventPriceUsd": 0.03 },
+        "PLATINUM": { "tieredEventPriceUsd": 0.03 },
+        "DIAMOND": { "tieredEventPriceUsd": 0.03 }
+      },
+      "isPrimaryEvent": true
+    }
+  },
+  "permissionLevel": "LIMITED_PERMISSIONS",
+  "exampleInput": {
+    "permits": ["TX 17515166332", "HI GE-116-386-4064-01 | Walmart Inc"]
+  }
+}

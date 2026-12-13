@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Verifications",
+      "transformation": {
+        "fields": ["state", "permitNumber", "result", "isValid", "businessName", "dbaName", "address", "permitStatus", "businessNameMatches", "stateMessage", "note", "checkedAt", "sourceUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "state": { "label": "State", "format": "text" },
+          "permitNumber": { "label": "Permit number", "format": "text" },
+          "result": { "label": "Result", "format": "text" },
+          "isValid": { "label": "Valid", "format": "boolean" },
+          "businessName": { "label": "Registered name", "format": "text" },
+          "dbaName": { "label": "DBA", "format": "text" },
+          "address": { "label": "Address", "format": "text" },
+          "permitStatus": { "label": "Status on file", "format": "text" },
+          "businessNameMatches": { "label": "Name matches", "format": "boolean" },
+          "stateMessage": { "label": "State's answer", "format": "text" },
+          "note": { "label": "Note", "format": "text" },
+          "checkedAt": { "label": "Checked at", "format": "date" },
+          "sourceUrl": { "label": "Source", "format": "link" }
+        }
+      }
+    }
+  }
+}

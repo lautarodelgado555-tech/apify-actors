@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Sales Tax Permit & Resale Certificate Verifier",
+  "description": "One record per permit checked: valid, invalid, inactive, or why it could not be checked.",
+  "properties": {
+    "verifications": {
+      "type": "string",
+      "title": "Verifications",
+      "description": "All verification records as JSON. Append ?format=csv or ?format=xlsx to the URL for other formats.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "verificationsCsv": {
+      "type": "string",
+      "title": "Verifications (CSV)",
+      "description": "The same records as a CSV file, one permit per row.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?format=csv"
+    }
+  }
+}

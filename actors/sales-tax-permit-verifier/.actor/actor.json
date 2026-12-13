@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "sales-tax-permit-verifier",
+  "title": "Sales Tax Permit & Resale Certificate Verifier",
+  "description": "Verify US sales tax permit and resale certificate numbers against official state registries (TX, CA, ID, NV, MS, AR, ND, NC, HI). Get valid / invalid / inactive, the registered business name and address, and a check that the name matches.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "minMemoryMbytes": 1024,
+  "maxMemoryMbytes": 4096,
+  "output": "./output_schema.json"
+}

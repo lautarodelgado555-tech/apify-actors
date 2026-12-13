@@ -1,0 +1,21 @@
+{
+  "title": "Sales tax permits to verify",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "permits": {
+      "title": "Permits to verify",
+      "type": "array",
+      "description": "One permit per line: the state, then the permit number as it appears on the resale certificate. Optionally add \" | Business name\" to check that the name matches the state's record (required for Hawaii). Examples: \"TX 17515166332\", \"CA 102345678\", \"HI GE-116-386-4064-01 | Walmart Inc\". States covered: TX, CA, ID, NV, MS, AR, ND, NC, HI.",
+      "editor": "stringList",
+      "prefill": ["TX 17515166332", "HI GE-116-386-4064-01 | Walmart Inc"]
+    },
+    "verifications": {
+      "title": "Permits as objects (API)",
+      "type": "array",
+      "description": "Same as above for API users: a list of {\"state\": \"CA\", \"permitNumber\": \"102345678\", \"businessName\": \"Acme Inc\"}. Both lists are combined.",
+      "editor": "json",
+      "default": []
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "sales-tax-permit-verifier",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Verify US sales tax permits and resale certificate numbers against official state registries",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "apify": "^3.4.0",
+    "playwright": "1.64.0"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js"
+  },
+  "author": "Lautaro Delgado",
+  "license": "ISC"
+}
