@@ -10,15 +10,16 @@ async function settle(page, ms = 1200) {
     await page.waitForTimeout(ms);
 }
 
-async function clickEl(loc) {
-    try { await loc.click({ timeout: 12000 }); } catch { await loc.evaluate((el) => el.click()); }
+async function clickEl(loc, what = 'element') {
+    if (!(await loc.count())) throw new Error(`${what} not found on the page`);
+    try { await loc.click({ timeout: 12000 }); } catch { await loc.evaluate((el) => el.click(), null, { timeout: 5000 }); }
 }
 
 async function openLink(page, home, linkText) {
     await page.goto(home, { waitUntil: 'domcontentloaded', timeout: NAV_TIMEOUT });
     await settle(page, 600);
     if (linkText) {
-        await clickEl(page.getByText(linkText, { exact: true }).first());
+        await clickEl(page.getByText(linkText, { exact: true }).first(), `Link "${linkText}"`);
         await settle(page);
     }
 }
@@ -44,17 +45,23 @@ async function byLabel(page, label, exact = false) {
 
 async function fill(page, label, value, exact = false) {
     const loc = await byLabel(page, label, exact);
-    await loc.fill(value);
+    await loc.fill(value, { timeout: 10000 }).catch((e) => { throw new Error(`Field "${label}": ${e.message.split('\n')[0]}`); });
     await loc.press('Tab').catch(() => {});
     await page.waitForTimeout(700);
 }
 
 async function select(page, label, optionRe) {
     const loc = await byLabel(page, label);
-    const opts = await loc.evaluate((e) => [...e.options].map((o) => ({ v: o.value, t: o.text.trim() })));
+    const opts = await loc.evaluate((e) => [...(e.options || [])].map((o) => ({ v: o.value, t: o.text.trim() })), null, { timeout: 8000 })
+        .catch((e) => { throw new Error(`List "${label}": ${e.message.split('\n')[0]}`); });
     const pick = opts.find((o) => optionRe.test(o.t));
-    if (!pick) throw new Error(`Option ${optionRe} not offered (${opts.map((o) => o.t).join(' / ')})`);
-    await loc.selectOption(pick.v);
+    if (!pick) throw new Error(`Option ${optionRe} not offered in "${label}" (${opts.map((o) => o.t).join(' / ')})`);
+    try {
+        await loc.selectOption(pick.v, { timeout: 8000 });
+    } catch {
+        // Custom-drawn lists (FastSelect) hide the native <select>: set it directly and fire the events the page listens to.
+        await loc.evaluate((e, v) => { e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })); }, pick.v, { timeout: 5000 });
+    }
     await page.waitForTimeout(900);
 }
 
@@ -68,9 +75,10 @@ async function combo(page, label, optionRe) {
     await page.waitForTimeout(900);
 }
 
-async function press(page, nameRe) {
-    const loc = page.getByRole('button', { name: nameRe }).or(page.getByRole('link', { name: nameRe })).first();
-    await clickEl(loc);
+async function press(page, nameRe, css) {
+    let loc = page.getByRole('button', { name: nameRe }).or(page.getByRole('link', { name: nameRe }));
+    if (css) loc = loc.or(page.locator(css));
+    await clickEl(loc.first(), `Button ${nameRe}`);
     await settle(page, 1800);
 }
 
@@ -133,7 +141,7 @@ export const PORTALS = {
             await select(page, /Permit type/i, /sales (&|and) use/i);
             await fill(page, /Permit number/i, value);
             const before = await bodyText(page);
-            await press(page, /^next$/i);
+            await press(page, /^\s*next\s*$/i, 'button.ActionButtonNext');
             return readResult(page, before, { invalid: /not a valid sales (&|and) use tax permit/i });
         },
     },
