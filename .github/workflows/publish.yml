@@ -5,6 +5,7 @@ on:
       - "actors/*/.actor/store.json"
       - "scripts/apify-publish.sh"
       - ".github/workflows/publish.yml"
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:

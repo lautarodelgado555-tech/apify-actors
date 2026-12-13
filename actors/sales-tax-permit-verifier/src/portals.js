@@ -23,15 +23,34 @@ async function openLink(page, home, linkText) {
     }
 }
 
-async function fill(page, label, value, exact = false) {
+/**
+ * The field a visible <label> points to. Playwright's getByLabel is tried first; some GenTax fields carry an
+ * aria-labelledby that points nowhere (Idaho), which hides the label from it, so fall back to label[for] -> #id.
+ */
+async function byLabel(page, label, exact = false) {
     const loc = page.getByLabel(label, { exact }).first();
+    if (await loc.count()) return loc;
+    const id = await page.evaluate(({ src, flags, exact }) => {
+        const re = typeof src === 'string' ? null : new RegExp(src, flags);
+        const l = [...document.querySelectorAll('label[for]')].find((x) => {
+            const t = x.innerText.replace(/\s+/g, ' ').trim();
+            return re ? re.test(t) : (exact ? t === src : t.toLowerCase().includes(String(src).toLowerCase()));
+        });
+        return l ? l.getAttribute('for') : null;
+    }, typeof label === 'string' ? { src: label, flags: '', exact } : { src: label.source, flags: label.flags, exact });
+    if (!id) throw new Error(`Field "${label}" not found on the page`);
+    return page.locator(`[id="${id}"]`);
+}
+
+async function fill(page, label, value, exact = false) {
+    const loc = await byLabel(page, label, exact);
     await loc.fill(value);
     await loc.press('Tab').catch(() => {});
     await page.waitForTimeout(700);
 }
 
 async function select(page, label, optionRe) {
-    const loc = page.getByLabel(label, { exact: false }).first();
+    const loc = await byLabel(page, label);
     const opts = await loc.evaluate((e) => [...e.options].map((o) => ({ v: o.value, t: o.text.trim() })));
     const pick = opts.find((o) => optionRe.test(o.t));
     if (!pick) throw new Error(`Option ${optionRe} not offered (${opts.map((o) => o.t).join(' / ')})`);
@@ -40,7 +59,7 @@ async function select(page, label, optionRe) {
 }
 
 async function combo(page, label, optionRe) {
-    const loc = page.getByLabel(label).first();
+    const loc = await byLabel(page, label);
     await loc.click();
     await page.waitForTimeout(700);
     const opt = page.getByRole('option', { name: optionRe }).first();
