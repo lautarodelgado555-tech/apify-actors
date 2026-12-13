@@ -1,0 +1,83 @@
+[{
+  "state": "TX",
+  "stateName": "Texas",
+  "permitNumber": "17515166332",
+  "normalizedNumber": "17515166332",
+  "result": "valid",
+  "isValid": true,
+  "businessName": "LANDMARK INTERIOR BUILDERS, INC.",
+  "dbaName": "LANKMARK INTERIOR BUILDERS, INC.",
+  "address": "7820 PLAINVIEW RD, KRUM, TX, 76249",
+  "permitStatus": "Active",
+  "startDate": "2016-08-03",
+  "endDate": null,
+  "permitType": null,
+  "businessNameGiven": null,
+  "businessNameMatches": null,
+  "stateMessage": "Active Texas sales tax permit: 1 active outlet(s).",
+  "details": {
+    "activeOutlets": 1,
+    "outlets": [
+      {
+        "number": "6",
+        "name": "LANKMARK INTERIOR BUILDERS, INC.",
+        "address": "7820 PLAINVIEW RD, KRUM, TX, 76249",
+        "naics": "236115",
+        "permitIssued": "2016-08-03"
+      }
+    ]
+  },
+  "note": null,
+  "source": "Texas Comptroller of Public Accounts, Active Sales Tax Permit Holders (data.texas.gov)",
+  "sourceUrl": "https://comptroller.texas.gov/taxes/sales/taxpayer-search.php",
+  "checkedAt": "2026-12-13T22:37:31.609Z"
+},
+{
+  "state": "HI",
+  "stateName": "Hawaii",
+  "permitNumber": "GE-116-386-4064-01",
+  "normalizedNumber": "GE-116-386-4064-01",
+  "result": "valid",
+  "isValid": true,
+  "businessName": "WALMART INC",
+  "dbaName": "WALMART HILO #2473",
+  "address": "325 E MAKA`ALA ST HILO HI 96720-5144",
+  "permitStatus": "Open",
+  "startDate": "Jun-01-1993",
+  "endDate": null,
+  "permitType": "General Excise / Use",
+  "businessNameGiven": "Walmart Inc",
+  "businessNameMatches": true,
+  "stateMessage": "Hawaii General Excise / Use license GE-116-386-4064-01: account Open.",
+  "details": {
+    "locations": 20,
+    "openLocations": 9
+  },
+  "note": null,
+  "source": "Hawaii Department of Taxation, Hawaii Tax Online, Search Tax Licenses",
+  "sourceUrl": "https://hitax.hawaii.gov/_/",
+  "checkedAt": "2026-12-13T22:37:38.340Z"
+},
+{
+  "state": "CA",
+  "stateName": "California",
+  "permitNumber": "123456789",
+  "normalizedNumber": "123456789",
+  "result": "invalid",
+  "isValid": false,
+  "businessName": null,
+  "dbaName": null,
+  "address": null,
+  "permitStatus": null,
+  "startDate": null,
+  "endDate": null,
+  "permitType": null,
+  "businessNameGiven": null,
+  "businessNameMatches": null,
+  "stateMessage": "This Sellers Permit is invalid.",
+  "details": null,
+  "note": null,
+  "source": "California Department of Tax and Fee Administration (CDTFA), Verify a Permit, License or Account",
+  "sourceUrl": "https://onlineservices.cdtfa.ca.gov/_/",
+  "checkedAt": "2026-12-13T22:37:46.210Z"
+}]
