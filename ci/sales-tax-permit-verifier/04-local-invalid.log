@@ -3,17 +3,33 @@
 > node src/main.js
 
 [32mINFO[39m  System info[90m {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.23.5"}[39m
-[32mINFO[39m  CA 123456789: invalid
-[32mINFO[39m  ID 123456789: invalid
-[32mINFO[39m  NV 1234567890123: invalid
-[32mINFO[39m  MS 123456789: invalid
-[32mINFO[39m  AR 123456789: invalid
-[32mINFO[39m  ND 123456: invalid
-[32mINFO[39m  NC 123456789: invalid
+[33mWARN[39m  CA 123456789: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[33mWARN[39m  CA 123456789: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[32mINFO[39m  CA 123456789: error
+[33mWARN[39m  ID 123456789: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[33mWARN[39m  ID 123456789: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[32mINFO[39m  ID 123456789: error
+[33mWARN[39m  NV 1234567890123: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[33mWARN[39m  NV 1234567890123: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[32mINFO[39m  NV 1234567890123: error
+[33mWARN[39m  MS 123456789: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[33mWARN[39m  MS 123456789: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[32mINFO[39m  MS 123456789: error
+[33mWARN[39m  AR 123456789: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[33mWARN[39m  AR 123456789: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[32mINFO[39m  AR 123456789: error
+[33mWARN[39m  ND 123456: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[33mWARN[39m  ND 123456: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[32mINFO[39m  ND 123456: error
+[33mWARN[39m  NC 123456789: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[33mWARN[39m  NC 123456789: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[32mINFO[39m  NC 123456789: error
 [32mINFO[39m  TX 12345678901: invalid
-[32mINFO[39m  HI GE-123-456-7890-01: invalid
+[33mWARN[39m  HI GE-123-456-7890-01: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[33mWARN[39m  HI GE-123-456-7890-01: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
+[32mINFO[39m  HI GE-123-456-7890-01: error
 [32mINFO[39m  FL 1234567890123: unsupported_state
 [32mINFO[39m  CA 12: invalid_input
 [32mINFO[39m  HI GE-116-386-4064-01: invalid_input
-[32mINFO[39m  Done: {"invalid":9,"unsupported_state":1,"invalid_input":2}
+[32mINFO[39m  Done: {"error":8,"invalid":1,"unsupported_state":1,"invalid_input":2}
 items: 12

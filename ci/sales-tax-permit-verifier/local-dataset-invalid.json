@@ -4,8 +4,8 @@
     "stateName": "California",
     "permitNumber": "123456789",
     "normalizedNumber": "123456789",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -15,20 +15,20 @@
     "permitType": null,
     "businessNameGiven": null,
     "businessNameMatches": null,
-    "stateMessage": "This Sellers Permit is invalid.",
+    "stateMessage": null,
     "details": null,
-    "note": null,
+    "note": "Could not get an answer from the California portal (browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell). Not charged; try again later.",
     "source": "California Department of Tax and Fee Administration (CDTFA), Verify a Permit, License or Account",
     "sourceUrl": "https://onlineservices.cdtfa.ca.gov/_/",
-    "checkedAt": "2026-12-13T22:47:49.896Z"
+    "checkedAt": "2026-12-13T22:55:08.012Z"
   },
   {
     "state": "ID",
     "stateName": "Idaho",
     "permitNumber": "123456789",
     "normalizedNumber": "123456789",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -38,20 +38,20 @@
     "permitType": null,
     "businessNameGiven": null,
     "businessNameMatches": null,
-    "stateMessage": "Results | Permit Number: 123456789 | This is not a valid Sales & Use Tax permit number. | Please verify that your permit number is correct. | This page displays the legal and business (DBA) name associated with a permit number of the sales tax account you enter if that number is valid. This doesn't guarantee that the buyer qualifies for a claimed exemption. | Read our Sales Tax page for more information.",
+    "stateMessage": null,
     "details": null,
-    "note": null,
+    "note": "Could not get an answer from the Idaho portal (browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell). Not charged; try again later.",
     "source": "Idaho State Tax Commission TAP, Validate a Permit",
     "sourceUrl": "https://tap.tax.idaho.gov/_/",
-    "checkedAt": "2026-12-13T22:47:56.947Z"
+    "checkedAt": "2026-12-13T22:55:08.017Z"
   },
   {
     "state": "NV",
     "stateName": "Nevada",
     "permitNumber": "1234567890123",
     "normalizedNumber": "1234567890-123",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -61,20 +61,20 @@
     "permitType": null,
     "businessNameGiven": null,
     "businessNameMatches": null,
-    "stateMessage": "Results | No License or Permit Found",
+    "stateMessage": null,
     "details": null,
-    "note": null,
+    "note": "Could not get an answer from the Nevada portal (browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell). Not charged; try again later.",
     "source": "Nevada Department of Taxation, My Nevada Tax, Verify a License or Permit",
     "sourceUrl": "https://mynvtax.nv.gov/tap/_/",
-    "checkedAt": "2026-12-13T22:48:02.913Z"
+    "checkedAt": "2026-12-13T22:55:08.020Z"
   },
   {
     "state": "MS",
     "stateName": "Mississippi",
     "permitNumber": "123456789",
     "normalizedNumber": "123456789",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -84,22 +84,20 @@
     "permitType": null,
     "businessNameGiven": null,
     "businessNameMatches": null,
-    "stateMessage": "Invalid Permit Number",
-    "details": {
-      "Permit ID": "Invalid Permit Number"
-    },
-    "note": "Mississippi confirms whether the permit number is valid but, by law, does not show the business name.",
+    "stateMessage": null,
+    "details": null,
+    "note": "Could not get an answer from the Mississippi portal (browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell). Not charged; try again later.",
     "source": "Mississippi Department of Revenue TAP, Permit Lookup",
     "sourceUrl": "https://tap.dor.ms.gov/_/",
-    "checkedAt": "2026-12-13T22:48:10.713Z"
+    "checkedAt": "2026-12-13T22:55:08.023Z"
   },
   {
     "state": "AR",
     "stateName": "Arkansas",
     "permitNumber": "123456789",
     "normalizedNumber": "123456789",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -109,20 +107,20 @@
     "permitType": null,
     "businessNameGiven": null,
     "businessNameMatches": null,
-    "stateMessage": "Document ID not found.",
+    "stateMessage": null,
     "details": null,
-    "note": null,
+    "note": "Could not get an answer from the Arkansas portal (browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell). Not charged; try again later.",
     "source": "Arkansas Department of Finance and Administration ATAP, Validate Sales Tax Permit",
     "sourceUrl": "https://atap.arkansas.gov/_/",
-    "checkedAt": "2026-12-13T22:48:17.179Z"
+    "checkedAt": "2026-12-13T22:55:08.026Z"
   },
   {
     "state": "ND",
     "stateName": "North Dakota",
     "permitNumber": "123456",
     "normalizedNumber": "123456",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -132,20 +130,20 @@
     "permitType": null,
     "businessNameGiven": null,
     "businessNameMatches": null,
-    "stateMessage": "Permit Results | 123456 | Permit not found.",
+    "stateMessage": null,
     "details": null,
-    "note": null,
+    "note": "Could not get an answer from the North Dakota portal (browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell). Not charged; try again later.",
     "source": "North Dakota Office of State Tax Commissioner TAP, Sales & Use Tax Permit Inquiry",
     "sourceUrl": "https://tap.tax.nd.gov/_/",
-    "checkedAt": "2026-12-13T22:48:24.228Z"
+    "checkedAt": "2026-12-13T22:55:08.028Z"
   },
   {
     "state": "NC",
     "stateName": "North Carolina",
     "permitNumber": "123456789",
     "normalizedNumber": "123456789",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -155,12 +153,12 @@
     "permitType": null,
     "businessNameGiven": null,
     "businessNameMatches": null,
-    "stateMessage": "No entries match your search criteria.",
+    "stateMessage": null,
     "details": null,
-    "note": null,
+    "note": "Could not get an answer from the North Carolina portal (browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell). Not charged; try again later.",
     "source": "North Carolina Department of Revenue, Registry of Sales and Use Tax Numbers",
     "sourceUrl": "https://eservices.dor.nc.gov/salesdatabase/",
-    "checkedAt": "2026-12-13T22:48:28.896Z"
+    "checkedAt": "2026-12-13T22:55:08.030Z"
   },
   {
     "state": "TX",
@@ -183,15 +181,15 @@
     "note": null,
     "source": "Texas Comptroller of Public Accounts, Active Sales Tax Permit Holders (data.texas.gov)",
     "sourceUrl": "https://comptroller.texas.gov/taxes/sales/taxpayer-search.php",
-    "checkedAt": "2026-12-13T22:48:29.437Z"
+    "checkedAt": "2026-12-13T22:55:08.356Z"
   },
   {
     "state": "HI",
     "stateName": "Hawaii",
     "permitNumber": "GE-123-456-7890-01",
     "normalizedNumber": "GE-123-456-7890-01",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -201,12 +199,12 @@
     "permitType": null,
     "businessNameGiven": "Walmart Inc",
     "businessNameMatches": null,
-    "stateMessage": "No Hawaii tax license with this account ID under the name \"Walmart Inc\" (20 license(s) found for that name).",
+    "stateMessage": null,
     "details": null,
-    "note": null,
+    "note": "Could not get an answer from the Hawaii portal (browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell). Not charged; try again later.",
     "source": "Hawaii Department of Taxation, Hawaii Tax Online, Search Tax Licenses",
     "sourceUrl": "https://hitax.hawaii.gov/_/",
-    "checkedAt": "2026-12-13T22:48:35.332Z"
+    "checkedAt": "2026-12-13T22:55:08.359Z"
   },
   {
     "state": "FL",
@@ -229,7 +227,7 @@
     "note": "State \"FL\" is not covered yet. Covered: AR, CA, HI, ID, MS, NC, ND, NV, TX.",
     "source": null,
     "sourceUrl": null,
-    "checkedAt": "2026-12-13T22:48:35.338Z"
+    "checkedAt": "2026-12-13T22:55:08.360Z"
   },
   {
     "state": "CA",
@@ -252,7 +250,7 @@
     "note": "California seller's permit numbers have 8 to 10 digits.",
     "source": "California Department of Tax and Fee Administration (CDTFA), Verify a Permit, License or Account",
     "sourceUrl": "https://onlineservices.cdtfa.ca.gov/_/",
-    "checkedAt": "2026-12-13T22:48:35.339Z"
+    "checkedAt": "2026-12-13T22:55:08.360Z"
   },
   {
     "state": "HI",
@@ -275,6 +273,6 @@
     "note": "Hawaii only searches by business name: add it after a \"|\", e.g. \"HI GE-116-386-4064-01 | Business name\".",
     "source": "Hawaii Department of Taxation, Hawaii Tax Online, Search Tax Licenses",
     "sourceUrl": "https://hitax.hawaii.gov/_/",
-    "checkedAt": "2026-12-13T22:48:35.340Z"
+    "checkedAt": "2026-12-13T22:55:08.361Z"
   }
 ]
