@@ -1,0 +1,120 @@
+{
+  "url": "https://revenue.maine.gov/_/#2",
+  "title": "Certificate Lookup - Maine Tax Portal",
+  "inputs": [
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "Dd-7",
+      "name": "Dd-7",
+      "label": "Certificate Type",
+      "value": "EXEMPT",
+      "options": [
+        "=",
+        "EXEMPT=Exemption Certificate",
+        "RESALE=Resale Certificate",
+        "RETAILER=Retailer Certificate"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-8",
+      "name": "Dd-8",
+      "label": "Certificate Number",
+      "value": "1234567"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-9",
+      "name": "Dd-9",
+      "label": "Account ID",
+      "value": "1234-567"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "Maine Revenue Services Online Tax Portal"
+    },
+    {
+      "id": "",
+      "text": "Open Chat"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "Dc-d",
+      "text": "Search"
+    },
+    {
+      "id": "",
+      "text": "Maine.gov"
+    },
+    {
+      "id": "",
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "id": "",
+      "text": "Contact Information"
+    },
+    {
+      "id": "",
+      "text": "Maine.gov Privacy Policy"
+    },
+    {
+      "id": "",
+      "text": "MRS Privacy Policy"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        ""
+      ],
+      [
+        "Certificate Look Up"
+      ],
+      [
+        "Enter a Certificate Number or Account ID to view the status."
+      ],
+      [
+        "Certificate Type\nExemption Certificate\nResale Certificate\nRetailer Certificate"
+      ],
+      [
+        "Certificate Number"
+      ],
+      [
+        "Account ID"
+      ]
+    ],
+    [
+      [
+        "",
+        ""
+      ],
+      [
+        "",
+        "Search"
+      ],
+      [
+        "",
+        "Back"
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\nMaine Revenue Services Online Tax Portal\nOpen Chat\nSupport\nGo back to\nHome\n\nCertificate Look Up\n\nEnter a Certificate Number or Account ID to view the status.\n\nCertificate Type\nExemption Certificate\nResale Certificate\nRetailer Certificate\n\nCertificate Number\n\nAccount ID\n\t\n\t\nSearch\n\nMaine.gov | Frequently Asked Questions | Contact Information | Maine.gov Privacy Policy | MRS Privacy Policy\n\nCertificate Lookup - Maine Tax Portal"
+}

@@ -1,0 +1,192 @@
+{
+  "url": "https://onlineservices.cdtfa.ca.gov/_/#2",
+  "title": "CDTFA Online Services",
+  "inputs": [
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "d-3",
+      "name": "d-3",
+      "label": "Which taxable activity type information are you searching for?",
+      "value": "SITSUT",
+      "options": [
+        "= ",
+        "ACCAJF=Aircraft Jet Fuel Dealer Permit",
+        "ACCECG=California Electronic Cigarette Excise Tax Permit",
+        "ACCCRE=Cannabis Retailer Excise Tax Account",
+        "ACCSUTUSE=Certificate of Registration - Use Tax",
+        "ACTCDL=Cigarette & Tobacco Products Distributor License",
+        "ACTCWL=Cigarette & Tobacco Products Wholesaler License",
+        "ACTCML=Cigarette Manufacturer/Importer License",
+        "ACTCRL=Cigarette Retailer License",
+        "ACTCVD=Cigarette Vending Machine License",
+        "ACCCBE=Covered Battery-Embedded Account",
+        "ACCDDF=Diesel Fuel Supplier License",
+        "ACCEWR=E-Waste Account",
+        "ACCLAM=Manufacturer Battery Fee Account",
+        "ACCSMF=Motor Vehicle Fuel Supplier License",
+        "SITSUT=Sellers Permit",
+        "ACTTML=Tobacco Manufacturer/Importer License",
+        "ACCUTF=Underground Storage Tank Account"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "d-4",
+      "name": "d-4",
+      "label": "Identification Number",
+      "value": "123-456789"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "CDTFA Home"
+    },
+    {
+      "id": "",
+      "text": "Privacy Notice"
+    },
+    {
+      "id": "",
+      "text": "Resources"
+    },
+    {
+      "id": "",
+      "text": "Tax Information Bulletin"
+    },
+    {
+      "id": "",
+      "text": "Tutorials"
+    },
+    {
+      "id": "",
+      "text": "Online Chat"
+    },
+    {
+      "id": "",
+      "text": "Menu"
+    },
+    {
+      "id": "",
+      "text": "Home"
+    },
+    {
+      "id": "",
+      "text": "Verify a permit, license or account"
+    },
+    {
+      "id": "d-6",
+      "text": "Search"
+    },
+    {
+      "id": "",
+      "text": "CDTFA Home"
+    },
+    {
+      "id": "",
+      "text": "Privacy Policy"
+    },
+    {
+      "id": "",
+      "text": "Subscriptions"
+    },
+    {
+      "id": "",
+      "text": "Forms and Publications"
+    },
+    {
+      "id": "",
+      "text": "Register to Vote"
+    },
+    {
+      "id": "",
+      "text": "Tutorials"
+    },
+    {
+      "id": "",
+      "text": "Contact Us"
+    },
+    {
+      "id": "",
+      "text": "Email CDTFA"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        "",
+        ""
+      ],
+      [
+        "Search Criteria"
+      ],
+      [
+        "Which taxable activity type information are you searching for?",
+        "Aircraft Jet Fuel Dealer Permit\nCalifornia Electronic Cigarette Excise Tax Permi"
+      ],
+      [
+        "Identification Number",
+        ""
+      ],
+      [
+        "Note: Do not use letters or dashes."
+      ],
+      [
+        "",
+        "Search"
+      ]
+    ],
+    [
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "This Sellers Permit is invalid."
+      ],
+      [
+        "Start DateToggle Date Picker\nEnd DateToggle Date Picker",
+        "",
+        ""
+      ],
+      [
+        "Owner Name",
+        "",
+        ""
+      ],
+      [
+        "DBA Name",
+        "",
+        ""
+      ],
+      [
+        "Address",
+        ""
+      ],
+      [
+        "Suspension BeginToggle Date Picker\nSuspension EndToggle Date Picker",
+        "",
+        ""
+      ],
+      [
+        "City",
+        "",
+        ""
+      ],
+      [
+        "Zip Code",
+        "",
+        ""
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\nCDTFA Home Privacy Notice Resources Tax Information Bulletin Tutorials Online Chat\nMenu\nMenu\nHomeVerify a permit, license or account\n\t\n\nSearch Criteria\n\nWhich taxable activity type information are you searching for?\t\n \nAircraft Jet Fuel Dealer Permit\nCalifornia Electronic Cigarette Excise Tax Permit\nCannabis Retailer Excise Tax Account\nCertificate of Registration - Use Tax\nCigarette & Tobacco Products Distributor License\nCigarette & Tobacco Products Wholesaler License\nCigarette Manufacturer/Importer License\nCigarette Retailer License\nCigarette Vending Machine License\nCovered Battery-Embedded Account\nDiesel Fuel Supplier License\nE-Waste Account\nManufacturer Battery Fee Account\nMotor Vehicle Fuel Supplier License\nSellers Permit\nTobacco Manufacturer/Importer License\nUnderground Storage Tank Account\n\nIdentification Number\t\n\nNote: Do not use letters or dashes.\n\n\t\nSearch\n\t\n\t\n\nThis Sellers Permit is invalid.\nCDTFA Home Privacy Policy Subscriptions Forms and Publications Register to Vote Tutorials Contact Us Email CDTFA Contact Number: 1-800-400-7115\nCopyright © 2026\nState of California"
+}

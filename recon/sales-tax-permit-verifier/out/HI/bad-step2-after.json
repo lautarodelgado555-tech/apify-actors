@@ -1,0 +1,122 @@
+{
+  "url": "https://hitax.hawaii.gov/_/#4",
+  "title": "Search Tax Licenses – Hawaii Tax Online",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dg-5",
+      "name": "Dg-5",
+      "label": "Taxpayer Name",
+      "value": "WALMART"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dg-6",
+      "name": "Dg-6",
+      "label": "DBA Name",
+      "value": "WALMART"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dg-7",
+      "name": "Dg-7",
+      "label": "Customer ID",
+      "value": "T"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "Dg-8",
+      "text": "Search"
+    },
+    {
+      "id": "",
+      "text": "Contact Us"
+    },
+    {
+      "id": "",
+      "text": "Department of Taxation"
+    },
+    {
+      "id": "",
+      "text": "Terms of Use"
+    },
+    {
+      "id": "",
+      "text": "Accessibility"
+    },
+    {
+      "id": "",
+      "text": "ADA Notice"
+    },
+    {
+      "id": "",
+      "text": "Privacy Policy"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        ""
+      ],
+      [
+        "Search Tax Licenses"
+      ],
+      [
+        "Parameters"
+      ]
+    ],
+    [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Use the fields to search for Hawaii Tax licenses."
+      ],
+      [
+        "Taxpayer Name",
+        "DBA Name",
+        "Customer ID",
+        "Search"
+      ],
+      [
+        "Required",
+        "",
+        "",
+        ""
+      ]
+    ],
+    [
+      [
+        ""
+      ],
+      [
+        ""
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\n\nSTATE OF HAWAII\n\nDEPARTMENT OF TAXATION\n\nKa 'Oihana 'Auhau\n\nSupport\nGo back to\nHome\n\nSearch Tax Licenses\n\t\t\t\n\nUse the fields to search for Hawaii Tax licenses.\n\nTaxpayer Name\n\t\nDBA Name\n\t\nCustomer ID\n\t\n \nSearch\n\nINFORMATION\nContact Us\nDepartment of Taxation\nPOLICIES\nTerms of Use\nAccessibility\nADA Notice\nPrivacy Policy\nLOCATION\n830 Punchbowl Street\nHonolulu, HI 96813-5094\nHOURS\nM-F: 8:00 a.m. to 4:00 p.m.\nCopyright © 2025, State of Hawaii. All rights reserved.\nSearch Tax Licenses – Hawaii Tax Online\nIncomplete\n\nFormat: T-999-999-9999"
+}

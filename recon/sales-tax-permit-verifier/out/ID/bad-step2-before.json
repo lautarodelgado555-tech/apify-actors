@@ -1,0 +1,115 @@
+{
+  "url": "https://tap.tax.idaho.gov/_/#3",
+  "title": "Idaho TAP - Validate a Permit",
+  "inputs": [],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "Idaho State Tax Commission"
+    },
+    {
+      "id": "",
+      "text": "Contact Us"
+    },
+    {
+      "id": "",
+      "text": "Help"
+    },
+    {
+      "id": "",
+      "text": "TAP"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "Dc-e",
+      "text": "Permit Information"
+    },
+    {
+      "id": "Dc-k",
+      "text": "Results"
+    },
+    {
+      "id": "",
+      "text": "Sales Tax page"
+    },
+    {
+      "id": "action_5",
+      "text": "Cancel"
+    },
+    {
+      "id": "action_6",
+      "text": "Previous"
+    },
+    {
+      "id": "",
+      "text": "Idaho.gov"
+    },
+    {
+      "id": "",
+      "text": "Accessibility"
+    },
+    {
+      "id": "",
+      "text": "Cybersecurity"
+    },
+    {
+      "id": "",
+      "text": "Privacy"
+    },
+    {
+      "id": "",
+      "text": "Legal Notices"
+    },
+    {
+      "id": "",
+      "text": "Security"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [],
+    [
+      [
+        ""
+      ],
+      [
+        "Confirmation #:"
+      ],
+      [
+        ""
+      ],
+      [
+        ":$0.00 : :"
+      ]
+    ],
+    [
+      [
+        ""
+      ],
+      [
+        "Permit Number: 123456789"
+      ],
+      [
+        ""
+      ],
+      [
+        "This is not a valid Sales & Use Tax permit number.\nPlease verify that your permi"
+      ],
+      [
+        "This page displays the legal and business (DBA) name associated with a permit nu"
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\nIdaho Official Government Website\nIdaho State Tax Commission\nContact Us\nHelp\nTAP\nSupport\nGo back to\nHome\nValidate a Permit\nPermit Information\nResults\n\nPermit Number: 123456789\n\nThis is not a valid Sales & Use Tax permit number.\nPlease verify that your permit number is correct.\n\nThis page displays the legal and business (DBA) name associated with a permit number of the sales tax account you enter if that number is valid. This doesn't guarantee that the buyer qualifies for a claimed exemption.\n\nRead our Sales Tax page for more information.\n\nCancel\nPrevious\nIdaho.gov\nAccessibility\nCybersecurity\nPrivacy\nLegal Notices\nSecurity\nIdaho TAP - Validate a Permit"
+}

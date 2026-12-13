@@ -1,0 +1,88 @@
+{
+  "url": "https://myalabamataxes.alabama.gov/tap/_/#2",
+  "title": "My Alabama Taxes - MAT",
+  "inputs": [
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "Dd-8",
+      "name": "Dd-8",
+      "label": "Taxpayer ID Type",
+      "value": "FEIN",
+      "options": [
+        "=",
+        "FEIN=Federal Employer ID Number",
+        "ITIN=Individual Tax ID Number",
+        "SSN=Social Security Number"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-9",
+      "name": "Dd-9",
+      "label": "Taxpayer ID",
+      "value": "12-3"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-a",
+      "name": "Dd-a",
+      "label": "Exempt Sales Account Number",
+      "value": "EXM-123456789"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "HELP"
+    },
+    {
+      "id": "",
+      "text": "CONTACT US"
+    },
+    {
+      "id": "",
+      "text": "My Alabama Taxes"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to My Alabama Taxes"
+    },
+    {
+      "id": "Dd-b",
+      "text": "Search"
+    },
+    {
+      "id": "",
+      "text": "ALDOR"
+    },
+    {
+      "id": "",
+      "text": "terms of use"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        ""
+      ],
+      [
+        "Exemption Certificate Status\nPlease contact the Sales and Use Tax Division at (3"
+      ],
+      [
+        ""
+      ],
+      [
+        "This is not a valid Exemption Certificate This is a valid Exemption Certificate"
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\nHELPCONTACT US\nMy Alabama Taxes\nGo back to\nMy Alabama Taxes\nExemption Certificate Status\nPlease contact the Sales and Use Tax Division at (334) 242-1490 if you have any questions.\nTaxpayer ID Type\nFederal Employer ID Number\nIndividual Tax ID Number\nSocial Security Number\nTaxpayer ID\nExempt Sales Account Number\nSearch\n\nCopyright © ALDOR, all rights reserved. Please read our terms of use.\n\nIncomplete\r\n\r\nFormat: 99-9999999"
+}

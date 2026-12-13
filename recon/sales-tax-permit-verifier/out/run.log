@@ -1,40 +1,128 @@
-GA status 200 title Home - Georgia Tax Center links 7
-GA click {"id":"l_Df-1-25","text":"Verify Sales Tax ID(s)","href":"#"}
-ID status 200 title Idaho TAP - Home links 3
-ID click {"id":"l_Df-3-11","text":"Validate a Business Permit","href":"#RbmHz39jr28yY5Qp_Df-3-11"}
-MS status 200 title Mississippi Department of Revenue - TAP links 10
-MS click {"id":"l_Df-3-15","text":"Verify a Permit Number","href":"#VMcws7bDF7csgpDD_Df-3-15"}
-ND status 200 title North Dakota Taxpayer Access Point links 9
-OK status 200 title Oklahoma Taxpayer Access Point links 6
-OK click {"id":"l_Df-1-8","text":"Verify My Identity","href":"#"}
-NV status 200 title My Nevada Tax - Home links 7
-NV click {"id":"l_Df-3-11","text":"Verify a License or Permit","href":"#7rX4JkzbzRsCWj7K_Df-3-11"}
-WI status 200 title My Tax Account links 8
-WI click {"id":"l_Df-3-22","text":"Respond to an ID Verification Letter","href":"#ffBfckjCqKMwXrq5_Df-3-22"}
-AR status 200 title ATAP - Home links 9
-AR click {"id":"l_Df-1-22","text":"Validate Sales Tax Permit/Certificate/Farm ID Card","href":"#"}
-TN status 200 title TNTAP links 1
-IL status 200 title MyTax Illinois links 14
-IL click {"id":"l_Dg-3-24","text":"Verify a Bingo, Pull Tabs, or Charitable Games license","href":"#6NsV8WGgJjzH7zBT_Dg-3-24"}
-ME status 200 title Home - Maine Tax Portal links 2
-ME click {"id":"l_Df-3-10","text":"Verify Identity","href":"#ydczfK3N8xk2QDx6_Df-3-10"}
-CA status 200 title CDTFA Online Services links 5
-CA click {"id":"l_m-1-4","text":"Verify a Permit, License or Account","href":"javascript:;"}
-CO status 200 title Revenue Online – State of Colorado links 4
-CO click {"id":"l_Dg-3-11","text":"Verify a License or Exemption Certificate","href":"#XfKZ8jrxt2k78QG9_Dg-3-11"}
-AL status 200 title My Alabama Taxes - MAT links 2
-AL click {"id":"l_Df-3-6","text":"Verify an Exemption Certificate","href":"#WVmWYGBx5vc4mGGh_Df-3-6"}
-HI status 200 title Home – Hawaii Tax Online links 4
-HI click {"id":"l_Df-3-22","text":"Validate EFW2/EFW2C File","href":"#7qTsMztJCrtG36lN_Df-3-22"}
-DC status 200 title MyTax DC links 9
-DC click {"id":"l_Df-3-14","text":"Validate a Certificate of Clean Hands","href":"#vPvrHDllFm7VqKrr_Df-3-14"}
-NC status 200 title Registry of Sales and Use Tax Numbers links 0
-KS status 200 title Kansas Department of Revenue || Exemption Certificate links 1
-MD status 200 title Verify Sales Tax Exemption links 7
-MD click {"id":"","text":"Verify Sales and Use Tax Registration or Exemption","href":"/rptp/portal/home/Verify_Sales_Tax_Exemption"}
-MD click failed locator.click: Timeout 15000ms exceeded.
-AZ status 200 title License Verification links 1
-AZ click {"id":"","text":"License Verification","href":"/Home/LicenseVerification"}
-FL status 200 title Florida Dept. of Revenue - Annual Resale Certificate for Sales Tax links 10
-FL click {"id":"","text":"Verify Annual Resale Certificates or Consumer's Certificates of Exemption","href":"https://verify-taxcerts.floridarevenue.com/"}
+GA bad step 1 button Next captcha false
+GA bad result-ish text: Skip to Main Content GEORGIA DEPARTMENT of REVENUE GTC e-Services Support Go back to Home Validate Sales Certificate Tips Enter STNs Search Results Instructions Enter the 9 digit number Hit enter or tab Repeat as necessary Click next Enter Sales Tax Number Only Enter Sales Tax Number Only Import STN
+GA bad step 2 button Next captcha false
+GA bad result-ish text: Skip to Main Content GEORGIA DEPARTMENT of REVENUE GTC e-Services Support Go back to Home Validate Sales Certificate Tips Enter STNs Search Results STN Status Results Enter Sales Tax Number Only Status Enter Sales Tax Number Only Status Active Sales Tax ID: 0 Inactive Sales Tax ID Count: 0 Total Sal
+GA bad step 3 button undefined captcha false
+ID bad step 1 button Next captcha false
+ID bad result-ish text: Skip to Main Content Idaho Official Government Website Idaho State Tax Commission Contact Us Help TAP Support Go back to Home Validate a Permit Permit Information Results Permit Number: 123456789 This is not a valid Sales & Use Tax permit number. Please verify that your permit number is correct. Thi
+ID bad step 2 button undefined captcha false
+MS bad step 1 button Search Permit captcha false
+MS bad result-ish text: Skip to Main Content Support Go back to Home Mississippi Department of Revenue Permit Lookup Permit Numbers issued by the Department of Revenue may only be used by the business, or entity, they are assigned to. The verification look up does not provide the business identity due to laws governing tax
+MS bad step 2 button Search Permit captcha false
+MS bad result-ish text: Skip to Main Content Support Go back to Home Mississippi Department of Revenue Permit Lookup Permit Numbers issued by the Department of Revenue may only be used by the business, or entity, they are assigned to. The verification look up does not provide the business identity due to laws governing tax
+MS bad step 3 button Search Permit captcha false
+MS bad result-ish text: Skip to Main Content Support Go back to Home Mississippi Department of Revenue Permit Lookup Permit Numbers issued by the Department of Revenue may only be used by the business, or entity, they are assigned to. The verification look up does not provide the business identity due to laws governing tax
+MS bad step 4 button Search Permit captcha false
+MS bad result-ish text: Skip to Main Content Support Go back to Home Mississippi Department of Revenue Permit Lookup Permit Numbers issued by the Department of Revenue may only be used by the business, or entity, they are assigned to. The verification look up does not provide the business identity due to laws governing tax
+NV bad step 1 button Search captcha false
+NV bad result-ish text: Skip to Main Content Open Chat Support Go back to Home Results No License or Permit Found Nevada Department of Taxation Privacy Notice Nevada ADA Assistance Contact the Department © 2026 State of Nevada Department of Taxation My Nevada Tax - Verify License or Permit
+NV bad step 2 button undefined captcha false
+AR bad step 1 button Submit captcha false
+AR bad result-ish text: Skip to Main Content Arkansas Taxpayer Access Portal Support Go back to Home Document Inquiry Document ID Type Data Center Financial Incentive Certificate Farm ID Card Lithium Financial Incentive Certificate Non-Profit Exemption Certificate Sales & Use Permit Streamline Sales Tax ID Example: '000000
+AR bad step 2 button Submit captcha false
+AR bad result-ish text: Skip to Main Content Arkansas Taxpayer Access Portal Support Go back to Home Document Inquiry Document ID Type Data Center Financial Incentive Certificate Farm ID Card Lithium Financial Incentive Certificate Non-Profit Exemption Certificate Sales & Use Permit Streamline Sales Tax ID Example: '000000
+AR bad step 3 button Submit captcha false
+AR bad result-ish text: Skip to Main Content Arkansas Taxpayer Access Portal Support Go back to Home Document Inquiry Document ID Type Data Center Financial Incentive Certificate Farm ID Card Lithium Financial Incentive Certificate Non-Profit Exemption Certificate Sales & Use Permit Streamline Sales Tax ID Example: '000000
+AR bad step 4 button Submit captcha false
+AR bad result-ish text: Skip to Main Content Arkansas Taxpayer Access Portal Support Go back to Home Document Inquiry Document ID Type Data Center Financial Incentive Certificate Farm ID Card Lithium Financial Incentive Certificate Non-Profit Exemption Certificate Sales & Use Permit Streamline Sales Tax ID Example: '000000
+CA bad step 1 button Search captcha false
+CA bad result-ish text: Skip to Main Content CDTFA Home Privacy Notice Resources Tax Information Bulletin Tutorials Online Chat Menu Menu HomeVerify a permit, license or account Search Criteria Which taxable activity type information are you searching for? Aircraft Jet Fuel Dealer Permit California Electronic Cigarette Exc
+CA bad step 2 button Search captcha false
+CA bad result-ish text: Skip to Main Content CDTFA Home Privacy Notice Resources Tax Information Bulletin Tutorials Online Chat Menu Menu HomeVerify a permit, license or account Search Criteria Which taxable activity type information are you searching for? Aircraft Jet Fuel Dealer Permit California Electronic Cigarette Exc
+CA bad step 3 button Search captcha false
+CA bad result-ish text: Skip to Main Content CDTFA Home Privacy Notice Resources Tax Information Bulletin Tutorials Online Chat Menu Menu HomeVerify a permit, license or account Search Criteria Which taxable activity type information are you searching for? Aircraft Jet Fuel Dealer Permit California Electronic Cigarette Exc
+CA bad step 4 button Search captcha false
+CA bad result-ish text: Skip to Main Content CDTFA Home Privacy Notice Resources Tax Information Bulletin Tutorials Online Chat Menu Menu HomeVerify a permit, license or account Search Criteria Which taxable activity type information are you searching for? Aircraft Jet Fuel Dealer Permit California Electronic Cigarette Exc
+   fill err Yes locator.check: Timeout 30000ms exceeded.
+CO bad step 1 button undefined captcha false
+ND bad step 1 button Search captcha false
+ND bad result-ish text: Skip to Main Content Official Portal for North Dakota Office of State Tax Commissioner TAP Open Chat Support Go back to Home North Dakota Sales & Use Tax Permit Inquiry Sales and use tax permit inquiry may be used to provide verification to a seller that a permit number and business name identified 
+ND bad step 2 button Search captcha false
+ND bad result-ish text: Skip to Main Content Official Portal for North Dakota Office of State Tax Commissioner TAP Open Chat Support Go back to Home North Dakota Sales & Use Tax Permit Inquiry Sales and use tax permit inquiry may be used to provide verification to a seller that a permit number and business name identified 
+ND bad step 3 button Search captcha false
+ND bad result-ish text: Skip to Main Content Official Portal for North Dakota Office of State Tax Commissioner TAP Open Chat Support Go back to Home North Dakota Sales & Use Tax Permit Inquiry Sales and use tax permit inquiry may be used to provide verification to a seller that a permit number and business name identified 
+ND bad step 4 button Search captcha false
+ND bad result-ish text: Skip to Main Content Official Portal for North Dakota Office of State Tax Commissioner TAP Open Chat Support Go back to Home North Dakota Sales & Use Tax Permit Inquiry Sales and use tax permit inquiry may be used to provide verification to a seller that a permit number and business name identified 
+WI bad error page.goto: Timeout 45000ms exceeded.
+WI name error page.goto: Timeout 45000ms exceeded.
+   fill err ID locator.fill: Timeout 30000ms exceeded.
+IL bad step 1 button Search captcha false
+IL bad result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Tax Registration Inquiry ID Type Toggle Combobox ID Search Required
+   fill err ID locator.fill: Timeout 30000ms exceeded.
+IL bad step 2 button Search captcha false
+IL bad result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Tax Registration Inquiry ID Type Toggle Combobox ID Search Required
+   fill err ID locator.fill: Timeout 30000ms exceeded.
+IL bad step 3 button Search captcha false
+IL bad result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Tax Registration Inquiry ID Type Toggle Combobox ID Search Required
+   fill err ID locator.fill: Timeout 30000ms exceeded.
+IL bad step 4 button Search captcha false
+IL bad result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Tax Registration Inquiry ID Type Toggle Combobox ID Search Required
+   fill err ID locator.fill: Timeout 30000ms exceeded.
+IL name step 1 button Search captcha false
+IL name result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Tax Registration Inquiry ID Type Toggle Combobox ID Search Required
+   fill err ID locator.fill: Timeout 30000ms exceeded.
+IL name step 2 button Search captcha false
+IL name result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Tax Registration Inquiry ID Type Toggle Combobox ID Search Required
+   fill err ID locator.fill: Timeout 30000ms exceeded.
+IL name step 3 button Search captcha false
+IL name result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Tax Registration Inquiry ID Type Toggle Combobox ID Search Required
+   fill err ID locator.fill: Timeout 30000ms exceeded.
+IL name step 4 button Search captcha false
+IL name result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Tax Registration Inquiry ID Type Toggle Combobox ID Search Required
+IL-E bad step 1 button Search captcha false
+IL-E bad result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Exemption Lookup Check if an Exemption number is valid Exemption Number Error: Invalid Exemption Number Search
+IL-E bad step 2 button Search captcha false
+IL-E bad result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Exemption Lookup Check if an Exemption number is valid Exemption Number Error: Invalid Exemption Number Search
+IL-E bad step 3 button Search captcha false
+IL-E bad result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Exemption Lookup Check if an Exemption number is valid Exemption Number Error: Invalid Exemption Number Search
+IL-E bad step 4 button Search captcha false
+IL-E bad result-ish text: Skip to Main Content IDOR Home IDES Home Help Contact Privacy Policy Support Go back to Home Exemption Lookup Check if an Exemption number is valid Exemption Number Error: Invalid Exemption Number Search
+ME bad step 1 button Search captcha false
+ME bad result-ish text: Skip to Main Content Maine Revenue Services Online Tax Portal Open Chat Support Go back to Home Certificate Look Up Enter a Certificate Number or Account ID to view the status. Certificate Type Exemption Certificate Resale Certificate Retailer Certificate Certificate Number Account ID Search Maine.g
+ME bad step 2 button Search captcha false
+   click err locator.click: Timeout 15000ms exceeded.
+ME bad result-ish text: Skip to Main Content Maine Revenue Services Online Tax Portal Open Chat Support Go back to Home Certificate Look Up Enter a Certificate Number or Account ID to view the status. Certificate Type Exemption Certificate Resale Certificate Retailer Certificate Certificate Number Account ID Search Maine.g
+ME bad step 3 button Search captcha false
+   click err locator.click: Timeout 15000ms exceeded.
+ME bad result-ish text: Skip to Main Content Maine Revenue Services Online Tax Portal Open Chat Support Go back to Home Certificate Look Up Enter a Certificate Number or Account ID to view the status. Certificate Type Exemption Certificate Resale Certificate Retailer Certificate Certificate Number Account ID Search Maine.g
+ME bad step 4 button Search captcha false
+   click err locator.click: Timeout 15000ms exceeded.
+ME bad result-ish text: Skip to Main Content Maine Revenue Services Online Tax Portal Open Chat Support Go back to Home Certificate Look Up Enter a Certificate Number or Account ID to view the status. Certificate Type Exemption Certificate Resale Certificate Retailer Certificate Certificate Number Account ID Search Maine.g
+HI bad step 1 button Search captcha false
+HI bad result-ish text: Skip to Main Content STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau Support Go back to Home Search Tax Licenses Use the fields to search for Hawaii Tax licenses. Taxpayer Name DBA Name Customer ID Search INFORMATION Contact Us Department of Taxation POLICIES Terms of Use Accessibility ADA 
+HI bad step 2 button Search captcha false
+HI bad result-ish text: Skip to Main Content STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau Support Go back to Home Search Tax Licenses Use the fields to search for Hawaii Tax licenses. Taxpayer Name DBA Name Customer ID Search INFORMATION Contact Us Department of Taxation POLICIES Terms of Use Accessibility ADA 
+HI bad step 3 button Search captcha false
+HI bad result-ish text: Skip to Main Content STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau Support Go back to Home Search Tax Licenses Use the fields to search for Hawaii Tax licenses. Taxpayer Name DBA Name Customer ID Search INFORMATION Contact Us Department of Taxation POLICIES Terms of Use Accessibility ADA 
+HI bad step 4 button Search captcha false
+HI bad result-ish text: Skip to Main Content STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau Support Go back to Home Search Tax Licenses Use the fields to search for Hawaii Tax licenses. Taxpayer Name DBA Name Customer ID Search INFORMATION Contact Us Department of Taxation POLICIES Terms of Use Accessibility ADA 
+HI name step 1 button Search captcha false
+HI name result-ish text: Skip to Main Content STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau Support Go back to Home Search Tax Licenses Use the fields to search for Hawaii Tax licenses. Taxpayer Name DBA Name Customer ID Search Search Tax Licenses Filter New Account ID Taxpayer Name Address Old Account ID Account
+HI name step 2 button Search captcha false
+HI name result-ish text: Skip to Main Content STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau Support Go back to Home Search Tax Licenses Use the fields to search for Hawaii Tax licenses. Taxpayer Name DBA Name Customer ID Search Search Tax Licenses Filter New Account ID Taxpayer Name Address Old Account ID Account
+HI name step 3 button Search captcha false
+HI name result-ish text: Skip to Main Content STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau Support Go back to Home Search Tax Licenses Use the fields to search for Hawaii Tax licenses. Taxpayer Name DBA Name Customer ID Search Search Tax Licenses Filter New Account ID Taxpayer Name Address Old Account ID Account
+HI name step 4 button Search captcha false
+HI name result-ish text: Skip to Main Content STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau Support Go back to Home Search Tax Licenses Use the fields to search for Hawaii Tax licenses. Taxpayer Name DBA Name Customer ID Search Search Tax Licenses Filter New Account ID Taxpayer Name Address Old Account ID Account
+AL bad step 1 button Search captcha false
+AL bad result-ish text: Skip to Main Content HELPCONTACT US My Alabama Taxes Go back to My Alabama Taxes Exemption Certificate Status Please contact the Sales and Use Tax Division at (334) 242-1490 if you have any questions. Taxpayer ID Type Federal Employer ID Number Individual Tax ID Number Social Security Number Taxpaye
+AL bad step 2 button Search captcha false
+AL bad result-ish text: Skip to Main Content HELPCONTACT US My Alabama Taxes Go back to My Alabama Taxes Exemption Certificate Status Please contact the Sales and Use Tax Division at (334) 242-1490 if you have any questions. Taxpayer ID Type Federal Employer ID Number Individual Tax ID Number Social Security Number Taxpaye
+AL bad step 3 button Search captcha false
+AL bad result-ish text: Skip to Main Content HELPCONTACT US My Alabama Taxes Go back to My Alabama Taxes Exemption Certificate Status Please contact the Sales and Use Tax Division at (334) 242-1490 if you have any questions. Taxpayer ID Type Federal Employer ID Number Individual Tax ID Number Social Security Number Taxpaye
+AL bad step 4 button Search captcha false
+AL bad result-ish text: Skip to Main Content HELPCONTACT US My Alabama Taxes Go back to My Alabama Taxes Exemption Certificate Status Please contact the Sales and Use Tax Division at (334) 242-1490 if you have any questions. Taxpayer ID Type Federal Employer ID Number Individual Tax ID Number Social Security Number Taxpaye
+NC bad step 1 button Submit captcha false
+NC bad step 2 button undefined captcha false
+NC name step 1 button Submit captcha false
+NC name step 2 button undefined captcha false
+AZ bad step 1 button Submit captcha false
+   click err locator.click: Timeout 15000ms exceeded.
+AZ bad step 2 button Submit captcha false
+   click err locator.click: Timeout 15000ms exceeded.
+AZ bad step 3 button Submit captcha false
+   click err locator.click: Timeout 15000ms exceeded.
+AZ bad step 4 button Submit captcha false
+   click err locator.click: Timeout 15000ms exceeded.
+FL bad error page.goto: net::ERR_CERT_DATE_INVALID at https://verify-taxcerts.floridarevenue.com/
 done

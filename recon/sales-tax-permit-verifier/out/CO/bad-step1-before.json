@@ -1,0 +1,87 @@
+{
+  "url": "https://www.colorado.gov/revenueonline/_/#2",
+  "title": "Revenue Online – State of Colorado",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "radio",
+      "id": "Dd-6_0",
+      "name": "Dd-6",
+      "label": "No",
+      "value": "No"
+    },
+    {
+      "tag": "INPUT",
+      "type": "radio",
+      "id": "Dd-6_1",
+      "name": "Dd-6",
+      "label": "Yes",
+      "value": "Yes"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "Revenue Online"
+    },
+    {
+      "id": "",
+      "text": "Ask DORi"
+    },
+    {
+      "id": "",
+      "text": "Help"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "",
+      "text": "State Website"
+    },
+    {
+      "id": "",
+      "text": "Revenue Website"
+    },
+    {
+      "id": "",
+      "text": "Taxation Website"
+    },
+    {
+      "id": "",
+      "text": "Privacy and Security Policy"
+    },
+    {
+      "id": "",
+      "text": "Accessibility"
+    },
+    {
+      "id": "",
+      "text": "Contact Us"
+    },
+    {
+      "id": "",
+      "text": "Website Feedback"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        ""
+      ],
+      [
+        "Select the Number of Licenses or Certificates to Verify"
+      ],
+      [
+        "Verify a single license? Select \"No\" to verify multiple licenses.\nVerify a singl"
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\nRevenue Online\nAsk DORi\nHelp\nGo back to\nHome\n\nSelect the Number of Licenses or Certificates to Verify\n\nVerify a single license? Select \"No\" to verify multiple licenses.\nVerify a single license? Select \"No\" to verify multiple licenses.\nNo\nYes\nState Website\nRevenue Website\nTaxation Website\nPrivacy and Security Policy\nAccessibility\nContact Us\nWebsite Feedback"
+}

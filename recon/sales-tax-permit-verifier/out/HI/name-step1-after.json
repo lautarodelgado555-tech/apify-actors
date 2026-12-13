@@ -1,0 +1,304 @@
+{
+  "url": "https://hitax.hawaii.gov/_/#3",
+  "title": "Search Tax Licenses – Hawaii Tax Online",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dg-5",
+      "name": "Dg-5",
+      "label": "Taxpayer Name",
+      "value": "WALMART"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dg-6",
+      "name": "Dg-6",
+      "label": "DBA Name",
+      "value": "WALMART"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dg-7",
+      "name": "Dg-7",
+      "label": "Customer ID",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "STATE OF HAWAII DEPARTMENT OF TAXATION Ka 'Oihana 'Auhau"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "Dg-8",
+      "text": "Search"
+    },
+    {
+      "id": "l_Dh-d",
+      "text": "Filter"
+    },
+    {
+      "id": "l_Dh-2-CH",
+      "text": "New Account ID"
+    },
+    {
+      "id": "l_Dh-3-CH",
+      "text": "Taxpayer Name"
+    },
+    {
+      "id": "l_Dh-4-CH",
+      "text": "Address"
+    },
+    {
+      "id": "l_Dh-5-CH",
+      "text": "Old Account ID"
+    },
+    {
+      "id": "l_Dh-6-CH",
+      "text": "Account Type"
+    },
+    {
+      "id": "l_Dh-7-CH",
+      "text": "Business Start"
+    },
+    {
+      "id": "l_Dh-8-CH",
+      "text": "Business End"
+    },
+    {
+      "id": "l_Dh-9-CH",
+      "text": "Account Status"
+    },
+    {
+      "id": "l_Dh-a-CH",
+      "text": "Location Status"
+    },
+    {
+      "id": "",
+      "text": "Scroll Right"
+    },
+    {
+      "id": "",
+      "text": "Scroll for More"
+    },
+    {
+      "id": "",
+      "text": "Contact Us"
+    },
+    {
+      "id": "",
+      "text": "Department of Taxation"
+    },
+    {
+      "id": "",
+      "text": "Terms of Use"
+    },
+    {
+      "id": "",
+      "text": "Accessibility"
+    },
+    {
+      "id": "",
+      "text": "ADA Notice"
+    },
+    {
+      "id": "",
+      "text": "Privacy Policy"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        ""
+      ],
+      [
+        "Search Tax Licenses"
+      ],
+      [
+        "Parameters"
+      ]
+    ],
+    [
+      [
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Use the fields to search for Hawaii Tax licenses."
+      ],
+      [
+        "Taxpayer Name",
+        "DBA Name",
+        "Customer ID",
+        "Search"
+      ],
+      [
+        "Required",
+        "",
+        "",
+        ""
+      ]
+    ],
+    [
+      [
+        ""
+      ],
+      [
+        ""
+      ]
+    ],
+    [
+      [
+        "New Account ID",
+        "Taxpayer Name",
+        "Address",
+        "Old Account ID",
+        "Account Type",
+        "Business Start",
+        "Business End",
+        "Account Status",
+        "Location Status"
+      ],
+      [
+        "GE-009-176-8832-01",
+        "WAL-MART REAL ESTATE BUSINESS TRUST",
+        "702 SW 8TH ST DEPT 86870555 BENTONVILLE AR 72716-6209",
+        "W-20141768-01",
+        "General Excise / Use",
+        "Nov-01-1996",
+        "",
+        "Open",
+        ""
+      ],
+      [
+        "GE-091-206-8096-01",
+        "WALMART FULFILLMENT SERVICES, LLC",
+        "860 W CALIFORNIA AVE SUNNYVALE CA 94086-4834",
+        "",
+        "General Excise / Use",
+        "Nov-09-2026",
+        "",
+        "Open",
+        "Open"
+      ],
+      [
+        "GE-116-386-4064-01",
+        "WALMART INC\n\nDBA: WALMART DOWNTOWN HONOLULU #3149",
+        "1032 FORT STREET MALL HONOLULU HI 96813-5601",
+        "W-20139656-01",
+        "General Excise / Use",
+        "Jun-01-1993",
+        "",
+        "Open",
+        "Closed"
+      ],
+      [
+        "GE-116-386-4064-01",
+        "WALMART INC\n\nDBA: WALMART HILO #2473",
+        "325 E MAKA`ALA ST HILO HI 96720-5144",
+        "W-20139656-01",
+        "General Excise / Use",
+        "Jun-01-1993",
+        "",
+        "Open",
+        "Open"
+      ],
+      [
+        "GE-116-386-4064-01",
+        "WALMART INC\n\nDBA: WALMART HONOLULU #3478",
+        "700 KE`EAUMOKU ST HONOLULU HI 96814-3014",
+        "W-20139656-01",
+        "General Excise / Use",
+        "Jun-01-1993",
+        "",
+        "Open",
+        "Open"
+      ],
+      [
+        "GE-116-386-4064-01",
+        "WALMART INC\n\nDBA: WALMART KAHULUI #3290",
+        "101 PAKAULA ST KAHULUI HI 96732-3508",
+        "W-20139656-01",
+        "General Excise / Use",
+        "Jun-01-1993",
+        "",
+        "Open",
+        "Open"
+      ],
+      [
+        "GE-116-386-4064-01",
+        "WALMART INC\n\nDBA: WALMART KAILUA-KONA #2321",
+        "75-1015 HENRY ST KAILUA-KONA HI 96740-1681",
+        "W-20139656-01",
+        "General Excise / Use",
+        "Jun-01-1993",
+        "",
+        "Open",
+        "Open"
+      ],
+      [
+        "GE-116-386-4064-01",
+        "WALMART INC\n\nDBA: WALMART KAPOLEI #3883",
+        "91-600 FARRINGTON HWY KAPOLEI HI 96707-4511",
+        "W-20139656-01",
+        "General Excise / Use",
+        "Jun-01-1993",
+        "",
+        "Open",
+        "Open"
+      ],
+      [
+        "GE-116-386-4064-01",
+        "WALMART INC\n\nDBA: WALMART KUNIA #2314",
+        "94-595 KUPUOHI ST WAIPAHU HI 96797-5382",
+        "W-20139656-01",
+        "General Excise / Use",
+        "Jun-01-1993",
+        "",
+        "Open",
+        "Open"
+      ],
+      [
+        "GE-116-386-4064-01",
+        "WALMART INC\n\nDBA: WALMART LIHU`E #2308",
+        "3-3300 KUHIO HWY LIHU`E HI 96766-1009",
+        "W-20139656-01",
+        "General Excise / Use",
+        "Jun-01-1993",
+        "",
+        "Open",
+        "Open"
+      ],
+      [
+        "GE-116-386-4064-01",
+        "WALMART INC\n\nDBA: WALMART MILILANI #2126",
+        "95-550 LANIKUHANA AVE MILILANI HI 96789-1783",
+        "W-20139656-01",
+        "General Excise / Use",
+        "Jun-01-1993",
+        "",
+        "Open",
+        "Open"
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\n\nSTATE OF HAWAII\n\nDEPARTMENT OF TAXATION\n\nKa 'Oihana 'Auhau\n\nSupport\nGo back to\nHome\n\nSearch Tax Licenses\n\t\t\t\n\nUse the fields to search for Hawaii Tax licenses.\n\nTaxpayer Name\n\t\nDBA Name\n\t\nCustomer ID\n\t\n \nSearch\n\nSearch Tax Licenses\nFilter\nNew Account ID\n\t\nTaxpayer Name\n\t\nAddress\n\t\nOld Account ID\n\t\nAccount Type\n\t\nBusiness Start\n\t\nBusiness End\n\t\nAccount Status\n\t\nLocation Status\n\nGE-009-176-8832-01\n\t\nWAL-MART REAL ESTATE BUSINESS TRUST\n\t\n702 SW 8TH ST DEPT 86870555 BENTONVILLE AR 72716-6209\n\t\nW-20141768-01\n\t\nGeneral Excise / Use\n\tNov-01-1996\t\t\nOpen\n\t\n\nGE-091-206-8096-01\n\t\nWALMART FULFILLMENT SERVICES, LLC\n\t\n860 W CALIFORNIA AVE SUNNYVALE CA 94086-4834\n\t\n\t\nGeneral Excise / Use\n\tNov-09-2026\t\t\nOpen\n\tOpen\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART DOWNTOWN HONOLULU #3149\n\t\n1032 FORT STREET MALL HONOLULU HI 96813-5601\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tClosed\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART HILO #2473\n\t\n325 E MAKA`ALA ST HILO HI 96720-5144\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tOpen\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART HONOLULU #3478\n\t\n700 KE`EAUMOKU ST HONOLULU HI 96814-3014\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tOpen\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART KAHULUI #3290\n\t\n101 PAKAULA ST KAHULUI HI 96732-3508\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tOpen\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART KAILUA-KONA #2321\n\t\n75-1015 HENRY ST KAILUA-KONA HI 96740-1681\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tOpen\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART KAPOLEI #3883\n\t\n91-600 FARRINGTON HWY KAPOLEI HI 96707-4511\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tOpen\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART KUNIA #2314\n\t\n94-595 KUPUOHI ST WAIPAHU HI 96797-5382\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tOpen\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART LIHU`E #2308\n\t\n3-3300 KUHIO HWY LIHU`E HI 96766-1009\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tOpen\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART MILILANI #2126\n\t\n95-550 LANIKUHANA AVE MILILANI HI 96789-1783\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tOpen\n\nGE-116-386-4064-01\n\t\nWALMART INC\n\nDBA: WALMART PEARL CITY #5274\n\t\n1131 KUALA ST PEARL CITY HI 96782-2886\n\t\nW-20139656-01\n\t\nGeneral Excise / Use\n\tJun-01-1993\t\t\nOpen\n\tOpen\n\nGE-188-550-3488-01\n\t\nWAL-MART.COM USA LLC\n\t\n508 SW 8TH ST BENTONVILLE AR 72716-0001\n\t\nW-20101424-01\n\t\nGeneral Excise / Use\n\tOct-01-2003\t\t\nOpen\n\t\n\nGE-188-550-3488-02\n\t\nWAL-MART.COM USA LLC\n\nDBA: WAL-MART.COM MARKETPLACE\n\t\n850 CHERRY AVE SAN BRUNO CA 94066-3031\n\t\n\t\nGeneral Excise / Use\n\tJan-01-2020\t\t\nOpen\n\tOpen\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART DOWNTOWN HONOLULU #3149\n\t\n1032 FORT STREET MALL HONOLULU HI 96813-5601\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART HILO #2473\n\t\n325 E MAKA`ALA ST HILO HI 96720-5144\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART HONOLULU #3478\n\t\n700 KE`EAUMOKU ST HONOLULU HI 96814-3014\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART KAHULUI #3290\n\t\n101 PAKAULA ST KAHULUI HI 96732-3508\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART KAILUA-KONA #2321\n\t\n75-1015 HENRY ST KAILUA-KONA HI 96740-1681\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART KAPOLEI #3883\n\t\n91-600 FARRINGTON HWY KAPOLEI HI 96707-4511\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART KUNIA #2314\n\t\n94-595 KUPUOHI ST WAIPAHU HI 96797-5382\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART LIHU`E #2308\n\t\n3-3300 KUHIO HWY LIHU`E HI 96766-1009\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART MILILANI #2126\n\t\n95-550 LANIKUHANA AVE MILILANI HI 96789-1783\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nTR-116-386-4064-01P\n\t\nWALMART INC\n\nDBA: WALMART PEARL CITY #5274\n\t\n1131 KUALA ST PEARL CITY HI 96782-2886\n\t\nW-20139656-01\n\t\nRetail Tobacco Permit\n\tDec-01-2006\tOct-01-2023\t\nClosed\n\tClosed\n\nWH-007-139-1744-01\n\t\nWAL-MART PREGNANCY ACCOMMODATION QSF\n\t\n600 A B DATA DR MILWAUKEE WI 53217-4931\n\t\n\t\nEmployer's Withholding\n\tJun-01-2020\tDec-21-2021\t\nClosed\n\t\n\nWH-147-416-7808-01\n\t\nWAL-MART MDL\n\t\nPO BOX 2258 FARIBAULT MN 55021-2378\n\t\nW-94161296-01\n\t\nEmployer's Withholding\n\tNov-15-2010\tJul-01-2020\t\nClosed\n\t\n\nWH-180-685-2096-01\n\t\nWAL-MART ASSOCS INC\n\t\n1 CUST"
+}

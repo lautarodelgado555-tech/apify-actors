@@ -1,0 +1,82 @@
+{
+  "url": "https://mynvtax.nv.gov/tap/_/#2",
+  "title": "My Nevada Tax - Verify License or Permit",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-a",
+      "name": "Dd-a",
+      "label": "Enter the location ID listed on the State Tax Permit",
+      "value": "1234567890-123"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "Open Chat"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "cl_Dd-c",
+      "text": "You can find your Location ID in the top right corner of you"
+    },
+    {
+      "id": "Dd-f",
+      "text": "Search"
+    },
+    {
+      "id": "",
+      "text": "Nevada Department of Taxation"
+    },
+    {
+      "id": "",
+      "text": "Privacy Notice"
+    },
+    {
+      "id": "",
+      "text": "Nevada ADA Assistance"
+    },
+    {
+      "id": "",
+      "text": "Contact the Department"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        ""
+      ],
+      [
+        "Verify a Permit"
+      ],
+      [
+        "Enter the location ID listed on the State Tax Permit"
+      ],
+      [
+        "Example: (##########-### or #############)\nYou can find your Location ID in the "
+      ]
+    ],
+    [
+      [
+        ""
+      ],
+      [
+        "Search"
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\nOpen Chat\nSupport\nGo back to\nHome\n\nVerify a Permit\n\nEnter the location ID listed on the State Tax Permit\n\nExample: (##########-### or #############)\nYou can find your Location ID in the top right corner of your permit.\n\nSearch\nNevada Department of Taxation\nPrivacy Notice\nNevada ADA Assistance\nContact the Department\n© 2026 State of Nevada Department of Taxation\nMy Nevada Tax - Verify License or Permit"
+}

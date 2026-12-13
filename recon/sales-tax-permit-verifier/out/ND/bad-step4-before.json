@@ -1,0 +1,91 @@
+{
+  "url": "https://tap.tax.nd.gov/_/#5",
+  "title": "North Dakota Taxpayer Access Point",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dc-9",
+      "name": "Dc-9",
+      "label": "Permit #",
+      "value": "123456789"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "Official Portal for North Dakota Office of State Tax Commiss"
+    },
+    {
+      "id": "",
+      "text": "TAP"
+    },
+    {
+      "id": "",
+      "text": "Open Chat"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "Dc-a",
+      "text": "Search"
+    },
+    {
+      "id": "",
+      "text": "North Dakota Office of State Tax Commissioner"
+    },
+    {
+      "id": "",
+      "text": "Contact Us"
+    },
+    {
+      "id": "",
+      "text": "Privacy Statement"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        ""
+      ],
+      [
+        "North Dakota Sales & Use Tax Permit Inquiry"
+      ],
+      [
+        "Sales and use tax permit inquiry may be used to provide verification to a seller"
+      ],
+      [
+        "Permit #"
+      ],
+      [
+        "Search"
+      ]
+    ],
+    [
+      [
+        ""
+      ],
+      [
+        "Permit Results"
+      ],
+      [
+        "Permit #\n123456789"
+      ],
+      [
+        "Permit not found."
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\n \nOfficial Portal for\nNorth Dakota Office of State Tax Commissioner\nTAP\nOpen Chat\nSupport\nGo back to\nHome\n\nNorth Dakota Sales & Use Tax Permit Inquiry\n\nSales and use tax permit inquiry may be used to provide verification to a seller that a permit number and business name identified on a customer's completed Certificate of Resale is valid.\n\nTo verify if a permit is valid, enter the 5 or 6 digits permit number here (do not enter ending suffix: 00 , 55, 66, or 88)\nOR\nTo verify if a Streamlined Sales Tax ID is valid, enter the 9 character ID (example: S00012345)\n\nPermit #\n\nSearch\n\nPermit Results\n\nPermit #\n123456789\n\nPermit not found.\nYour online session will timeout after 30 minutes of inactivity.\n\nNorth Dakota Office of State Tax Commissioner\nContact Us\nPrivacy Statement\nCopyright © 2014-2026 State of North Dakota - All rights reserved."
+}

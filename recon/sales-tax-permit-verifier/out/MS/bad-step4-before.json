@@ -1,0 +1,88 @@
+{
+  "url": "https://tap.dor.ms.gov/_/#5",
+  "title": "Mississippi Department of Revenue - TAP",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-5",
+      "name": "Dd-5",
+      "label": "Permit Type",
+      "value": "Sales Permit"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-6",
+      "name": "Dd-6",
+      "label": "Permit ID",
+      "value": "123-45678-9"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "",
+      "text": "Toggle Combobox"
+    },
+    {
+      "id": "Dd-9",
+      "text": "Search Permit"
+    },
+    {
+      "id": "",
+      "text": "Mississippi Department of Revenue"
+    },
+    {
+      "id": "",
+      "text": "Help"
+    },
+    {
+      "id": "",
+      "text": "Security"
+    },
+    {
+      "id": "",
+      "text": "Contact Us"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        "",
+        ""
+      ],
+      [
+        "Mississippi Department of Revenue Permit Lookup"
+      ],
+      [
+        "Permit Numbers issued by the Department of Revenue may only be used by the busin"
+      ],
+      [
+        "Permit Type\nToggle Combobox",
+        ""
+      ],
+      [
+        "Permit ID",
+        "Invalid Permit Number"
+      ],
+      [
+        "Search Permit",
+        ""
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\nSupport\nGo back to\nHome\n\t\n\nMississippi Department of Revenue Permit Lookup\n\nPermit Numbers issued by the Department of Revenue may only be used by the business, or entity, they are assigned to. The verification look up does not provide the business identity due to laws governing taxpayer confidentiality. You may wish to obtain a copy of your customer's permit for your tax records.\n\nPermit Type\nToggle Combobox\n\t\n\nPermit ID\n\t\nInvalid Permit Number\n\nSearch Permit\n\t\n\nRegular system updates occur on Sundays. There may be intermittent downtime for 10-15 minutes during these updates.\n\nMississippi Department of Revenue | Help | Security | Contact Us"
+}

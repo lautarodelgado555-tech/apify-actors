@@ -1,0 +1,67 @@
+{
+  "url": "https://www.aztaxes.gov/Home/LicenseVerification",
+  "title": "License Verification",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "LicenseNumber",
+      "name": "LicenseNumber",
+      "label": "Transaction Privilege Tax License Number:",
+      "value": "12345678"
+    },
+    {
+      "tag": "INPUT",
+      "type": "submit",
+      "id": "idSubmit",
+      "name": "",
+      "label": "",
+      "value": "Submit"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip To Main Content"
+    },
+    {
+      "id": "",
+      "text": "Home"
+    },
+    {
+      "id": "",
+      "text": "License Verification"
+    },
+    {
+      "id": "",
+      "text": "Individual"
+    },
+    {
+      "id": "",
+      "text": "Help"
+    },
+    {
+      "id": "",
+      "text": "AZ Links"
+    },
+    {
+      "id": "",
+      "text": "Login"
+    },
+    {
+      "id": "idSubmit",
+      "text": "Submit"
+    },
+    {
+      "id": "",
+      "text": "Privacy"
+    },
+    {
+      "id": "",
+      "text": "Accessibility"
+    }
+  ],
+  "captcha": false,
+  "tables": [],
+  "text": "Skip To Main Content\n\nThis website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press \"shift + =\". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled \"Explore your accessibility options\".\n\nState of Arizona Department of Revenue\nHome\n \nLicense Verification\n \nIndividual\n \nHelp\n \nAZ Links\n \nLogin\n \nLicense Verification\n\n• Enter the eight digit transaction privilege tax license number that you would like to verify. After entering the number, click Submit.\n\nTransaction Privilege Tax License Number:\n \n \n \n | \nPrivacy\n | \nAccessibility\n | © 2026 Arizona Department of Revenue"
+}

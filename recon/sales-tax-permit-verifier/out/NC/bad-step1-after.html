@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en"><head>
+	<title id="pageTitle">Sales and Use Taxpayer Database Search Results</title>
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/bootstrap-datetimepicker-standalone.min.css">
+	<link rel="stylesheet" href="css/bootstrap-datetimepicker.min.css">
+	<link rel="stylesheet" href="css/ncdor.css">
+	<link rel="stylesheet" href="css/wfcustomcss.css">
+	<script src="plugins/moment-with-locales.min.js"></script>
+	<script src="plugins/moment-business-days.js"></script>
+	<script src="plugins/jquery-3.4.1.min.js"></script>
+	<script src="plugins/bootstrap.bundle.min.js"></script>
+	<script src="plugins/bootstrap-datetimepicker.min.js"></script>
+	<script src="plugins/jquery.mask.min.js"></script>
+	<script src="plugins/jquery.validate.min.js"></script>
+	<script src="plugins/handlebars.js"></script>
+	<script src="js/isIE.js"></script>
+	<script src="js/setContextMethods.js"></script>
+	<script src="js/numberCheckMethods.js"></script>
+	<script src="js/navBar.js"></script>
+
+	<script>
+		$(function () {
+			$("#salesDatabaseInput").load("components/salesDatabaseInput.html");
+			$("#salesDatabasePageButton").load("components/salesDatabasePageButton.html");
+			$("#errorMessagesAnchor").load("components/errorMessages.html");
+			$("#unsupportedBrowserModalAnchor").load("components/unsupportedBrowserModal.html");
+			$("#previousPageButton").load("components/previousPageButton.html");
+		});
+	</script>
+
+</head>
+
+<body>
+	<div>
+		<header class="stFixedNavbar stFixedNavbar" role="banner">
+			<div class="container bg-white pt-2 pb-2">
+				<div class="row align-items-center">
+					<div class="col-10">
+						<div class="row align-items-center">
+							<div class="col-4">
+								<!-- start banner content -->
+								<a href="#">
+									<img class="img-fluid" src="images/favicons/logo.png" alt="NC Department of Revenue Logo"></a>
+							</div>
+							<div class="col-8">
+								<h2 id="formTitleSpan">Sales and Use Taxpayer Database Search Results</h2>
+							</div>
+						</div>
+					</div>
+					<!--<div class="col-2 align-items-center">
+						<div class="menuicon" id="sitemenutoggleon">
+							<a onclick="openNav();">Click to show site menu</a>
+						</div>
+					</div>-->
+					<div class="headerlinks">
+						<div id="helpsidenav" class="helpsidenav">
+							<a href="javascript:void(0)" class="closebtn" onclick="closeNav()">Close</a><a href="https://www.ncdor.gov/eservices-faqs" target="_blank">Help and FAQs</a><a href="https://www.ncdor.gov/termsandconditions" target="_blank">Terms and Conditions</a>
+						</div>
+					</div>
+				</div>
+				<hr class="soliddivider">
+			</div>
+		</header>
+		<br>
+		<br>
+		<div class="container bg-white pb-2 pt-2 col-md-8">
+			<div class="row align-items-center">
+				<div id="errorMessagesAnchor"><div class="errorMessages" style="display:none">
+     <div id="UNKNOWN" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We are unable to process your request due to an unexpected system problem. Please wait a few minutes and try your request again. If you receive the same error message, please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 0.
+     </div>
+     <div id="INVALID_REQUEST_CC" class="eachErrors alert alert-danger" style="visibility:hidden">
+          Please ensure the information you entered is correct and try again. If you still encounter an issue, please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 1.
+     </div>
+     <div id="INVALID_REQUEST_ACH" class="eachErrors alert alert-danger" style="visibility:hidden">
+          Please ensure the information you entered is correct and try again. If you still encounter an issue, please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 1.
+     </div>
+     <div id="INVALID_REQUEST_NONE" class="eachErrors alert alert-danger" style="visibility:hidden">
+          Please ensure the information you entered is correct and try again. If you still encounter an issue, please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 1.
+     </div>	 
+     <div id="INTERNAL_ERROR_CC" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please DO NOT resubmit. Please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 2.
+     </div>
+     <div id="INTERNAL_ERROR_ACH" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please DO NOT resubmit. Please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 2.
+     </div>
+     <div id="INTERNAL_ERROR_NONE" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please DO NOT resubmit. Please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 2.
+     </div>	 
+     <div id="UNDEFINED_ITEM_CC" class="eachErrors alert alert-danger" style="visibility:hidden">     
+     </div>
+     <div id="UNDEFINED_ITEM_ACH" class="eachErrors alert alert-danger" style="visibility:hidden">
+     </div>
+     <div id="UNDEFINED_ITEM_NONE" class="eachErrors alert alert-danger" style="visibility:hidden">
+     </div>	 
+     <div id="DECLINED_CC" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We are sorry that we cannot accept your transaction at this time.  Please use a different credit/debit card or pay by bank draft.
+     </div>
+     <div id="DECLINED_ACH" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We are sorry that we cannot accept your transaction at this time.  Please enter different bank information or pay by credit/debit card.  Our decision is based on information provided to us by our payment processor.  We encourage you to call TeleCheck at 1(800)533-1018 or write TeleCheck Customer Care at P.O. Box 4513, Houston, TX 77210-4513 for more information.
+     </div>
+     <div id="VERIFICATION_FAILED_CC" class="eachErrors alert alert-danger" style="visibility:hidden">
+          The zip code you entered was not the zip code that is listed on your credit/debit card billing statement. Please re-enter.  Note: A temporary authorization hold for the amount of this payment may have been placed on your credit/debit card account.  The authorization hold should be removed within 3-5 business days.  If you have questions about this process, please contact your card issuer or your financial institution.
+     </div>
+     <div id="VERIFICATION_FAILED_ACH" class="eachErrors alert alert-danger" style="visibility:hidden">
+          Please ensure the bank information you entered is correct and try again.  If you continue to receive an error message, please enter different bank information or pay by credit/debit card.  We also encourage you to call TeleCheck at 1(800)533-1018 or write TeleCheck Customer Care at P.O. Box 4513, Houston, TX 77210-4513 for more information.		
+     </div>
+     <div id="PAYMENT_EXCEEDS_SYSTEM_LIMIT_CC" class="eachErrors alert alert-danger" style="visibility:hidden">
+          The payment amount you entered exceeds the maximum amount of $98,037.99.
+     </div>
+     <div id="PAYMENT_EXCEEDS_SYSTEM_LIMIT_ACH" class="eachErrors alert alert-danger" style="visibility:hidden">
+          The payment amount you entered exceeds the maximum amount of $99,999,999.99.
+     </div>
+     <div id="ERROR_CC" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 4.
+     </div>
+     <div id="ERROR_ACH" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 4. 
+     </div>
+     <div id="ERROR_NONE" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 4. 
+     </div>	 
+     <div id="COMMUNICATION_ERROR_CC" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 7.
+     </div>
+     <div id="COMMUNICATION_ERROR_ACH" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 7.
+     </div>
+     <div id="COMMUNICATION_ERROR_NONE" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 7.
+     </div>
+     <div id="POSSIBLE_DUPLICATE_PAYMENT_CC" class="eachErrors alert alert-danger" style="visibility:hidden">
+          It appears you are submitting a duplicate payment.  This payment has not been processed.  If you need to make an additional payment, please wait five (5) minutes before attempting to make this payment.
+     </div>
+     <div id="POSSIBLE_DUPLICATE_PAYMENT_ACH" class="eachErrors alert alert-danger" style="visibility:hidden">
+          It appears you are submitting a duplicate payment.  This payment has not been processed.  If you need to make an additional payment, please wait five (5) minutes before attempting to make this payment.
+     </div>
+     <div id="WH_ACCOUNT_ID_VALIDATION_ERROR" class="eachErrors alert alert-danger" style="visibility:hidden">
+          We have experienced a system problem.  Please try again.  If you continue to receive an error message, please contact the Electronic Services Help Line at 1-877-308-9103 and provide error code 3.
+     </div>
+     <div id="WH_ACCOUNT_ID_INVALID" class="eachErrors alert alert-danger" style="visibility:hidden">
+          Please enter a valid Withholding Tax Account ID Number.
+     </div>	 
+</div></div>
+				<div class="container formText pt-5">
+					<div class="errorMessage"></div>
+					<div class="warningMessage" style="visibility:hidden"></div>
+					<div>
+						<form id="d400form_page1" class="needs-validation" novalidate="novalidate">
+							<fieldset id="fset1" style="display: none">
+								<p>The Registry of Sales and Use Tax Numbers contains
+								the names and account ID and SST IDs, as applicable, of all active sales and use tax accounts
+								maintained in the Department's records.</p>
+
+								<p>This database may not contain taxpayers who registered with the
+								Department but are not required to file sales and use tax returns.
+								If you are unable to determine the status of an account using
+								this search function you can contact the Department toll-free at  
+								1-877-252-3052 for additional assistance.</p>
+								<table align="center" class="col-md-9">
+									<tbody><tr><td>
+										<div id="salesDatabaseInput" class="optionsAnchor"><div class="col-md-10 col-8">
+	<div class="radio" style="display: block;" name="exemptionOption">
+		<fieldset id="salesDatabasefset">
+			<div class="form-group">
+				<label class="control-label" for="accountID">Account ID/SST ID #</label>
+				<div class="row">
+					<div class="col-md-10 col-8">
+						<input type="text" name="accountID" class="form-control is-valid" id="accountID" placeholder="" aria-invalid="false">
+					</div>
+					<div class="col-sm-2 col-4">
+					</div>
+				</div>
+			</div>
+			<div class="form-group">
+				<label class="control-label" for="tpName">Taxpayer Name</label>
+				<div class="row">
+					<div class="col-md-10 col-8">
+						<input type="text" name="tpName" class="form-control is-valid" id="tpName" placeholder="" maxlength="75" aria-invalid="false">
+					</div>
+					<div class="col-sm-2 col-4">
+					</div>
+				</div>
+			</div>
+		</fieldset>
+	</div>
+	<div class="form-group">
+		<label class="control-label" for="numOfResults"><b>Number of Results</b></label>
+		<div class="row">
+			<div class="col-md-10 col-8">
+				<input type="number" name="numOfResults" class="form-control is-invalid" id="numOfResults" placeholder="100" max="500" min="0" aria-invalid="true"><div class="invalid-feedback"><i class="glyphicon glyphicon-exclamation-sign"><label id="numOfResults-error" class="is-invalid" for="numOfResults">Please enter a value less than or equal to 500.</label></i></div>
+			</div>
+			<div class="col-sm-2 col-4">
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- <script> -->
+	<!-- function disableCert() { -->
+		<!-- document.getElementById("tpName1").value = ''; -->
+		<!-- document.getElementById("exemptionNumber").value = ''; -->
+		<!-- document.getElementById("Exemptionfset2").disabled = true; -->
+		<!-- document.getElementById("Exemptionfset1").disabled = false; -->
+	<!-- } -->
+	
+	<!-- function disableDirect() { -->
+		<!-- document.getElementById("permitNumber").value = ''; -->
+		<!-- document.getElementById("tpName").value = ''; -->
+		<!-- document.getElementById("Exemptionfset1").disabled = true; -->
+		<!-- document.getElementById("Exemptionfset2").disabled = false; -->
+	<!-- } -->
+<!-- </script> --></div>
+										<div id="salesDatabasePageButton"><div class="btn-toolbar">
+	<button id="submitButton" class="btn btn-primary" style="display: block;" type="button">Submit</button>
+	<button id="clearButton" class="btn btn-primary" style="display: block;" type="reset">Clear</button>
+</div></div>
+									</td></tr>
+								</tbody></table>
+								<p>Enter an account ID number, SST ID number or a name for a taxpayer in one
+								of the fields above and press the 'Submit' button to search
+								for account information.&nbsp;&nbsp;You can control
+								the amount of search results that you will receive by changing
+								the number in the 'Number of Results' box (enter '0' to see
+								<i>all available</i> results). There is a limit of 500 results
+								returned.</p>
+							    <p>If you search by account ID, you must enter the complete
+								nine-digit sales and use tax account ID number.&nbsp;&nbsp;If you 
+								search by SST ID, you must enter the complete number 
+								beginning with an "S" followed by an eight-digit number. 
+								</p>
+							    <p>If you search by taxpayer name, you must enter the complete
+								name as it appears in our database.&nbsp;&nbsp;Our search function allows
+								wildcards before and after a phrase or word. You may use an
+								* if you are uncertain of the exact name.&nbsp;&nbsp;For example the
+								entry <b>'DOE*'</b> would return <b>'DOE INC'</b> and <b>'DOE
+								JOHN'</b>.&nbsp;&nbsp;The entry <b>'*DOE*'</b> would return <b>'JOHN
+								DOE INC'</b>.</p>
+							    <p>Searches by taxpayer name for individuals require that you
+								enter the last name followed by the first name or use an *.
+								&nbsp;&nbsp;For example to find <b>'JANE DOE'</b>, enter <b>'DOE JANE'</b>,
+								<b>'DOE*'</b>, or <b>'*JANE'</b>.</p>
+							</fieldset>
+						</form>
+						<form id="d400form_page2" class="needs-validation" novalidate="">
+							<fieldset id="fset2" style="display: inline">
+								<div style="text-align:center">
+									<p id="resultsPageHeader" class="resultsHeader"></p>
+								</div>
+								<hr width="75%">
+								<p id="salesDatabaseResult" class="results"><center><font color="#D10000">No entries match your search criteria.</font></center></p>
+								<center>
+									<div id="previousPageButton"><div>
+	<button id="previousButton" class="btn btn-primary" style="display: block;" type="button">Try Another
+		Search</button>
+</div></div>
+								</center>
+							</fieldset>
+						</form>
+					</div>
+				</div>
+
+			</div>
+
+			<div id="unsupportedBrowserModalAnchor"><div class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" id="unsupportedBrowserModal">
+     <div class="modal-dialog modal-md">
+          <div class="modal-content">
+               <div class="modal-body mx-auto">
+                    <p style="font-size:14px">
+                       You are using a web broswer NCDOR does not support.
+                       <br>
+                       <br>
+                       Please use one of the supported browsers below to improve your experience.
+                     </p>
+               </div>
+               <div class="row" style="font-size:14px">
+                     <div class="col-sm" align="center">Safari</div>
+                     <div class="col-sm" align="center">Chrome</div>
+                     <div class="col-sm" align="center">Firefox</div>
+                     <div class="col-sm" align="center">Edge</div>
+               </div>
+               <div class="row">
+                     <div class="col-sm" align="center">
+                        <img class="img-fluid d-block" style="width:48px;height:48px;" alt="Safari Logo" src="images/safarilogo.jpg"> 
+                     </div>
+                     <div class="col-sm" align="center">
+                        <img class="img-fluid d-block" style="width:48px;height:48px;" alt="Chrome Logo" src="images/chromelogo.jpg">
+                     </div>
+                     <div class="col-sm" align="center">
+                        <img class="img-fluid d-block" style="width:48px;height:48px;" alt="Firefox Logo" src="images/firefoxlogo.PNG">
+                     </div>
+                     <div class="col-sm" align="center">
+                        <img class="img-fluid d-block" style="width:48px;height:48px;" alt="Edge Logo" src="images/microsoft-edgelogo.png">
+                     </div>
+               </div>
+               <br>
+               <br> 
+	       <div class="modal-footer">		    
+		    <!--<button id="noHelp" type="button" class="btn btn-primary" id="modal-btn-no" data-dismiss="modal">-->
+                   <button id="noHelp" type="button" class="btn btn-primary" data-dismiss="modal">
+			Exit
+		    </button>
+	        </div>
+          </div>
+     </div>
+</div></div>
+		</div>
+		<script type="text/javascript" src="js/SalesDatabase.js"></script>
+
+
+
+</div></body></html>

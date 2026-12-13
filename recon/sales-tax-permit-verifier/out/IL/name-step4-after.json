@@ -1,0 +1,86 @@
+{
+  "url": "https://mytax.illinois.gov/_/#6",
+  "title": "MyTax Illinois",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-9",
+      "name": "Dd-9",
+      "label": "ID Type",
+      "value": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-a",
+      "name": "Dd-a",
+      "label": "ID",
+      "value": ""
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "IDOR Home"
+    },
+    {
+      "id": "",
+      "text": "IDES Home"
+    },
+    {
+      "id": "",
+      "text": "Help"
+    },
+    {
+      "id": "",
+      "text": "Contact"
+    },
+    {
+      "id": "",
+      "text": "Privacy Policy"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "",
+      "text": "Toggle Combobox"
+    },
+    {
+      "id": "Dd-e",
+      "text": "Search"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        ""
+      ],
+      [
+        "Tax Registration Inquiry\nID Type\nToggle Combobox\nID"
+      ]
+    ],
+    [
+      [
+        "",
+        ""
+      ],
+      [
+        "",
+        "Search"
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\nIDOR Home\nIDES Home\nHelp\nContact\nPrivacy Policy\nSupport\nGo back to\nHome\n\nTax Registration Inquiry\nID Type\nToggle Combobox\nID\n\t\n\t\nSearch\nRequired"
+}

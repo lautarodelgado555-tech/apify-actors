@@ -1,0 +1,47 @@
+[
+  {
+    "m": "GET",
+    "url": "https://gtc.dor.ga.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://gtc.dor.ga.gov/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://gtc.dor.ga.gov/?Check=1",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://gtc.dor.ga.gov/_/",
+    "post": ""
+  },
+  {
+    "m": "GET",
+    "url": "https://gtc.dor.ga.gov/_/?Load=1&FAST_SCRIPT_VER__=1&FAST_VERLAST__=1.UDRSTOEN._._.A6N6vLn8u-XPEDZ6Y6j5pxUZd9s1&FAST_VERLAST_SOURCE__=HTML%3A%20_%20%5BPage%3A1953313571%5D%20%40%202026-12-13%2017%3A12%3A01.4024&FAST_CLIENT_WHEN__=1797199922008&FAST_C",
+    "post": ""
+  },
+  {
+    "m": "POST",
+    "url": "https://gtc.dor.ga.gov/_/EventOccurred",
+    "post": "Dd-5=&Dd-6=&Df-a=&LASTFOCUSFIELD__=l_Df-1-25&DOC_MODAL_ID__=0&EVENT__=Df-1-25&TYPE__=0&CLOSECONFIRMED__=false&SCREENWIDTH__=2&FAST_SCRIPT_VER__=1&FAST_VERLAST__=2.UDRSTOEN._._.OI5pPXXBelWC5K1LkAFBlOvn8_Y1&FAST_VERLAST_SOURCE__=_%3APage%3A1233813849%20%40%202026-12-13%2017%3A12%3A02.0546&FAST_CLIENT_WHEN__=1797199923982&FAST_CLIENT_WINDOW__=FWDC.WND-98f9-bb91-610b&FAST_CLIENT_AJAX_ID__=2&FAST_CLIENT_TRIGGER__=DocFieldLinkClick&FAST_CLIENT_SOURCE_ID__=Df-1-25&FAST_FINGERPRINT__=%7B%22fingerprintVersion%22%3A%221%22%2C%22fingerprintSuccess%22%3Atrue%2C%22fingerprintData%22%3A%5B%7B%22key%22%3A%22webRtc%22%2C%22value%22%3A%7B%22webRtcSupported%22%3Atrue%2C%22hasWebcam%22%3Afalse%2C%22hasMicrophone%22%3Afalse%2C%22hasSpeakers%22%3Afalse%2C%22screenCapturingSupported%22%3Atrue%2C%22sctpDataChannelsSupported%22%3Afalse%2C%22rtpDataChannelsSupported%22%3Afalse%2C%22audioContextSupported%22%3Atrue%2C%22mobileDevice%22%3Afalse%2C%22webSocketsSupported%22%3Atrue%2C%22webSocketsBlocked%22%3Afalse%2C%22canvasSupportsStreamCapturing%22%3Atrue%2C%22videoSupportsStreamCapturing%22%3Atrue%2C%22audioInputDevices%22%3A0%2C%22audioOutputDevices%22%3A0%2C%22videoInputDevices%22%3A0%2C%22osName%22%3A%22Linux%22%2C%22osVersion%22%3A%22-%22%2C%22browserName%22%3A%22Safari%22%2C%22browserVersion%22%3A537%2C%22privateBrowsing%22%3Afalse%7D%7D%2C%7B%22key%22%3A%22userAgent%22%2C%22value%22%3A%22Mozilla%2F5.0%20(X11%3B%20Linux%20x86_64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20HeadlessChrome%2F160.0.8195.19%20Safari%2F537.36%22%7D%2C%7B%22key%22%3A%22webdriver%22%2C%22value%22%3Atrue%7D%2C%7B%22key%22%3A%22language%22%2C%22value%22%3A%22en-US%22%7D%2C%7B%22key%22%3A%22colorDepth%22%2C%22value%22%3A24%7D%2C%7B%22key%22%3A%22deviceMemory%22%2C%22value%22%3A16%7D%2C%7B%22key%22%3A%22hardwareConcurrency%22%2C%22value%22%3A4%7D%2C%7B%22key%22%3A%22screenResolution%22%2C%22value%22%3A%5B900%2C1280%5D%7D%2C%7B%22key%22%3A%22availableScreenResolution%22%2C%22value%22%3A%5B900%2C1280%5D%7D%2C%7B%22key%22%3A%22timezoneOffset%22%2C%22value%22%3A0%7D%2C%7B%22key%22%3A%22timezone%22%2C%22value%22%3A%22UTC%22%7D%2C%7B%22key%22%3A%22sessionStorage%22%2C%22value%22%3Atrue%7D%2C%7B%22key%22%3A%22localStorage%22%2C%22value%22%3Atrue%7D%2C%7B%22key%22%3A%22indexedDb%22%2C%22value%22%3Atrue%7D%2C%7B%22key%22%3A%22addBehavior%22%2C%22value%22%3Afalse%7D%2C%7B%22key%22%3A%22openDatabase%22%2C%22value%22%3Afalse%7D%2C%7B%22key%22%3A%22cpuClass%22%2C%22value%22%3A%22not%20available%22%7D%2C%7B%2"
+  },
+  {
+    "resp": "https://gtc.dor.ga.gov/_/EventOccurred",
+    "status": 200,
+    "body": "{\"result\":0,\"pagetitle\":\"Validate Sales Certificate - Georgia Tax Center\",\"html\":\"<div id=\\\"MANAGER_CONTAINER__0\\\" class=\\\"ManagerContainer ManagerBase  ManagerContainer_Fast_TAP  MC_Default NonLoggedOn HasNavigation NoSidebar FastManagerNewControl SidebarPinned   SidebarLeft  HasActions  SidebarVisible\\\" data-manager-container=\\\"0\\\" data-fast-language=\\\"ENG\\\" data-tabindex=\\\"0\\\" data-app-settings=\\\"{&quot;tap&quot;:true,&quot;version&quot;:12,&quot;loggedOn&quot;:false,&quot;language&quot;:&quot;ENG&quot;,&quot;mobileMode&quot;:false,&quot;browserType&quot;:&quot;DESKTOP&quot;,&quot;mobileBrowser&quot;:false,&quot;tabletBrowser&quot;:false,&quot;fontSize&quot;:16,&quot;autoFocusMode&quot;:false,&quot;pageClasses&quot;:&quot; Lang_ENG AppNotLoggedOn AppHasNavigation&quot;,&quot;captchaType&quot;:&quot;hcaptcha&quot;,&quot;hideRequiredTip&quot;:false,&quot;rtl&quot;:false,&quot;languageCode&quot;:&quot;en&quot;,&quot;regionCode&quot;:&quot;en-US&quot;,&quot;allowNewWindow&quot;:false,&quot;dateFormat&quot;:&quot;dd-M-yy&quot;,&quot;firstDayOfWeek&quot;:0,&quot;desktopBrowser&quot;:true,&quot;mobileBrowser&quot;:false,&quot;tabletBrowser&quot;:false,&quot;defaultDate&quot;:&quot;13-Dec-2026&quot;,&quot;datepickerCloseText&quot;:&quot;Close&quot;,&quot;comboNoResults&quot;:&quot;No search results.&quot;,&quot;comboOneResult&quot;:&quot;@plngResults result is available, use up and down arrow keys to navigate.&quot;,&quot;comboMultiResults&quot;:&quot;@plngResults results are available, use up and down arrow keys to navigate.&quot;}\\\"><header class=\\\"ApplicationHeaderContainer\\\"><div id=\\\"ManagerHeader\\\" class=\\\"ManagerHeader ManagerHeader_Fast_TAP\\\"><a class=\\\"ManagerHomeLogoLink FRC FastEvt\\\" data-event=\\\"NavigateHome\\\" href=\\\"#\\\" title=\\\"Return to the home screen\\\"><div class=\\\"ApplicationLogoContainer\\\"><img class=\\\"ApplicationLogo\\\" src=\\\"..\\/Image\\/ENG\\/HomeButton.White.png\\\" alt=\\\"\\\"><\\/div><div class=\\\"ApplicationTitle\\\">GTC e-Services<\\/div><\\/a><div class=\\\"ManagerContextHeader\\\"><h1 class=\\\"ManagerName\\\">e-Services<\\/h1><h2 class=\\\"ManagerCaption\\\">Validate Sales Certificate<\\/h2>\\r\\n<\\/div><ul class=\\\"ManagerHeaderLinkList\\\"><li class=\\\"ManagerHeaderLinkContainer ManagerHeaderLinkContainerHelp\\\"><a class=\\\"ManagerHeaderLink ManagerHeaderLinkHelp KeepManagerMenu FRC FastEvt\\\" data-event=\\\"HelpMenu\\\" href=\\\"#\\\" title=\\\"View support menu\\\" aria-label=\\\"Support - View support menu\\\">Support<\\/a><\\/li><\\/ul><\\/div><\\/header><div id=\\\"MANAGER_CW__0\\\" class=\\\"ManagerContentWrapper\\\"><main id=\\\"MANAGER_CC__0\\\" class=\\\"ManagerContentContainer\\\"><div id=\\\"MANAGER_CONTENT__0\\\" tabindex=\\\"-1\\\" class=\\\"ManagerControlsContainer\\\"><div id=\\\"MANAGER_CONTROL__0\\\" class=\\\"ManagerControlContainer\\\"><div class=\\\"ManagerNavigationContainer\\\"><div class=\\\"ManagerBackNavigationContainer\\\"><a id=\\\"ManagerBackNavigation\\\" class=\\\"ManagerBackNavigation FRC FastEvt\\\" data-event=\\\"Navigate\\\" href=\\\"#\\\" data-navigation='{\\\"id\\\":2,\\\"step\\\":0}'><span class=\\\"AccessibleHelper\\\">Go back to <\\/span>Home<\\/a><\\/div><\\/div><div id=\\\"CONTROL_CONTAINER__0\\\" class=\\\"ControlContainer\\\"><div id=\\\"Dc-1\\\" data-docid=\\\"Dc\\\" data-idprefix=\\\"Dc-\\\" class=\\\"DocumentContainer  DocumentEnabled DocTypeFAST_XDWRQ0\\\" data-document-container=\\\"[0,0]\\\" tabindex=\\\"-1\\\" data-manager-modal=\\\"0\\\" data-doc-modal=\\\"0\\\" data-fast-language=\\\"ENG\\\" data-tabindex=\\\"0\\\"><form id=\\\"Dc-2\\\" class=\\\"FastForm DocumentForm StandardDocumentForm \\\" action=\\\".\\\" method=\\\"post\\\" onsubmit=\\\"return false;\\\"><div class=\\\"DocumentContentWrapper\\\"><div id=\\\"ddc_Dc-\\\" class=\\\"DocLayout DocViewClean\\\"><div id=\\\"vc_Dc-3\\\" class=\\\"DocViewLayout DocViewEnabled ViewStackLayout  VSResponsive VSHasAutoMargins VSAutoMargin StackVSMedium\\\" data-automargin-class=\\\"VSAutoMargin\\\"><div id=\\\"fc_Dc-4\\\" class=\\\"VSViewRow VSView Hidden\\\"><div id=\\\"ddc_Dd-\\\" class=\\\"DocLayout DocViewClean\\\"><div id=\\\"dvc_Dd-1\\\" class=\\\"ViewContainer ViewContainerVS_Header_Enabled \\\"><div id=\\\"vc_Dd-1\\\" class=\\\"DocViewLayout ViewStack"
+  },
+  {
+    "m": "POST",
+    "url": "https://gtc.dor.ga.gov/_/ExecuteAction",
+    "post": "ACTION_ID__=3&TYPE__=CTLSTD&CLOSECONFIRMED__=false&EVENT_TYPE__=0&FAST_SCRIPT_VER__=1&FAST_VERLAST__=3.UDRSTOEN._._.JJISYDaWEy-rblziM69D9bD6C-41&FAST_VERLAST_SOURCE__=_%3AEventOccurred%3A1331664170%20%40%202026-12-13%2017%3A12%3A04.0297&FAST_CLIENT_WHEN__=1797199925540&FAST_CLIENT_WINDOW__=FWDC.WND-98f9-bb91-610b&FAST_CLIENT_AJAX_ID__=3&FAST_CLIENT_TRIGGER__=&FAST_CLIENT_SOURCE_ID__="
+  },
+  {
+    "m": "POST",
+    "url": "https://gtc.dor.ga.gov/_/ExecuteAction",
+    "post": "ACTION_ID__=3&TYPE__=CTLSTD&CLOSECONFIRMED__=false&EVENT_TYPE__=0&FAST_SCRIPT_VER__=1&FAST_VERLAST__=4.UDRSTOEN._._.zUYdrIxrk4KAWGmTIk-GjxwND8I1&FAST_VERLAST_SOURCE__=_%3AExecuteAction%3A480311205%20%40%202026-12-13%2017%3A12%3A05.5817&FAST_CLIENT_WHEN__=1797199928139&FAST_CLIENT_WINDOW__=FWDC.WND-98f9-bb91-610b&FAST_CLIENT_AJAX_ID__=4&FAST_CLIENT_TRIGGER__=&FAST_CLIENT_SOURCE_ID__="
+  }
+]

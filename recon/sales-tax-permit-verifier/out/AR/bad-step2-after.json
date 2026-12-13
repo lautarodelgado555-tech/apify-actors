@@ -1,0 +1,130 @@
+{
+  "url": "https://atap.arkansas.gov/_/#3",
+  "title": "ATAP - Validate Sales Tax Permit",
+  "inputs": [
+    {
+      "tag": "SELECT",
+      "type": "select-one",
+      "id": "Dd-3",
+      "name": "Dd-3",
+      "label": "Document ID Type",
+      "value": "SITE",
+      "options": [
+        "= ",
+        "DCFIC=Data Center Financial Incentive Certificate",
+        "FARMID=Farm ID Card",
+        "LFIC=Lithium Financial Incentive Certificate",
+        "NPEC=Non-Profit Exemption Certificate",
+        "SITE=Sales & Use Permit",
+        "SST=Streamline Sales Tax ID"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "Dd-5",
+      "name": "Dd-5",
+      "label": "Document ID",
+      "value": "12345678-9"
+    }
+  ],
+  "buttons": [
+    {
+      "id": "",
+      "text": "Skip to Main Content"
+    },
+    {
+      "id": "",
+      "text": "Arkansas Taxpayer Access Portal"
+    },
+    {
+      "id": "",
+      "text": "Support"
+    },
+    {
+      "id": "ManagerBackNavigation",
+      "text": "Go back to Home"
+    },
+    {
+      "id": "cl_Dd-3",
+      "text": "Document ID Type"
+    },
+    {
+      "id": "cl_Dd-5",
+      "text": "Document ID"
+    },
+    {
+      "id": "Dd-6",
+      "text": "Submit"
+    },
+    {
+      "id": "",
+      "text": "Department of Finance and Administration"
+    },
+    {
+      "id": "",
+      "text": "Contact Us"
+    },
+    {
+      "id": "",
+      "text": "Accessibility"
+    },
+    {
+      "id": "",
+      "text": "Privacy"
+    },
+    {
+      "id": "",
+      "text": "Security"
+    },
+    {
+      "id": "",
+      "text": "Acceptable Use"
+    },
+    {
+      "id": "",
+      "text": "FAQs"
+    }
+  ],
+  "captcha": false,
+  "tables": [
+    [
+      [
+        ""
+      ],
+      [
+        "Document Inquiry"
+      ],
+      [
+        "Document ID Type\n \nData Center Financial Incentive Certificate\nFarm ID Card\nLith"
+      ],
+      [
+        "Submit"
+      ],
+      [
+        ""
+      ],
+      [
+        "Result:"
+      ],
+      [
+        "Document ID not found."
+      ]
+    ],
+    [
+      [
+        "",
+        ""
+      ],
+      [
+        "",
+        "Search"
+      ],
+      [
+        "",
+        "Back"
+      ]
+    ]
+  ],
+  "text": "Skip to Main Content\nArkansas Taxpayer Access Portal\nSupport\nGo back to\nHome\nDocument Inquiry\nDocument ID Type\n \nData Center Financial Incentive Certificate\nFarm ID Card\nLithium Financial Incentive Certificate\nNon-Profit Exemption Certificate\nSales & Use Permit\nStreamline Sales Tax ID\nExample: '00000000-000 or 000000-00-000'\nDocument ID\nSubmit\nDocument ID not found.\n\t\nDepartment of Finance and Administration\nContact Us Accessibility Privacy Security Acceptable Use FAQs\nATAP - Validate Sales Tax Permit"
+}
