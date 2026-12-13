@@ -1,0 +1,50 @@
+# Recon for the sales tax permit verifier: open each state's public verification portal with Chromium and record the form.
+name: recon-sales-tax-permit-verifier
+on:
+  push:
+    paths:
+      - "recon/sales-tax-permit-verifier/spike.mjs"
+      - "recon/sales-tax-permit-verifier/probe.mjs"
+      - ".github/workflows/recon-sales-tax-permit-verifier.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: recon-sales-tax-permit-verifier
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install clients
+        run: |
+          mkdir -p /tmp/rc && cd /tmp/rc && npm init -y >/dev/null && npm i playwright >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1 || true
+          ln -sfn /tmp/rc/node_modules "$GITHUB_WORKSPACE/node_modules"
+      - name: Texas open data (Socrata) samples
+        run: |
+          D=recon/sales-tax-permit-verifier/out/TX; mkdir -p $D
+          curl -sS "https://data.texas.gov/resource/jrea-zgmq.json?\$limit=3" > $D/active-sample.json || true
+          curl -sS "https://data.texas.gov/resource/3kx8-uryv.json?\$limit=3" > $D/locations-sample.json || true
+          curl -sS "https://data.texas.gov/resource/3kx8-uryv.json?\$where=outlet_inside_outside_city_limits_indicator%20is%20not%20null&\$limit=3&\$order=:id" > $D/locations-sample2.json || true
+          curl -sS "https://data.texas.gov/api/views/jrea-zgmq.json" > $D/active-meta.json || true
+          curl -sS "https://data.texas.gov/api/views/3kx8-uryv.json" > $D/locations-meta.json || true
+      - name: Portals
+        run: |
+          mkdir -p recon/sales-tax-permit-verifier/out
+          if [ -f recon/sales-tax-permit-verifier/probe.mjs ]; then S=probe.mjs; else S=spike.mjs; fi
+          timeout 2000 node recon/sales-tax-permit-verifier/$S > /tmp/recon-run.log 2>&1 || true
+          cp /tmp/recon-run.log recon/sales-tax-permit-verifier/out/run.log
+      - name: Commit results
+        if: always()
+        run: |
+          unlink node_modules || true
+          git config user.name "ci-bot"
+          git config user.email "ci-bot@users.noreply.github.com"
+          git add -A recon/sales-tax-permit-verifier/out
+          git commit -m "recon(sales-tax-permit-verifier): results $(date -u +%FT%TZ)" || echo "nothing to commit"
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash && git push && break; sleep $((RANDOM % 10 + 2)); done
