@@ -30,7 +30,7 @@
   "note": null,
   "source": "Texas Comptroller of Public Accounts, Active Sales Tax Permit Holders (data.texas.gov)",
   "sourceUrl": "https://comptroller.texas.gov/taxes/sales/taxpayer-search.php",
-  "checkedAt": "2026-12-13T22:56:01.254Z"
+  "checkedAt": "2026-12-13T23:03:57.833Z"
 },
 {
   "state": "HI",
@@ -56,7 +56,32 @@
   "note": null,
   "source": "Hawaii Department of Taxation, Hawaii Tax Online, Search Tax Licenses",
   "sourceUrl": "https://hitax.hawaii.gov/_/",
-  "checkedAt": "2026-12-13T22:56:07.725Z"
+  "checkedAt": "2026-12-13T23:04:04.191Z"
+},
+{
+  "state": "ID",
+  "stateName": "Idaho",
+  "permitNumber": "000236926",
+  "normalizedNumber": "000236926",
+  "result": "valid",
+  "isValid": true,
+  "businessName": "WESTERN STATES EQUIPMENT CO",
+  "dbaName": null,
+  "address": null,
+  "permitStatus": null,
+  "startDate": null,
+  "endDate": null,
+  "permitType": null,
+  "businessNameGiven": "Western States Equipment",
+  "businessNameMatches": true,
+  "stateMessage": "Results | Permit Number: 000236926 | This is a valid Sales & Use Tax permit number for: | Legal Name: WESTERN STATES EQUIPMENT CO | This page displays the legal and business (DBA) name associated with a permit number of the sales tax account you enter if that number is valid. This doesn't guarantee that the buyer qualifies for a claimed exemption. | Read our Sales Tax page for more information.",
+  "details": {
+    "Permit Number": "000236926"
+  },
+  "note": null,
+  "source": "Idaho State Tax Commission TAP, Validate a Permit",
+  "sourceUrl": "https://tap.tax.idaho.gov/_/",
+  "checkedAt": "2026-12-13T23:04:11.679Z"
 },
 {
   "state": "CA",
@@ -79,5 +104,5 @@
   "note": null,
   "source": "California Department of Tax and Fee Administration (CDTFA), Verify a Permit, License or Account",
   "sourceUrl": "https://onlineservices.cdtfa.ca.gov/_/",
-  "checkedAt": "2026-12-13T22:56:15.931Z"
+  "checkedAt": "2026-12-13T23:04:20.077Z"
 }]

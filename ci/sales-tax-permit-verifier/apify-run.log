@@ -1,12 +1,13 @@
-2026-12-13T22:55:39.968Z ACTOR: Pulling container image of build My71oOoUo1S0PTSOp from registry.
-2026-12-13T22:55:56.842Z ACTOR: Creating container.
-2026-12-13T22:55:56.919Z ACTOR: Starting container.
-2026-12-13T22:55:56.928Z ACTOR: Running under "LIMITED_PERMISSIONS".
-2026-12-13T22:55:57.007Z Running on architecture: x86_64
-2026-12-13T22:55:57.008Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
-2026-12-13T22:55:58.422Z INFO  System info {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.24.0"}
-2026-12-13T22:55:58.507Z INFO  Free plan: up to 10 verifications per run. Upgrade to verify more.
-2026-12-13T22:56:01.255Z INFO  TX 17515166332: valid (LANDMARK INTERIOR BUILDERS, INC.)
-2026-12-13T22:56:07.731Z INFO  HI GE-116-386-4064-01: valid (WALMART INC)
-2026-12-13T22:56:15.942Z INFO  CA 123456789: invalid
-2026-12-13T22:56:16.227Z INFO  Done: {"valid":2,"invalid":1}
+2026-12-13T23:03:38.355Z ACTOR: Pulling container image of build 5F7IhLGjEJ3jleft5 from registry.
+2026-12-13T23:03:55.711Z ACTOR: Creating container.
+2026-12-13T23:03:55.775Z ACTOR: Starting container.
+2026-12-13T23:03:55.777Z ACTOR: Running under "LIMITED_PERMISSIONS".
+2026-12-13T23:03:55.854Z Running on architecture: x86_64
+2026-12-13T23:03:55.858Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
+2026-12-13T23:03:57.302Z INFO  System info {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.24.0"}
+2026-12-13T23:03:57.410Z INFO  Free plan: up to 10 verifications per run. Upgrade to verify more.
+2026-12-13T23:03:57.834Z INFO  TX 17515166332: valid (LANDMARK INTERIOR BUILDERS, INC.)
+2026-12-13T23:04:04.201Z INFO  HI GE-116-386-4064-01: valid (WALMART INC)
+2026-12-13T23:04:11.685Z INFO  ID 000236926: valid (WESTERN STATES EQUIPMENT CO)
+2026-12-13T23:04:20.090Z INFO  CA 123456789: invalid
+2026-12-13T23:04:20.428Z INFO  Done: {"valid":3,"invalid":1}

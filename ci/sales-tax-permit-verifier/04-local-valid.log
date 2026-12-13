@@ -4,11 +4,7 @@
 
 [32mINFO[39m  System info[90m {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.23.5"}[39m
 [32mINFO[39m  TX 17515166332: valid (LANDMARK INTERIOR BUILDERS, INC.)
-[33mWARN[39m  HI GE-116-386-4064-01: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
-[33mWARN[39m  HI GE-116-386-4064-01: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
-[32mINFO[39m  HI GE-116-386-4064-01: error
-[33mWARN[39m  ID 000236926: attempt 1 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
-[33mWARN[39m  ID 000236926: attempt 2 failed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell
-[32mINFO[39m  ID 000236926: error
-[32mINFO[39m  Done: {"valid":1,"error":2}
+[32mINFO[39m  HI GE-116-386-4064-01: valid (WALMART INC)
+[32mINFO[39m  ID 000236926: valid (WESTERN STATES EQUIPMENT CO)
+[32mINFO[39m  Done: {"valid":3}
 items: 3
