@@ -1,12 +1,12 @@
-2026-12-13T22:37:10.478Z ACTOR: Pulling container image of build fYcjwpcPasTzGV7YK from registry.
-2026-12-13T22:37:28.572Z ACTOR: Creating container.
-2026-12-13T22:37:28.646Z ACTOR: Starting container.
-2026-12-13T22:37:28.654Z ACTOR: Running under "LIMITED_PERMISSIONS".
-2026-12-13T22:37:28.769Z Running on architecture: x86_64
-2026-12-13T22:37:28.770Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
-2026-12-13T22:37:31.168Z INFO  System info {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.24.0"}
-2026-12-13T22:37:31.429Z INFO  Free plan: up to 10 verifications per run. Upgrade to verify more.
-2026-12-13T22:37:31.626Z INFO  TX 17515166332: valid (LANDMARK INTERIOR BUILDERS, INC.)
-2026-12-13T22:37:38.388Z INFO  HI GE-116-386-4064-01: valid (WALMART INC)
-2026-12-13T22:37:46.266Z INFO  CA 123456789: invalid
-2026-12-13T22:37:46.537Z INFO  Done: {"valid":2,"invalid":1}
+2026-12-13T22:45:42.425Z ACTOR: Pulling container image of build V0MlktevZp9jSXyTw from registry.
+2026-12-13T22:45:59.139Z ACTOR: Creating container.
+2026-12-13T22:45:59.221Z ACTOR: Starting container.
+2026-12-13T22:45:59.228Z ACTOR: Running under "LIMITED_PERMISSIONS".
+2026-12-13T22:45:59.300Z Running on architecture: x86_64
+2026-12-13T22:45:59.302Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
+2026-12-13T22:46:00.203Z INFO  System info {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.24.0"}
+2026-12-13T22:46:00.308Z INFO  Free plan: up to 10 verifications per run. Upgrade to verify more.
+2026-12-13T22:46:05.363Z INFO  TX 17515166332: valid (LANDMARK INTERIOR BUILDERS, INC.)
+2026-12-13T22:46:12.291Z INFO  HI GE-116-386-4064-01: valid (WALMART INC)
+2026-12-13T22:46:20.514Z INFO  CA 123456789: invalid
+2026-12-13T22:46:20.857Z INFO  Done: {"valid":2,"invalid":1}

@@ -1,14 +1,17 @@
 {
-  "checkedAt": "2026-12-13T22:37:09.948Z",
+  "checkedAt": "2026-12-13T22:45:41.799Z",
   "name": "sales-tax-permit-verifier",
   "isPublic": false,
-  "pricing": [],
+  "pricing": [
+    "PAY_PER_EVENT"
+  ],
   "stats": {
-    "totalBuilds": 1,
-    "totalRuns": 0,
+    "totalBuilds": 2,
+    "totalRuns": 1,
     "totalUsers": 1,
     "totalUsers7Days": 0,
     "totalUsers30Days": 0,
-    "totalUsers90Days": 0
+    "totalUsers90Days": 0,
+    "lastRunStartedAt": "2026-12-13T22:37:10.289Z"
   }
 }
