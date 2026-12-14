@@ -1,21 +1,14 @@
-2026-12-13T20:17:30.660Z ACTOR: Pulling container image of build dB52WHgz5f2XtCMVn from registry.
-2026-12-13T20:17:40.543Z ACTOR: Creating container.
-2026-12-13T20:17:40.601Z ACTOR: Starting container.
-2026-12-13T20:17:40.602Z ACTOR: Running under "LIMITED_PERMISSIONS".
-2026-12-13T20:17:40.680Z Running on architecture: x86_64
-2026-12-13T20:17:40.681Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
-2026-12-13T20:17:42.232Z INFO  System info {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.24.0"}
-2026-12-13T20:17:42.334Z INFO  Free plan: results are capped at 10 per run. Upgrade to get more.
-2026-12-13T20:17:44.648Z WARN  Could not open the portal (attempt 1/8, route: direct): Cloudflare challenge on the home page
-2026-12-13T20:17:48.854Z WARN  Could not open the portal (attempt 2/8, route: direct): Cloudflare challenge on the home page
-2026-12-13T20:18:08.095Z WARN  Could not open the portal (attempt 3/8, route: residential): Cloudflare challenge on the home page
-2026-12-13T20:18:29.168Z WARN  Could not open the portal (attempt 4/8, route: residential): Cloudflare challenge on the home page
-2026-12-13T20:18:50.975Z WARN  Could not open the portal (attempt 5/8, route: user): Cloudflare challenge on the home page
-2026-12-13T20:19:15.908Z WARN  Could not open the portal (attempt 6/8, route: direct): Cloudflare challenge on the home page
-2026-12-13T20:19:41.775Z WARN  Could not open the portal (attempt 7/8, route: residential): Cloudflare challenge on the home page
-2026-12-13T20:20:10.525Z WARN  Could not open the portal (attempt 8/8, route: direct): Cloudflare challenge on the home page
-2026-12-13T20:20:24.286Z ERROR Search "Delta Air Lines" failed: Georgia eCorp blocked every connection attempt (Cloudflare challenge).
-2026-12-13T20:20:40.167Z WARN  Could not open the portal (attempt 1/8, route: direct): Cloudflare challenge on the home page
-2026-12-13T20:20:57.872Z INFO  Session ready (attempt 2, route: direct).
-2026-12-13T20:20:59.171Z INFO  "Coca-Cola": 29 record(s) in 2 page(s).
-2026-12-13T20:21:01.278Z INFO  Done. 3 entities saved for 2 search term(s).
+2026-12-14T02:42:55.574Z ACTOR: Pulling container image of build Bx9K83stMCnbpYEHW from registry.
+2026-12-14T02:43:05.442Z ACTOR: Creating container.
+2026-12-14T02:43:05.495Z ACTOR: Starting container.
+2026-12-14T02:43:05.497Z ACTOR: Running under "LIMITED_PERMISSIONS".
+2026-12-14T02:43:05.571Z Running on architecture: x86_64
+2026-12-14T02:43:05.572Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
+2026-12-14T02:43:07.034Z INFO  System info {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.24.0"}
+2026-12-14T02:43:07.155Z INFO  Free plan: results are capped at 10 per run. Upgrade to get more.
+2026-12-14T02:43:09.316Z WARN  Could not open the portal (attempt 1/8, route: direct): Cloudflare challenge on the home page
+2026-12-14T02:43:13.414Z WARN  Could not open the portal (attempt 2/8, route: direct): Cloudflare challenge on the home page
+2026-12-14T02:43:31.245Z INFO  Session ready (attempt 3, route: residential).
+2026-12-14T02:43:32.546Z INFO  "Delta Air Lines": 2 record(s) in 1 page(s).
+2026-12-14T02:43:34.185Z INFO  "Coca-Cola": 29 record(s) in 2 page(s).
+2026-12-14T02:43:36.652Z INFO  Done. 5 entities saved for 2 search term(s).
