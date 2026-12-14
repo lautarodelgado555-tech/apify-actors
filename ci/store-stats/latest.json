@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-12-13T03:21:00.341Z",
+  "checkedAt": "2026-12-14T02:40:54.040Z",
   "actors": {
     "florida-sunbiz-scraper": {
       "isPublic": true,
       "totalUsers": 2,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
-      "totalRuns": 112,
-      "lastRunStartedAt": "2026-12-13T02:54:15.016Z",
+      "totalRuns": 114,
+      "lastRunStartedAt": "2026-12-14T02:31:14.413Z",
       "rating": 0,
       "reviews": 0
     },
     "georgia-sos-scraper": {
       "isPublic": true,
-      "totalUsers": 9,
+      "totalUsers": 10,
       "totalUsers7Days": 1,
       "totalUsers30Days": 3,
-      "totalRuns": 123,
-      "lastRunStartedAt": "2026-12-10T17:15:07.899Z",
+      "totalRuns": 124,
+      "lastRunStartedAt": "2026-12-13T20:17:30.484Z",
       "rating": 0,
       "reviews": 0
     },
@@ -31,23 +31,33 @@
       "rating": null,
       "reviews": null
     },
+    "sales-tax-permit-verifier": {
+      "isPublic": false,
+      "totalUsers": 1,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalRuns": 5,
+      "lastRunStartedAt": "2026-12-13T23:03:38.190Z",
+      "rating": null,
+      "reviews": null
+    },
     "telegram-channel-scraper": {
       "isPublic": true,
       "totalUsers": 6,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
-      "totalRuns": 71,
-      "lastRunStartedAt": "2026-12-05T18:18:22.262Z",
+      "totalRuns": 73,
+      "lastRunStartedAt": "2026-12-14T02:40:51.265Z",
       "rating": 0,
       "reviews": 0
     },
     "tiendanube-scraper": {
       "isPublic": true,
       "totalUsers": 12,
-      "totalUsers7Days": 1,
+      "totalUsers7Days": 0,
       "totalUsers30Days": 4,
-      "totalRuns": 142,
-      "lastRunStartedAt": "2026-12-02T14:20:27.264Z",
+      "totalRuns": 144,
+      "lastRunStartedAt": "2026-12-14T02:40:46.198Z",
       "rating": 0,
       "reviews": 0
     },
@@ -56,8 +66,8 @@
       "totalUsers": 2,
       "totalUsers7Days": 1,
       "totalUsers30Days": 1,
-      "totalRuns": 54,
-      "lastRunStartedAt": "2026-11-25T15:24:34.472Z",
+      "totalRuns": 55,
+      "lastRunStartedAt": "2026-12-13T20:18:43.629Z",
       "rating": 0,
       "reviews": 0
     }
