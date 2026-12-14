@@ -20,7 +20,7 @@
   "sourceUrl": "https://data.texas.gov/resource/9cir-efmm.json?taxpayer_number=32070357671",
   "mode": "opendata",
   "dataFreshness": "2026-12-12T09:11:53.000Z",
-  "checkedAt": "2026-12-13T20:18:45.899Z",
+  "checkedAt": "2026-12-14T03:42:53.581Z",
   "details": {
     "taxpayerNumber": "32070357671",
     "sosFileNumber": "0803287393",
@@ -40,7 +40,7 @@
   },
   "monitored": true,
   "firstSeen": false,
-  "previousCheckedAt": "2026-11-23T23:48:07.552Z",
+  "previousCheckedAt": "2026-12-13T20:18:45.899Z",
   "changed": false,
   "changeTypes": [],
   "changes": []
@@ -67,7 +67,7 @@
   "sourceUrl": "https://data.ct.gov/resource/n7gp-d28j.json?accountnumber=0074441",
   "mode": "opendata",
   "dataFreshness": "2026-12-13T16:44:59.000Z",
-  "checkedAt": "2026-12-13T20:18:45.899Z",
+  "checkedAt": "2026-12-14T03:42:53.581Z",
   "details": {
     "registryRecordId": "001t000000WmVHCAA3",
     "businessTypeCode": "Stock",
@@ -83,7 +83,7 @@
   },
   "monitored": true,
   "firstSeen": false,
-  "previousCheckedAt": "2026-11-23T23:48:07.552Z",
+  "previousCheckedAt": "2026-12-13T20:18:45.899Z",
   "changed": false,
   "changeTypes": [],
   "changes": []
@@ -110,7 +110,7 @@
   "sourceUrl": "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20191893002",
   "mode": "opendata",
   "dataFreshness": "2026-12-13T12:16:47.000Z",
-  "checkedAt": "2026-12-13T20:18:45.899Z",
+  "checkedAt": "2026-12-14T03:42:53.581Z",
   "details": {
     "entityTypeCode": "DLLC",
     "jurisdictionOfFormation": "CO",
@@ -124,7 +124,7 @@
   },
   "monitored": true,
   "firstSeen": false,
-  "previousCheckedAt": "2026-11-23T23:48:07.552Z",
+  "previousCheckedAt": "2026-12-13T20:18:45.899Z",
   "changed": false,
   "changeTypes": [],
   "changes": []
@@ -151,7 +151,7 @@
   "sourceUrl": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/FeatureServer/0/query?outFields=*&returnGeometry=false&f=json&where=FILE_NUMBER%3D'620118'",
   "mode": "opendata",
   "dataFreshness": "2026-12-11T12:47:47.000Z",
-  "checkedAt": "2026-12-13T20:18:45.899Z",
+  "checkedAt": "2026-12-14T03:42:53.581Z",
   "details": {
     "locale": "Domestic",
     "businessAddress": "3027 DAVENPORT ST. ,N.W., WASHINGTON, DC 20008",
@@ -165,7 +165,7 @@
   },
   "monitored": true,
   "firstSeen": false,
-  "previousCheckedAt": "2026-11-23T23:48:07.552Z",
+  "previousCheckedAt": "2026-12-13T20:18:45.899Z",
   "changed": false,
   "changeTypes": [],
   "changes": []
