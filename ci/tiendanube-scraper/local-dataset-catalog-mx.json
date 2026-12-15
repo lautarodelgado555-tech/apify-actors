@@ -1385,7 +1385,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-24T00:51:37.000Z",
-    "scrapedAt": "2026-12-14T02:39:44.678Z"
+    "scrapedAt": "2026-12-15T08:56:35.889Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lana-mexicana-en-crudo/",
@@ -1414,7 +1414,7 @@
     },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 9,
+    "stockTotal": 8,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 5,
@@ -1425,7 +1425,7 @@
         "price": 250,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 4,
+        "stock": 3,
         "available": true,
         "attributes": {
           "Tipo de Hilo": "Crudo 2-3 mm"
@@ -1508,7 +1508,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-22T22:59:53.000Z",
-    "scrapedAt": "2026-12-14T02:39:44.809Z"
+    "scrapedAt": "2026-12-15T08:56:36.215Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilaza-almidonada-en-malla/",
@@ -1639,7 +1639,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-22T17:54:44.000Z",
-    "scrapedAt": "2026-12-14T02:39:45.519Z"
+    "scrapedAt": "2026-12-15T08:56:36.530Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/taller-de-tejido-de-frazadas-xl/",
@@ -1879,50 +1879,119 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:45:15.000Z",
-    "scrapedAt": "2026-12-14T02:39:45.904Z"
+    "scrapedAt": "2026-12-15T08:56:37.098Z"
   },
   {
-    "url": "https://peek-store.com/productos/cd-smile-1icsm",
-    "productId": 321284876,
-    "name": "CD SMILE",
+    "url": "https://peek-store.com/productos/mystery-trio-1kg8e",
+    "productId": 381057120,
+    "name": "Mistery: TRÍO.",
     "brand": null,
-    "description": "CD físico original de SMILE by Charles Ans",
+    "description": "3 piezas sacadas directamente de nuestro clóset maaaaas personal . Puedes elegir la de tu categoría preferida , pero recuerda que no perderá el factor sorpresa! ¿Te atreves?👁️ 🚨Hey! cosas que debes saber: CHIC: puede incluir prendas más femeninas como escotes , faldas , vestidos. TOM B: puede incluir prendas más masculinas como camisas , pantalones , chamarras.",
     "categories": [
-      "By Charles Ans"
+      "By Charles Ans",
+      "Colabs by Peek",
+      "Exclusive Peek"
     ],
     "tags": [],
-    "price": 450,
+    "price": 300,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 450,
-    "priceMax": 450,
+    "priceMin": 300,
+    "priceMax": 300,
     "currency": "MXN",
     "installments": null,
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 31,
+    "stockTotal": 23,
     "stockUnlimited": false,
     "sku": null,
-    "variantCount": 1,
+    "variantCount": 6,
     "variants": [
       {
-        "id": 1424173745,
+        "id": 1639100771,
         "sku": null,
-        "price": 450,
+        "price": 300,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 31,
+        "stock": 2,
         "available": true,
-        "attributes": {},
+        "attributes": {
+          "Mystery": "Camisetas L/XL"
+        },
         "image": null
+      },
+      {
+        "id": 1639100772,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 5,
+        "available": true,
+        "attributes": {
+          "Mystery": "Camisetas XXL"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100773,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {
+          "Mystery": "Camisetas XXXL"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100774,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Mystery": "Tom B"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100775,
+        "sku": null,
+        "price": null,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 10,
+        "available": true,
+        "attributes": {
+          "Mystery": "Chic s/m"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100776,
+        "sku": null,
+        "price": null,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {
+          "Mystery": "Chic L/XL"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg"
       }
     ],
     "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg"
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg"
     ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg",
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg",
     "weightKg": null,
     "storeName": "Peek Store",
     "storeDomain": "peek-store.com",
@@ -1930,27 +1999,26 @@
     "language": "es",
     "platform": "tiendanube",
     "engine": "next",
-    "lastModified": "2026-12-10T08:47:35.000Z",
-    "scrapedAt": "2026-12-14T02:39:46.135Z"
+    "lastModified": "2026-12-14T05:08:17.000Z",
+    "scrapedAt": "2026-12-15T08:56:37.894Z"
   },
   {
-    "url": "https://peek-store.com/productos/mystery-cover-16whb",
-    "productId": 381057188,
-    "name": "Mistery: COVER.",
+    "url": "https://peek-store.com/productos/tisha-bendiceme",
+    "productId": 321284040,
+    "name": "Tisha Bendíceme",
     "brand": null,
-    "description": "Chamarras, chaquetas , suéter, sudaderas y demás prendas de \"cubierta\" salidas de nuestro clóset más personal , buscando una Second chance por ahí ... ¡Pudiera ser lo que sea! ¿Te atreves?",
+    "description": "Icónica canción de Charles Ans ft Juaninacka perteneciente a su disco LADO A. Esta pieza fue creada para el rodaje del videoclip oficial y la trajimos disponible a la tienda para ustedes.",
     "categories": [
-      "By Charles Ans",
-      "Colabs by Peek"
+      "By Charles Ans"
     ],
     "tags": [],
-    "price": 250,
+    "price": 600,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 250,
-    "priceMax": 250,
+    "priceMin": 600,
+    "priceMax": 600,
     "currency": "MXN",
     "installments": null,
     "availability": "OutOfStock",
@@ -1958,24 +2026,42 @@
     "stockTotal": 0,
     "stockUnlimited": false,
     "sku": null,
-    "variantCount": 1,
+    "variantCount": 2,
     "variants": [
       {
-        "id": 1639075674,
+        "id": 1424187492,
         "sku": null,
-        "price": 250,
+        "price": 600,
         "compareAtPrice": null,
         "promotionalPrice": null,
         "stock": 0,
         "available": false,
-        "attributes": {},
-        "image": null
+        "attributes": {
+          "Color": "NEGRA"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg"
+      },
+      {
+        "id": 1424187508,
+        "sku": null,
+        "price": 600,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Color": "BLANCA"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
       }
     ],
     "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg"
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/11-tisha-bendiceme-negra-3a26b8dc286167dc9d17699004798242-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-e327aa60b3534b013b17699004897472-1024-1024.jpg",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-tisha-bendiceme-blanca-853285ae7d6f34e83517699004830053-1024-1024.jpg"
     ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg",
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/10-11-tisha-bendiceme-978ab1007c165652a417699004860046-1024-1024.jpg",
     "weightKg": null,
     "storeName": "Peek Store",
     "storeDomain": "peek-store.com",
@@ -1983,8 +2069,8 @@
     "language": "es",
     "platform": "tiendanube",
     "engine": "next",
-    "lastModified": "2026-12-11T17:11:34.000Z",
-    "scrapedAt": "2026-12-14T02:39:46.760Z"
+    "lastModified": "2026-11-14T17:05:01.000Z",
+    "scrapedAt": "2026-12-15T08:56:38.034Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-baby-ibn43",
@@ -2052,7 +2138,7 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-12-10T08:47:35.000Z",
-    "scrapedAt": "2026-12-14T02:39:46.807Z"
+    "scrapedAt": "2026-12-15T08:56:38.167Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lunes-de-tejido/",
@@ -2388,180 +2474,66 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:44:09.000Z",
-    "scrapedAt": "2026-12-14T02:39:47.203Z"
+    "scrapedAt": "2026-12-15T08:56:38.405Z"
   },
   {
-    "url": "https://peek-store.com/productos/hoodie-basic-2026-w33v7",
-    "productId": 386762423,
-    "name": "Hoodie Basic 2026",
+    "url": "https://peek-store.com/productos/cd-lrds-p3r2q",
+    "productId": 321285761,
+    "name": "CD LRDS",
     "brand": null,
-    "description": "Sudadera clásica con el frente liso y bolsa estilo canguro, con estampado Peek en la espalda 👁✨️ Tonalidades vintage🕰️ (desgastado): •Verde dolar 💵 •Rosa mauve 🌸 \"Este producto cuenta con envío gratis\" 🚚",
+    "description": "CD físico original de LRDS by Charles Ans",
     "categories": [
-      "Exclusive Peek"
+      "By Charles Ans"
     ],
     "tags": [],
-    "price": 1300,
+    "price": 350,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 1300,
-    "priceMax": 1300,
+    "priceMin": 350,
+    "priceMax": 450,
     "currency": "MXN",
     "installments": null,
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 91,
+    "stockTotal": 16,
     "stockUnlimited": false,
     "sku": null,
-    "variantCount": 10,
+    "variantCount": 2,
     "variants": [
       {
-        "id": 1656655306,
+        "id": 1424183290,
         "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {
-          "Color": "Rosa",
-          "Talla": "S"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584579-4682455600dcb9981a17968345626609-1024-1024.jpg"
-      },
-      {
-        "id": 1656655307,
-        "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {
-          "Color": "Rosa",
-          "Talla": "M"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584579-4682455600dcb9981a17968345626609-1024-1024.jpg"
-      },
-      {
-        "id": 1656656449,
-        "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {
-          "Color": "Rosa",
-          "Talla": "L"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584579-4682455600dcb9981a17968345626609-1024-1024.jpg"
-      },
-      {
-        "id": 1656655308,
-        "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 31,
-        "available": true,
-        "attributes": {
-          "Color": "Rosa",
-          "Talla": "XL"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584579-4682455600dcb9981a17968345626609-1024-1024.jpg"
-      },
-      {
-        "id": 1656655309,
-        "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 21,
-        "available": true,
-        "attributes": {
-          "Color": "Rosa",
-          "Talla": "XXL"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584579-4682455600dcb9981a17968345626609-1024-1024.jpg"
-      },
-      {
-        "id": 1656655310,
-        "sku": null,
-        "price": 1300,
+        "price": 450,
         "compareAtPrice": null,
         "promotionalPrice": null,
         "stock": 0,
         "available": false,
         "attributes": {
-          "Color": "Verde",
-          "Talla": "S"
+          "Con o Sin Firma": "Con Firma"
         },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584575-5aff9ff94d674b25c017968345634728-1024-1024.jpg"
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/8-cd-lrds-f4a868e3d50068a73417699003305283-1024-1024.png"
       },
       {
-        "id": 1656655311,
+        "id": 1424183293,
         "sku": null,
-        "price": 1300,
+        "price": 350,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 1,
+        "stock": 16,
         "available": true,
         "attributes": {
-          "Color": "Verde",
-          "Talla": "M"
+          "Con o Sin Firma": "Sin Firma"
         },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584575-5aff9ff94d674b25c017968345634728-1024-1024.jpg"
-      },
-      {
-        "id": 1656656450,
-        "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {
-          "Color": "Verde",
-          "Talla": "L"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584575-5aff9ff94d674b25c017968345634728-1024-1024.jpg"
-      },
-      {
-        "id": 1656655312,
-        "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 28,
-        "available": true,
-        "attributes": {
-          "Color": "Verde",
-          "Talla": "XL"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584575-5aff9ff94d674b25c017968345634728-1024-1024.jpg"
-      },
-      {
-        "id": 1656655313,
-        "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 6,
-        "available": true,
-        "attributes": {
-          "Color": "Verde",
-          "Talla": "XXL"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584575-5aff9ff94d674b25c017968345634728-1024-1024.jpg"
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/9-cd-lrds-66b9318597a15d3dbf17699003290281-1024-1024.png"
       }
     ],
     "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584575-5aff9ff94d674b25c017968345634728-1024-1024.jpg",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584579-4682455600dcb9981a17968345626609-1024-1024.jpg"
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/9-cd-lrds-66b9318597a15d3dbf17699003290281-1024-1024.png",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/8-cd-lrds-f4a868e3d50068a73417699003305283-1024-1024.png"
     ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000584575-5aff9ff94d674b25c017968345634728-1024-1024.jpg",
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/9-cd-lrds-66b9318597a15d3dbf17699003290281-1024-1024.png",
     "weightKg": null,
     "storeName": "Peek Store",
     "storeDomain": "peek-store.com",
@@ -2569,8 +2541,8 @@
     "language": "es",
     "platform": "tiendanube",
     "engine": "next",
-    "lastModified": "2026-12-11T18:36:59.000Z",
-    "scrapedAt": "2026-12-14T02:39:47.289Z"
+    "lastModified": "2026-11-14T15:36:33.000Z",
+    "scrapedAt": "2026-12-15T08:56:38.507Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/jueves-crochetero-after-office/",
@@ -2712,119 +2684,51 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-19T15:44:04.000Z",
-    "scrapedAt": "2026-12-14T02:39:47.472Z"
+    "scrapedAt": "2026-12-15T08:56:38.788Z"
   },
   {
-    "url": "https://peek-store.com/productos/cd-cta-1pbh9",
-    "productId": 321285513,
-    "name": "CD CTA",
+    "url": "https://peek-store.com/productos/mystery-cover-16whb",
+    "productId": 381057188,
+    "name": "Mistery: COVER.",
     "brand": null,
-    "description": "CD físico original de CTA by Charles Ans",
+    "description": "Chamarras, chaquetas , suéter, sudaderas y demás prendas de \"cubierta\" salidas de nuestro clóset más personal , buscando una Second chance por ahí ... ¡Pudiera ser lo que sea! ¿Te atreves?",
     "categories": [
-      "By Charles Ans"
+      "By Charles Ans",
+      "Colabs by Peek"
     ],
     "tags": [],
-    "price": 350,
+    "price": 250,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 350,
-    "priceMax": 450,
+    "priceMin": 250,
+    "priceMax": 250,
     "currency": "MXN",
     "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 14,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 2,
-    "variants": [
-      {
-        "id": 1424180496,
-        "sku": null,
-        "price": 450,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Con o Sin Firma": "Con Firma"
-        },
-        "image": null
-      },
-      {
-        "id": 1424180502,
-        "sku": null,
-        "price": 350,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 14,
-        "available": true,
-        "attributes": {
-          "Con o Sin Firma": "Sin Firma"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/7-cd-cta-c9281989714ad00b1717698998781656-1024-1024.png"
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/6-cd-cta-5edb99f14cddc58b7517698998631688-1024-1024.png",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/7-cd-cta-c9281989714ad00b1717698998781656-1024-1024.png"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/6-cd-cta-5edb99f14cddc58b7517698998631688-1024-1024.png",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-12-02T01:40:51.000Z",
-    "scrapedAt": "2026-12-14T02:39:48.124Z"
-  },
-  {
-    "url": "https://peek-store.com/productos/libro-d-b-y-o-h",
-    "productId": 321284059,
-    "name": "Libro D.B.Y.O.H.",
-    "brand": null,
-    "description": "Libro escrito por Carlos Segura Ramirez, y arte de Ebeth Roldan Perez. En este libro encontrarás, la letra de cada canción del disco junto con su arte y un texto en el que Carlos te explica su inspiración o pensamientos de cada letra. Incluye carta de agradecimiento firmada con mucho cariño.",
-    "categories": [
-      "By Charles Ans"
-    ],
-    "tags": [],
-    "price": 1300,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 1300,
-    "priceMax": 1300,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 8,
+    "availability": "OutOfStock",
+    "inStock": false,
+    "stockTotal": 0,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 1,
     "variants": [
       {
-        "id": 1424167342,
+        "id": 1639075674,
         "sku": null,
-        "price": 1300,
+        "price": 250,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 8,
-        "available": true,
+        "stock": 0,
+        "available": false,
         "attributes": {},
         "image": null
       }
     ],
     "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-13p-m-38abd569bde2f03ca917761375908948-1024-1024.png"
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg"
     ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg",
     "weightKg": null,
     "storeName": "Peek Store",
     "storeDomain": "peek-store.com",
@@ -2832,7 +2736,61 @@
     "language": "es",
     "platform": "tiendanube",
     "engine": "next",
-    "lastModified": "2026-12-11T20:34:55.000Z",
-    "scrapedAt": "2026-12-14T02:39:48.607Z"
+    "lastModified": "2026-12-11T17:11:34.000Z",
+    "scrapedAt": "2026-12-15T08:56:39.470Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/mystery-outfit-tom-b-1ae69",
+    "productId": 381056449,
+    "name": "Mistery: Outfit TOM B.",
+    "brand": null,
+    "description": "Un outfit salido directamente de nuestro clóset, con prendas y de maneras que nosotros lo utilizaríamos ¿Qué tal eh? Incluye 4 artículos con una vibe masculina (camisetas, pantalones, camisas, chaquetas, complementos, accesorios). La mayoría son prendas que rondan entre la L , XL , XXL y XXXL.",
+    "categories": [
+      "By Charles Ans",
+      "Colabs by Peek",
+      "Exclusive Peek"
+    ],
+    "tags": [],
+    "price": 600,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 600,
+    "priceMax": 600,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "OutOfStock",
+    "inStock": false,
+    "stockTotal": 0,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1639072557,
+        "sku": null,
+        "price": 600,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {},
+        "image": null
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-7645a44b06efa7d18717946101203576-1024-1024.jpg"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-7645a44b06efa7d18717946101203576-1024-1024.jpg",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-11-14T09:20:18.000Z",
+    "scrapedAt": "2026-12-15T08:56:39.770Z"
   }
 ]
