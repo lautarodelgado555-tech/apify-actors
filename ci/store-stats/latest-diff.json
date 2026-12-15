@@ -1,56 +1,24 @@
 {
-  "checkedAt": "2026-12-14T02:40:54.040Z",
-  "previousCheckedAt": "2026-12-13T03:21:00.341Z",
+  "checkedAt": "2026-12-15T08:57:42.434Z",
+  "previousCheckedAt": "2026-12-14T02:40:54.040Z",
   "changes": [
     {
       "actor": "florida-sunbiz-scraper",
       "field": "totalRuns",
-      "before": 112,
-      "after": 114
-    },
-    {
-      "actor": "georgia-sos-scraper",
-      "field": "totalUsers",
-      "before": 9,
-      "after": 10
+      "before": 114,
+      "after": 115
     },
     {
       "actor": "georgia-sos-scraper",
       "field": "totalRuns",
-      "before": 123,
-      "after": 124
-    },
-    {
-      "actor": "sales-tax-permit-verifier",
-      "field": "new-actor",
-      "after": {
-        "isPublic": false,
-        "totalUsers": 1,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 0,
-        "totalRuns": 5,
-        "lastRunStartedAt": "2026-12-13T23:03:38.190Z",
-        "rating": null,
-        "reviews": null
-      }
-    },
-    {
-      "actor": "telegram-channel-scraper",
-      "field": "totalRuns",
-      "before": 71,
-      "after": 73
-    },
-    {
-      "actor": "tiendanube-scraper",
-      "field": "totalRuns",
-      "before": 142,
-      "after": 144
+      "before": 124,
+      "after": 125
     },
     {
       "actor": "us-business-status-monitor",
       "field": "totalRuns",
-      "before": 54,
-      "after": 55
+      "before": 55,
+      "after": 56
     }
   ]
 }
