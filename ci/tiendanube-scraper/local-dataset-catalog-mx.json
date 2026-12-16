@@ -333,7 +333,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-08T23:58:08.000Z",
-    "scrapedAt": "2026-12-16T05:13:30.228Z"
+    "scrapedAt": "2026-12-16T20:25:31.999Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilo-de-lana-mexicana-colores/",
@@ -1721,7 +1721,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-06T18:27:49.000Z",
-    "scrapedAt": "2026-12-16T05:13:30.495Z"
+    "scrapedAt": "2026-12-16T20:25:32.337Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilazas-200-gr/",
@@ -2117,7 +2117,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-03T17:00:38.000Z",
-    "scrapedAt": "2026-12-16T05:13:30.793Z"
+    "scrapedAt": "2026-12-16T20:25:32.615Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilaza-almidonada-en-malla/",
@@ -2248,7 +2248,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-03T17:00:38.000Z",
-    "scrapedAt": "2026-12-16T05:13:31.068Z"
+    "scrapedAt": "2026-12-16T20:25:32.921Z"
   },
   {
     "url": "https://peek-store.com/productos/libro-d-b-y-o-h",
@@ -2301,7 +2301,180 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-12-14T05:56:59.000Z",
-    "scrapedAt": "2026-12-16T05:13:31.685Z"
+    "scrapedAt": "2026-12-16T20:25:33.522Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/cd-smile-1icsm",
+    "productId": 321284876,
+    "name": "CD SMILE",
+    "brand": null,
+    "description": "CD físico original de SMILE by Charles Ans",
+    "categories": [
+      "By Charles Ans"
+    ],
+    "tags": [],
+    "price": 450,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 450,
+    "priceMax": 450,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 30,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1424173745,
+        "sku": null,
+        "price": 450,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 30,
+        "available": true,
+        "attributes": {},
+        "image": null
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-12-14T05:08:17.000Z",
+    "scrapedAt": "2026-12-16T20:25:33.827Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/mystery-trio-1kg8e",
+    "productId": 381057120,
+    "name": "Mistery: TRÍO.",
+    "brand": null,
+    "description": "3 piezas sacadas directamente de nuestro clóset maaaaas personal . Puedes elegir la de tu categoría preferida , pero recuerda que no perderá el factor sorpresa! ¿Te atreves?👁️ 🚨Hey! cosas que debes saber: CHIC: puede incluir prendas más femeninas como escotes , faldas , vestidos. TOM B: puede incluir prendas más masculinas como camisas , pantalones , chamarras.",
+    "categories": [
+      "By Charles Ans",
+      "Colabs by Peek",
+      "Exclusive Peek"
+    ],
+    "tags": [],
+    "price": 300,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 300,
+    "priceMax": 300,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 22,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 6,
+    "variants": [
+      {
+        "id": 1639100771,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 1,
+        "available": true,
+        "attributes": {
+          "Mystery": "Camisetas L/XL"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100772,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 5,
+        "available": true,
+        "attributes": {
+          "Mystery": "Camisetas XXL"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100773,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {
+          "Mystery": "Camisetas XXXL"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100774,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Mystery": "Tom B"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100775,
+        "sku": null,
+        "price": null,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 10,
+        "available": true,
+        "attributes": {
+          "Mystery": "Chic s/m"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100776,
+        "sku": null,
+        "price": null,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {
+          "Mystery": "Chic L/XL"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg"
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-12-16T15:47:01.000Z",
+    "scrapedAt": "2026-12-16T20:25:34.239Z"
   },
   {
     "url": "https://peek-store.com/productos/hoodie-basic-2026-w33v7",
@@ -2483,7 +2656,7 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-12-11T18:36:59.000Z",
-    "scrapedAt": "2026-12-16T05:13:31.938Z"
+    "scrapedAt": "2026-12-16T20:25:34.493Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilo-de-lana-50-gramos/",
@@ -2616,181 +2789,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-29T07:00:15.000Z",
-    "scrapedAt": "2026-12-16T05:13:32.764Z"
-  },
-  {
-    "url": "https://peek-store.com/productos/mystery-trio-1kg8e",
-    "productId": 381057120,
-    "name": "Mistery: TRÍO.",
-    "brand": null,
-    "description": "3 piezas sacadas directamente de nuestro clóset maaaaas personal . Puedes elegir la de tu categoría preferida , pero recuerda que no perderá el factor sorpresa! ¿Te atreves?👁️ 🚨Hey! cosas que debes saber: CHIC: puede incluir prendas más femeninas como escotes , faldas , vestidos. TOM B: puede incluir prendas más masculinas como camisas , pantalones , chamarras.",
-    "categories": [
-      "By Charles Ans",
-      "Colabs by Peek",
-      "Exclusive Peek"
-    ],
-    "tags": [],
-    "price": 300,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 300,
-    "priceMax": 300,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 23,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 6,
-    "variants": [
-      {
-        "id": 1639100771,
-        "sku": null,
-        "price": 300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 2,
-        "available": true,
-        "attributes": {
-          "Mystery": "Camisetas L/XL"
-        },
-        "image": null
-      },
-      {
-        "id": 1639100772,
-        "sku": null,
-        "price": 300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 5,
-        "available": true,
-        "attributes": {
-          "Mystery": "Camisetas XXL"
-        },
-        "image": null
-      },
-      {
-        "id": 1639100773,
-        "sku": null,
-        "price": 300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 3,
-        "available": true,
-        "attributes": {
-          "Mystery": "Camisetas XXXL"
-        },
-        "image": null
-      },
-      {
-        "id": 1639100774,
-        "sku": null,
-        "price": 300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Mystery": "Tom B"
-        },
-        "image": null
-      },
-      {
-        "id": 1639100775,
-        "sku": null,
-        "price": null,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 10,
-        "available": true,
-        "attributes": {
-          "Mystery": "Chic s/m"
-        },
-        "image": null
-      },
-      {
-        "id": 1639100776,
-        "sku": null,
-        "price": null,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 3,
-        "available": true,
-        "attributes": {
-          "Mystery": "Chic L/XL"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg"
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-12-14T05:08:17.000Z",
-    "scrapedAt": "2026-12-16T05:13:32.772Z"
-  },
-  {
-    "url": "https://peek-store.com/productos/mystery-cover-16whb",
-    "productId": 381057188,
-    "name": "Mistery: COVER.",
-    "brand": null,
-    "description": "Chamarras, chaquetas , suéter, sudaderas y demás prendas de \"cubierta\" salidas de nuestro clóset más personal , buscando una Second chance por ahí ... ¡Pudiera ser lo que sea! ¿Te atreves?",
-    "categories": [
-      "By Charles Ans",
-      "Colabs by Peek"
-    ],
-    "tags": [],
-    "price": 250,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 250,
-    "priceMax": 250,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "OutOfStock",
-    "inStock": false,
-    "stockTotal": 0,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1639075674,
-        "sku": null,
-        "price": 250,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {},
-        "image": null
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-12-11T17:11:34.000Z",
-    "scrapedAt": "2026-12-16T05:13:32.780Z"
+    "scrapedAt": "2026-12-16T20:25:34.607Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lana-mexicana-en-crudo/",
@@ -2913,50 +2912,51 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-22T22:59:53.000Z",
-    "scrapedAt": "2026-12-16T05:13:33.093Z"
+    "scrapedAt": "2026-12-16T20:25:34.938Z"
   },
   {
-    "url": "https://peek-store.com/productos/cd-smile-1icsm",
-    "productId": 321284876,
-    "name": "CD SMILE",
+    "url": "https://peek-store.com/productos/mystery-cover-16whb",
+    "productId": 381057188,
+    "name": "Mistery: COVER.",
     "brand": null,
-    "description": "CD físico original de SMILE by Charles Ans",
+    "description": "Chamarras, chaquetas , suéter, sudaderas y demás prendas de \"cubierta\" salidas de nuestro clóset más personal , buscando una Second chance por ahí ... ¡Pudiera ser lo que sea! ¿Te atreves?",
     "categories": [
-      "By Charles Ans"
+      "By Charles Ans",
+      "Colabs by Peek"
     ],
     "tags": [],
-    "price": 450,
+    "price": 250,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 450,
-    "priceMax": 450,
+    "priceMin": 250,
+    "priceMax": 250,
     "currency": "MXN",
     "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 30,
+    "availability": "OutOfStock",
+    "inStock": false,
+    "stockTotal": 0,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 1,
     "variants": [
       {
-        "id": 1424173745,
+        "id": 1639075674,
         "sku": null,
-        "price": 450,
+        "price": 250,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 30,
-        "available": true,
+        "stock": 0,
+        "available": false,
         "attributes": {},
         "image": null
       }
     ],
     "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg"
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg"
     ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/5-cd-smile-9bdb92b2ecfa7bb46217699002835817-1024-1024.jpg",
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg",
     "weightKg": null,
     "storeName": "Peek Store",
     "storeDomain": "peek-store.com",
@@ -2964,8 +2964,8 @@
     "language": "es",
     "platform": "tiendanube",
     "engine": "next",
-    "lastModified": "2026-12-14T05:08:17.000Z",
-    "scrapedAt": "2026-12-16T05:13:33.637Z"
+    "lastModified": "2026-12-11T17:11:34.000Z",
+    "scrapedAt": "2026-12-16T20:25:35.472Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-baby-ibn43",
@@ -3033,6 +3033,6 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-12-10T08:47:35.000Z",
-    "scrapedAt": "2026-12-16T05:13:34.135Z"
+    "scrapedAt": "2026-12-16T20:25:35.891Z"
   }
 ]
