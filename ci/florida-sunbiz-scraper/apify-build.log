@@ -1,58 +1,91 @@
-2026-12-15T08:40:03.297Z ACTOR: Selected directory: .
-2026-12-15T08:40:03.302Z ACTOR: Found input schema referenced from .actor/actor.json
-2026-12-15T08:40:04.177Z ACTOR: Found output schema referenced from .actor/actor.json
-2026-12-15T08:40:04.218Z ACTOR: Found dataset schema referenced from .actor/actor.json
-2026-12-15T08:40:04.223Z ACTOR: Using minMemoryMbytes: 1024
-2026-12-15T08:40:04.267Z ACTOR: Using maxMemoryMbytes: 4096
-2026-12-15T08:40:04.275Z ACTOR: Extracting Actor documentation from README.md
-2026-12-15T08:40:04.277Z ACTOR: Building container image (cache enabled).
-2026-12-15T08:40:04.653Z #1 [internal] load build definition from Dockerfile
-2026-12-15T08:40:04.656Z #1 transferring dockerfile: 456B done
-2026-12-15T08:40:04.659Z #1 DONE 0.0s
-2026-12-15T08:40:04.662Z #2 [auth] docker/dockerfile:pull token for registry-1.docker.io
-2026-12-15T08:40:04.665Z #2 DONE 0.0s
-2026-12-15T08:40:04.667Z #3 resolve image config for docker-image://docker.io/docker/dockerfile:1
-2026-12-15T08:40:04.669Z #3 DONE 0.2s
-2026-12-15T08:40:04.841Z #4 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
-2026-12-15T08:40:04.844Z #4 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
-2026-12-15T08:40:04.846Z #4 CACHED
-2026-12-15T08:40:04.848Z #5 [internal] load metadata for docker.io/apify/actor-node-playwright-firefox:22-1.64.0
-2026-12-15T08:40:05.000Z #5 ...
-2026-12-15T08:40:05.002Z #6 [auth] apify/actor-node-playwright-firefox:pull token for registry-1.docker.io
-2026-12-15T08:40:05.005Z #6 DONE 0.0s
-2026-12-15T08:40:05.150Z #5 [internal] load metadata for docker.io/apify/actor-node-playwright-firefox:22-1.64.0
-2026-12-15T08:40:05.344Z #5 DONE 0.5s
-2026-12-15T08:40:05.542Z #7 [internal] load .dockerignore
-2026-12-15T08:40:05.559Z #7 transferring context: 82B done
-2026-12-15T08:40:05.570Z #7 DONE 0.0s
-2026-12-15T08:40:06.009Z #8 [1/4] FROM docker.io/apify/actor-node-playwright-firefox:22-1.64.0@sha256:819bd055e227e7604a019eeef92d613fac6f7f215aba00fe0f9659ad3e327e85
-2026-12-15T08:40:06.237Z #8 resolve docker.io/apify/actor-node-playwright-firefox:22-1.64.0@sha256:819bd055e227e7604a019eeef92d613fac6f7f215aba00fe0f9659ad3e327e85 0.0s done
-2026-12-15T08:40:06.245Z #8 DONE 0.0s
-2026-12-15T08:40:06.247Z #9 importing cache manifest from s3:13546692852019046462
-2026-12-15T08:40:06.249Z #9 DONE 0.1s
-2026-12-15T08:40:06.251Z #10 [internal] load build context
-2026-12-15T08:40:06.253Z #10 transferring context: 213.07kB 0.0s done
-2026-12-15T08:40:06.255Z #10 DONE 0.0s
-2026-12-15T08:40:06.257Z #11 [2/4] COPY --chown=myuser package*.json ./
-2026-12-15T08:40:06.259Z #11 CACHED
-2026-12-15T08:40:06.261Z #12 [3/4] RUN npm --quiet set progress=false     && npm install --omit=dev --omit=optional     && echo "Installed NPM packages:"     && (npm list --omit=dev --all || true)     && echo "Node.js version:"     && node --version     && echo "NPM version:"     && npm --version
-2026-12-15T08:40:06.263Z #12 CACHED
-2026-12-15T08:40:06.267Z #13 [4/4] COPY --chown=myuser . ./
-2026-12-15T08:40:06.321Z #13 CACHED
-2026-12-15T08:40:06.403Z #14 [auth] sharing credentials for 031263542130.dkr.ecr.us-east-1.amazonaws.com
-2026-12-15T08:40:06.408Z #14 DONE 0.0s
-2026-12-15T08:40:06.411Z ACTOR: Pushing container image to repository.
-2026-12-15T08:40:06.413Z #15 exporting to image
-2026-12-15T08:40:06.415Z #15 exporting layers done
-2026-12-15T08:40:06.425Z #15 exporting manifest sha256:1dc93c8d6e586d25e392c4b7ef989054a11ebd9513ca7b024465325ed3ffad9f 0.0s done
-2026-12-15T08:40:06.430Z #15 exporting config sha256:89d29f136b26f52c58d41d92a6f499c80fe9053b64f67c7386da508625fd4712 0.0s done
-2026-12-15T08:40:06.432Z #15 pushing layers
-2026-12-15T08:40:06.535Z #15 pushing layers 0.1s done
-2026-12-15T08:40:06.541Z #15 pushing manifest for 031263542130.dkr.ecr.us-east-1.amazonaws.com/act-builds-prod-00435:jQ4OEE9e3hnUzUitt@sha256:1dc93c8d6e586d25e392c4b7ef989054a11ebd9513ca7b024465325ed3ffad9f 0.1s done
-2026-12-15T08:40:06.544Z #15 DONE 0.2s
-2026-12-15T08:40:06.546Z #16 exporting cache to Amazon S3
-2026-12-15T08:40:06.551Z #16 preparing build cache for export 0.1s done
-2026-12-15T08:40:06.553Z #16 sending cache export
-2026-12-15T08:40:35.037Z #16 sending cache export 28.6s done
-2026-12-15T08:40:35.039Z #16 DONE 28.7s
-2026-12-15T08:40:35.119Z ACTOR: Build finished.
+2026-12-16T05:02:31.269Z ACTOR: Selected directory: .
+2026-12-16T05:02:31.289Z ACTOR: Found input schema referenced from .actor/actor.json
+2026-12-16T05:02:31.978Z ACTOR: Found output schema referenced from .actor/actor.json
+2026-12-16T05:02:32.001Z ACTOR: Found dataset schema referenced from .actor/actor.json
+2026-12-16T05:02:32.016Z ACTOR: Using minMemoryMbytes: 1024
+2026-12-16T05:02:32.018Z ACTOR: Using maxMemoryMbytes: 4096
+2026-12-16T05:02:32.020Z ACTOR: Extracting Actor documentation from README.md
+2026-12-16T05:02:32.022Z ACTOR: Building container image (cache enabled).
+2026-12-16T05:02:32.248Z #1 [internal] load build definition from Dockerfile
+2026-12-16T05:02:32.251Z #1 transferring dockerfile: 456B done
+2026-12-16T05:02:32.254Z #1 DONE 0.0s
+2026-12-16T05:02:32.257Z #2 [auth] docker/dockerfile:pull token for registry-1.docker.io
+2026-12-16T05:02:32.259Z #2 DONE 0.0s
+2026-12-16T05:02:32.263Z #3 resolve image config for docker-image://docker.io/docker/dockerfile:1
+2026-12-16T05:02:32.265Z #3 DONE 0.1s
+2026-12-16T05:02:32.414Z #4 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+2026-12-16T05:02:32.416Z #4 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+2026-12-16T05:02:32.418Z #4 CACHED
+2026-12-16T05:02:32.526Z #5 [internal] load metadata for docker.io/apify/actor-node-playwright-firefox:22-1.64.0
+2026-12-16T05:02:32.684Z #5 ...
+2026-12-16T05:02:32.687Z #6 [auth] apify/actor-node-playwright-firefox:pull token for registry-1.docker.io
+2026-12-16T05:02:32.690Z #6 DONE 0.0s
+2026-12-16T05:02:32.835Z #5 [internal] load metadata for docker.io/apify/actor-node-playwright-firefox:22-1.64.0
+2026-12-16T05:02:32.932Z #5 DONE 0.4s
+2026-12-16T05:02:33.043Z #7 [internal] load .dockerignore
+2026-12-16T05:02:33.046Z #7 transferring context: 82B done
+2026-12-16T05:02:33.048Z #7 DONE 0.0s
+2026-12-16T05:02:33.052Z #8 [internal] load build context
+2026-12-16T05:02:33.055Z #8 DONE 0.0s
+2026-12-16T05:02:33.057Z #9 [1/4] FROM docker.io/apify/actor-node-playwright-firefox:22-1.64.0@sha256:819bd055e227e7604a019eeef92d613fac6f7f215aba00fe0f9659ad3e327e85
+2026-12-16T05:02:33.059Z #9 resolve docker.io/apify/actor-node-playwright-firefox:22-1.64.0@sha256:819bd055e227e7604a019eeef92d613fac6f7f215aba00fe0f9659ad3e327e85 0.0s done
+2026-12-16T05:02:33.061Z #9 DONE 0.0s
+2026-12-16T05:02:33.064Z #10 importing cache manifest from s3:16473154673525492515
+2026-12-16T05:02:33.066Z #10 DONE 0.1s
+2026-12-16T05:02:33.214Z #8 [internal] load build context
+2026-12-16T05:02:33.217Z #8 transferring context: 213.07kB done
+2026-12-16T05:02:33.219Z #8 DONE 0.0s
+2026-12-16T05:02:33.222Z #11 [2/4] COPY --chown=myuser package*.json ./
+2026-12-16T05:02:33.224Z #11 CACHED
+2026-12-16T05:02:33.227Z #12 [3/4] RUN npm --quiet set progress=false     && npm install --omit=dev --omit=optional     && echo "Installed NPM packages:"     && (npm list --omit=dev --all || true)     && echo "Node.js version:"     && node --version     && echo "NPM version:"     && npm --version
+2026-12-16T05:02:33.229Z #12 CACHED
+2026-12-16T05:02:33.232Z #13 [4/4] COPY --chown=myuser . ./
+2026-12-16T05:02:33.293Z #13 CACHED
+2026-12-16T05:02:33.423Z #14 [auth] sharing credentials for 031263542130.dkr.ecr.us-east-1.amazonaws.com
+2026-12-16T05:02:33.427Z #14 DONE 0.0s
+2026-12-16T05:02:33.430Z ACTOR: Pushing container image to repository.
+2026-12-16T05:02:33.436Z #15 exporting to image
+2026-12-16T05:02:33.441Z #15 exporting layers done
+2026-12-16T05:02:33.446Z #15 exporting manifest sha256:1dc93c8d6e586d25e392c4b7ef989054a11ebd9513ca7b024465325ed3ffad9f 0.0s done
+2026-12-16T05:02:33.450Z #15 exporting config sha256:89d29f136b26f52c58d41d92a6f499c80fe9053b64f67c7386da508625fd4712 0.0s done
+2026-12-16T05:02:33.452Z #15 pushing layers
+2026-12-16T05:02:33.745Z #15 ...
+2026-12-16T05:02:33.747Z #16 exporting cache to Amazon S3
+2026-12-16T05:02:33.749Z #16 preparing build cache for export 0.1s done
+2026-12-16T05:02:33.752Z #16 sending cache export 0.2s done
+2026-12-16T05:02:33.754Z #16 DONE 0.3s
+2026-12-16T05:02:33.897Z #13 [4/4] COPY --chown=myuser . ./
+2026-12-16T05:02:33.899Z #13 sha256:02fc8dabc6c345ca700f122e18b62b1b5b7fc47a62d915277ca297d8c5d09f8d 57.51kB / 57.51kB 0.1s done
+2026-12-16T05:02:33.901Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 34.60MB / 350.98MB 0.5s
+2026-12-16T05:02:33.903Z #13 sha256:aa07aed9038f49f8a0682add9c67d995f7ba4c110e12bbdbadfdf3df91a57e80 28.31MB / 94.72MB 0.3s
+2026-12-16T05:02:33.905Z #13 sha256:643f93fd16c1f5ea4bfd72dee4251282874d3bc7a1a8114c53926b28067a7e33 19.92MB / 45.39MB 0.3s
+2026-12-16T05:02:34.045Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 52.43MB / 350.98MB 0.6s
+2026-12-16T05:02:34.047Z #13 sha256:aa07aed9038f49f8a0682add9c67d995f7ba4c110e12bbdbadfdf3df91a57e80 39.85MB / 94.72MB 0.5s
+2026-12-16T05:02:34.049Z #13 sha256:643f93fd16c1f5ea4bfd72dee4251282874d3bc7a1a8114c53926b28067a7e33 34.60MB / 45.39MB 0.5s
+2026-12-16T05:02:34.198Z #13 sha256:aa07aed9038f49f8a0682add9c67d995f7ba4c110e12bbdbadfdf3df91a57e80 52.43MB / 94.72MB 0.6s
+2026-12-16T05:02:34.201Z #13 sha256:643f93fd16c1f5ea4bfd72dee4251282874d3bc7a1a8114c53926b28067a7e33 45.39MB / 45.39MB 0.5s done
+2026-12-16T05:02:34.203Z #13 sha256:e6e7f9a181094f6573608c5a9ede586412537b71340c8f6004cf2571c89cda9f 40.58kB / 40.58kB 0.1s done
+2026-12-16T05:02:34.346Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 87.03MB / 350.98MB 0.9s
+2026-12-16T05:02:34.348Z #13 sha256:aa07aed9038f49f8a0682add9c67d995f7ba4c110e12bbdbadfdf3df91a57e80 72.35MB / 94.72MB 0.8s
+2026-12-16T05:02:34.459Z #13 sha256:aa07aed9038f49f8a0682add9c67d995f7ba4c110e12bbdbadfdf3df91a57e80 94.72MB / 94.72MB 1.0s done
+2026-12-16T05:02:34.646Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 118.49MB / 350.98MB 1.2s
+2026-12-16T05:02:34.650Z #13 sha256:80c66b50610cef31b79a97fcf16cb141d42aaabf70aab2ef01bc1456cccb97c4 168B / 168B 0.0s done
+2026-12-16T05:02:34.907Z #13 sha256:f63e0d999432f9fdd4407b1234d664a86587694166124a70efe4374644902f91 1.91MB / 1.91MB 0.1s done
+2026-12-16T05:02:35.087Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 149.95MB / 350.98MB 1.5s
+2026-12-16T05:02:35.093Z #13 sha256:88d3aea4a438439c8ebd0982338cc2208bd52519df9a6f9a494fc242e6e0b56e 2.27kB / 2.27kB 0.0s done
+2026-12-16T05:02:35.245Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 175.11MB / 350.98MB 1.8s
+2026-12-16T05:02:35.546Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 208.67MB / 350.98MB 2.1s
+2026-12-16T05:02:35.849Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 235.93MB / 350.98MB 2.4s
+2026-12-16T05:02:35.996Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 253.76MB / 350.98MB 2.6s
+2026-12-16T05:02:36.298Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 279.97MB / 350.98MB 2.9s
+2026-12-16T05:02:36.624Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 304.09MB / 350.98MB 3.2s
+2026-12-16T05:02:36.895Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 332.40MB / 350.98MB 3.5s
+2026-12-16T05:02:37.046Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 350.98MB / 350.98MB 3.6s
+2026-12-16T05:02:37.237Z #13 sha256:b60672758ee291c3a72dda1a458b5bea0d5004730fa20c788832c737097e85a6 350.98MB / 350.98MB 3.6s done
+2026-12-16T05:02:37.239Z #13 DONE 3.9s
+2026-12-16T05:02:37.259Z #15 exporting to image
+2026-12-16T05:02:41.357Z #15 pushing layers 8.0s done
+2026-12-16T05:02:41.360Z #15 pushing manifest for 031263542130.dkr.ecr.us-east-1.amazonaws.com/act-builds-prod-00436:lbnlAC90aooC52tLy@sha256:1dc93c8d6e586d25e392c4b7ef989054a11ebd9513ca7b024465325ed3ffad9f
+2026-12-16T05:02:41.616Z #15 pushing manifest for 031263542130.dkr.ecr.us-east-1.amazonaws.com/act-builds-prod-00436:lbnlAC90aooC52tLy@sha256:1dc93c8d6e586d25e392c4b7ef989054a11ebd9513ca7b024465325ed3ffad9f 0.3s done
+2026-12-16T05:02:41.619Z #15 DONE 8.3s
+2026-12-16T05:02:41.692Z ACTOR: Build finished.
