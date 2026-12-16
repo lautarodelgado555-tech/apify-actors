@@ -1,24 +1,12 @@
 {
-  "checkedAt": "2026-12-15T08:57:42.434Z",
-  "previousCheckedAt": "2026-12-14T02:40:54.040Z",
+  "checkedAt": "2026-12-16T05:16:00.339Z",
+  "previousCheckedAt": "2026-12-15T08:57:42.434Z",
   "changes": [
     {
       "actor": "florida-sunbiz-scraper",
       "field": "totalRuns",
-      "before": 114,
-      "after": 115
-    },
-    {
-      "actor": "georgia-sos-scraper",
-      "field": "totalRuns",
-      "before": 124,
-      "after": 125
-    },
-    {
-      "actor": "us-business-status-monitor",
-      "field": "totalRuns",
-      "before": 55,
-      "after": 56
+      "before": 115,
+      "after": 116
     }
   ]
 }
