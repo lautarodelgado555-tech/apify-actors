@@ -18,7 +18,7 @@
     "priceMax": 560,
     "currency": "MXN",
     "installments": {
-      "maxInstallments": 1,
+      "maxInstallments": 5,
       "maxInterestFreeInstallments": 1,
       "interestFreeInstallmentValue": null,
       "processor": null
@@ -55,7 +55,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2024-11-13T21:19:44.000Z",
-    "scrapedAt": "2026-12-16T20:25:26.156Z",
+    "scrapedAt": "2026-12-17T17:20:19.304Z",
     "changeType": "new"
   },
   {
@@ -77,7 +77,7 @@
     "priceMax": 800,
     "currency": "MXN",
     "installments": {
-      "maxInstallments": 1,
+      "maxInstallments": 5,
       "maxInterestFreeInstallments": 1,
       "interestFreeInstallmentValue": null,
       "processor": null
@@ -115,7 +115,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2024-11-11T22:13:55.000Z",
-    "scrapedAt": "2026-12-16T20:25:26.763Z",
+    "scrapedAt": "2026-12-17T17:20:19.727Z",
     "changeType": "new"
   },
   {
@@ -137,7 +137,7 @@
     "priceMax": 340,
     "currency": "MXN",
     "installments": {
-      "maxInstallments": 1,
+      "maxInstallments": 5,
       "maxInterestFreeInstallments": 1,
       "interestFreeInstallmentValue": null,
       "processor": null
@@ -173,7 +173,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2024-06-04T15:51:38.000Z",
-    "scrapedAt": "2026-12-16T20:25:27.416Z",
+    "scrapedAt": "2026-12-17T17:20:20.565Z",
     "changeType": "new"
   }
 ]
