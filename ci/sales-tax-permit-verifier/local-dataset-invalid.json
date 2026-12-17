@@ -4,8 +4,8 @@
     "stateName": "California",
     "permitNumber": "123456789",
     "normalizedNumber": "123456789",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -15,20 +15,20 @@
     "permitType": null,
     "businessNameGiven": null,
     "businessNameMatches": null,
-    "stateMessage": "This Sellers Permit is invalid.",
+    "stateMessage": null,
     "details": null,
-    "note": null,
+    "note": "The state portal answered, but not in a way this Actor recognizes. Not charged.",
     "source": "California Department of Tax and Fee Administration (CDTFA), Verify a Permit, License or Account",
     "sourceUrl": "https://onlineservices.cdtfa.ca.gov/_/",
-    "checkedAt": "2026-12-16T20:26:43.887Z"
+    "checkedAt": "2026-12-17T17:21:29.113Z"
   },
   {
     "state": "ID",
     "stateName": "Idaho",
     "permitNumber": "123456789",
     "normalizedNumber": "123456789",
-    "result": "invalid",
-    "isValid": false,
+    "result": "error",
+    "isValid": null,
     "businessName": null,
     "dbaName": null,
     "address": null,
@@ -38,14 +38,12 @@
     "permitType": null,
     "businessNameGiven": null,
     "businessNameMatches": null,
-    "stateMessage": "Results | Permit Number: 123456789 | This is not a valid Sales & Use Tax permit number. | Please verify that your permit number is correct. | This page displays the legal and business (DBA) name associated with a permit number of the sales tax account you enter if that number is valid. This doesn't guarantee that the buyer qualifies for a claimed exemption. | Read our Sales Tax page for more information.",
-    "details": {
-      "Permit Number": "123456789"
-    },
-    "note": null,
+    "stateMessage": null,
+    "details": null,
+    "note": "Could not get an answer from the Idaho portal (Field \"/Permit type/i\" not found on the page). Not charged; try again later.",
     "source": "Idaho State Tax Commission TAP, Validate a Permit",
     "sourceUrl": "https://tap.tax.idaho.gov/_/",
-    "checkedAt": "2026-12-16T20:26:51.371Z"
+    "checkedAt": "2026-12-17T17:21:35.985Z"
   },
   {
     "state": "NV",
@@ -68,7 +66,7 @@
     "note": null,
     "source": "Nevada Department of Taxation, My Nevada Tax, Verify a License or Permit",
     "sourceUrl": "https://mynvtax.nv.gov/tap/_/",
-    "checkedAt": "2026-12-16T20:26:57.694Z"
+    "checkedAt": "2026-12-17T17:21:42.015Z"
   },
   {
     "state": "MS",
@@ -93,7 +91,7 @@
     "note": "Mississippi confirms whether the permit number is valid but, by law, does not show the business name.",
     "source": "Mississippi Department of Revenue TAP, Permit Lookup",
     "sourceUrl": "https://tap.dor.ms.gov/_/",
-    "checkedAt": "2026-12-16T20:27:05.253Z"
+    "checkedAt": "2026-12-17T17:21:49.780Z"
   },
   {
     "state": "AR",
@@ -116,7 +114,7 @@
     "note": null,
     "source": "Arkansas Department of Finance and Administration ATAP, Validate Sales Tax Permit",
     "sourceUrl": "https://atap.arkansas.gov/_/",
-    "checkedAt": "2026-12-16T20:27:11.902Z"
+    "checkedAt": "2026-12-17T17:21:56.212Z"
   },
   {
     "state": "ND",
@@ -139,7 +137,7 @@
     "note": null,
     "source": "North Dakota Office of State Tax Commissioner TAP, Sales & Use Tax Permit Inquiry",
     "sourceUrl": "https://tap.tax.nd.gov/_/",
-    "checkedAt": "2026-12-16T20:27:22.453Z"
+    "checkedAt": "2026-12-17T17:22:03.114Z"
   },
   {
     "state": "NC",
@@ -162,7 +160,7 @@
     "note": null,
     "source": "North Carolina Department of Revenue, Registry of Sales and Use Tax Numbers",
     "sourceUrl": "https://eservices.dor.nc.gov/salesdatabase/",
-    "checkedAt": "2026-12-16T20:27:27.999Z"
+    "checkedAt": "2026-12-17T17:22:08.394Z"
   },
   {
     "state": "TX",
@@ -185,7 +183,7 @@
     "note": null,
     "source": "Texas Comptroller of Public Accounts, Active Sales Tax Permit Holders (data.texas.gov)",
     "sourceUrl": "https://comptroller.texas.gov/taxes/sales/taxpayer-search.php",
-    "checkedAt": "2026-12-16T20:27:28.544Z"
+    "checkedAt": "2026-12-17T17:22:09.104Z"
   },
   {
     "state": "HI",
@@ -208,7 +206,7 @@
     "note": null,
     "source": "Hawaii Department of Taxation, Hawaii Tax Online, Search Tax Licenses",
     "sourceUrl": "https://hitax.hawaii.gov/_/",
-    "checkedAt": "2026-12-16T20:27:34.660Z"
+    "checkedAt": "2026-12-17T17:22:14.952Z"
   },
   {
     "state": "FL",
@@ -231,7 +229,7 @@
     "note": "State \"FL\" is not covered yet. Covered: AR, CA, HI, ID, MS, NC, ND, NV, TX.",
     "source": null,
     "sourceUrl": null,
-    "checkedAt": "2026-12-16T20:27:34.668Z"
+    "checkedAt": "2026-12-17T17:22:14.958Z"
   },
   {
     "state": "CA",
@@ -254,7 +252,7 @@
     "note": "California seller's permit numbers have 8 to 10 digits.",
     "source": "California Department of Tax and Fee Administration (CDTFA), Verify a Permit, License or Account",
     "sourceUrl": "https://onlineservices.cdtfa.ca.gov/_/",
-    "checkedAt": "2026-12-16T20:27:34.669Z"
+    "checkedAt": "2026-12-17T17:22:14.958Z"
   },
   {
     "state": "HI",
@@ -277,6 +275,6 @@
     "note": "Hawaii only searches by business name: add it after a \"|\", e.g. \"HI GE-116-386-4064-01 | Business name\".",
     "source": "Hawaii Department of Taxation, Hawaii Tax Online, Search Tax Licenses",
     "sourceUrl": "https://hitax.hawaii.gov/_/",
-    "checkedAt": "2026-12-16T20:27:34.670Z"
+    "checkedAt": "2026-12-17T17:22:14.959Z"
   }
 ]

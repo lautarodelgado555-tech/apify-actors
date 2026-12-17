@@ -31,7 +31,7 @@
     "note": null,
     "source": "Texas Comptroller of Public Accounts, Active Sales Tax Permit Holders (data.texas.gov)",
     "sourceUrl": "https://comptroller.texas.gov/taxes/sales/taxpayer-search.php",
-    "checkedAt": "2026-12-16T20:27:35.906Z"
+    "checkedAt": "2026-12-17T17:22:15.907Z"
   },
   {
     "state": "HI",
@@ -57,16 +57,16 @@
     "note": null,
     "source": "Hawaii Department of Taxation, Hawaii Tax Online, Search Tax Licenses",
     "sourceUrl": "https://hitax.hawaii.gov/_/",
-    "checkedAt": "2026-12-16T20:27:42.147Z"
+    "checkedAt": "2026-12-17T17:22:21.819Z"
   },
   {
     "state": "ID",
     "stateName": "Idaho",
     "permitNumber": "000236926",
     "normalizedNumber": "000236926",
-    "result": "valid",
-    "isValid": true,
-    "businessName": "WESTERN STATES EQUIPMENT CO",
+    "result": "error",
+    "isValid": null,
+    "businessName": null,
     "dbaName": null,
     "address": null,
     "permitStatus": null,
@@ -74,14 +74,12 @@
     "endDate": null,
     "permitType": null,
     "businessNameGiven": "Western States Equipment",
-    "businessNameMatches": true,
-    "stateMessage": "Results | Permit Number: 000236926 | This is a valid Sales & Use Tax permit number for: | Legal Name: WESTERN STATES EQUIPMENT CO | This page displays the legal and business (DBA) name associated with a permit number of the sales tax account you enter if that number is valid. This doesn't guarantee that the buyer qualifies for a claimed exemption. | Read our Sales Tax page for more information.",
-    "details": {
-      "Permit Number": "000236926"
-    },
-    "note": null,
+    "businessNameMatches": null,
+    "stateMessage": null,
+    "details": null,
+    "note": "Could not get an answer from the Idaho portal (Field \"/Permit type/i\" not found on the page). Not charged; try again later.",
     "source": "Idaho State Tax Commission TAP, Validate a Permit",
     "sourceUrl": "https://tap.tax.idaho.gov/_/",
-    "checkedAt": "2026-12-16T20:27:49.586Z"
+    "checkedAt": "2026-12-17T17:22:28.606Z"
   }
 ]

@@ -2,9 +2,11 @@
 > sales-tax-permit-verifier@0.1.0 start
 > node src/main.js
 
-[32mINFO[39m  System info[90m {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.24.0"}[39m
+[32mINFO[39m  System info[90m {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.23.5"}[39m
 [32mINFO[39m  TX 17515166332: valid (LANDMARK INTERIOR BUILDERS, INC.)
 [32mINFO[39m  HI GE-116-386-4064-01: valid (WALMART INC)
-[32mINFO[39m  ID 000236926: valid (WESTERN STATES EQUIPMENT CO)
-[32mINFO[39m  Done: {"valid":3}
+[33mWARN[39m  ID 000236926: attempt 1 failed: Field "/Permit type/i" not found on the page
+[33mWARN[39m  ID 000236926: attempt 2 failed: Field "/Permit type/i" not found on the page
+[32mINFO[39m  ID 000236926: error
+[32mINFO[39m  Done: {"valid":2,"error":1}
 items: 3
