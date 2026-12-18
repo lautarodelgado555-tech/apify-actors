@@ -2,9 +2,8 @@
 > sales-tax-permit-verifier@0.1.0 start
 > node src/main.js
 
-[32mINFO[39m  System info[90m {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.23.5"}[39m
-[33mWARN[39m  CA 123456789: attempt 1 failed: Field "/taxable activity type/i" not found on the page
-[32mINFO[39m  CA 123456789: error
+[32mINFO[39m  System info[90m {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.24.0"}[39m
+[32mINFO[39m  CA 123456789: invalid
 [33mWARN[39m  ID 123456789: attempt 1 failed: Field "/Permit type/i" not found on the page
 [33mWARN[39m  ID 123456789: attempt 2 failed: Field "/Permit type/i" not found on the page
 [32mINFO[39m  ID 123456789: error
@@ -18,5 +17,5 @@
 [32mINFO[39m  FL 1234567890123: unsupported_state
 [32mINFO[39m  CA 12: invalid_input
 [32mINFO[39m  HI GE-116-386-4064-01: invalid_input
-[32mINFO[39m  Done: {"error":2,"invalid":7,"unsupported_state":1,"invalid_input":2}
+[32mINFO[39m  Done: {"invalid":8,"error":1,"unsupported_state":1,"invalid_input":2}
 items: 12
