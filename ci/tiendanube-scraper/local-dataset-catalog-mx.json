@@ -333,7 +333,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-08T23:58:08.000Z",
-    "scrapedAt": "2026-12-17T17:20:24.944Z"
+    "scrapedAt": "2026-12-18T16:55:49.546Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilo-de-lana-mexicana-colores/",
@@ -362,7 +362,7 @@
     },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 88,
+    "stockTotal": 86,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 93,
@@ -471,7 +471,7 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
+        "stock": 1,
         "available": true,
         "attributes": {
           "Color": "Azul rey",
@@ -849,7 +849,7 @@
         "price": 180,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
+        "stock": 1,
         "available": true,
         "attributes": {
           "Color": "terracota",
@@ -1721,7 +1721,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-06T18:27:49.000Z",
-    "scrapedAt": "2026-12-17T17:20:25.125Z"
+    "scrapedAt": "2026-12-18T16:55:49.879Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilazas-200-gr/",
@@ -2117,7 +2117,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-03T17:00:38.000Z",
-    "scrapedAt": "2026-12-17T17:20:25.437Z"
+    "scrapedAt": "2026-12-18T16:55:50.147Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilaza-almidonada-en-malla/",
@@ -2248,7 +2248,60 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-03T17:00:38.000Z",
-    "scrapedAt": "2026-12-17T17:20:25.699Z"
+    "scrapedAt": "2026-12-18T16:55:50.987Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/libro-d-b-y-o-h",
+    "productId": 321284059,
+    "name": "Libro D.B.Y.O.H.",
+    "brand": null,
+    "description": "Libro escrito por Carlos Segura Ramirez, y arte de Ebeth Roldan Perez. En este libro encontrarás, la letra de cada canción del disco junto con su arte y un texto en el que Carlos te explica su inspiración o pensamientos de cada letra. Incluye carta de agradecimiento firmada con mucho cariño.",
+    "categories": [
+      "By Charles Ans"
+    ],
+    "tags": [],
+    "price": 1300,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 1300,
+    "priceMax": 1300,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 7,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1424167342,
+        "sku": null,
+        "price": 1300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 7,
+        "available": true,
+        "attributes": {},
+        "image": null
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-13p-m-38abd569bde2f03ca917761375908948-1024-1024.png"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-12-14T05:56:59.000Z",
+    "scrapedAt": "2026-12-18T16:55:51.407Z"
   },
   {
     "url": "https://peek-store.com/productos/cd-smile-1icsm",
@@ -2271,7 +2324,7 @@
     "installments": null,
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 30,
+    "stockTotal": 29,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 1,
@@ -2282,7 +2335,7 @@
         "price": 450,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 30,
+        "stock": 29,
         "available": true,
         "attributes": {},
         "image": null
@@ -2299,52 +2352,120 @@
     "language": "es",
     "platform": "tiendanube",
     "engine": "next",
-    "lastModified": "2026-12-14T05:08:17.000Z",
-    "scrapedAt": "2026-12-17T17:20:26.495Z"
+    "lastModified": "2026-12-17T19:27:47.000Z",
+    "scrapedAt": "2026-12-18T16:55:51.482Z"
   },
   {
-    "url": "https://peek-store.com/productos/mystery-cover-16whb",
-    "productId": 381057188,
-    "name": "Mistery: COVER.",
+    "url": "https://peek-store.com/productos/mystery-trio-1kg8e",
+    "productId": 381057120,
+    "name": "Mistery: TRÍO.",
     "brand": null,
-    "description": "Chamarras, chaquetas , suéter, sudaderas y demás prendas de \"cubierta\" salidas de nuestro clóset más personal , buscando una Second chance por ahí ... ¡Pudiera ser lo que sea! ¿Te atreves?",
+    "description": "3 piezas sacadas directamente de nuestro clóset maaaaas personal . Puedes elegir la de tu categoría preferida , pero recuerda que no perderá el factor sorpresa! ¿Te atreves?👁️ 🚨Hey! cosas que debes saber: CHIC: puede incluir prendas más femeninas como escotes , faldas , vestidos. TOM B: puede incluir prendas más masculinas como camisas , pantalones , chamarras.",
     "categories": [
       "By Charles Ans",
-      "Colabs by Peek"
+      "Colabs by Peek",
+      "Exclusive Peek"
     ],
     "tags": [],
-    "price": 250,
+    "price": 300,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 250,
-    "priceMax": 250,
+    "priceMin": 300,
+    "priceMax": 300,
     "currency": "MXN",
     "installments": null,
-    "availability": "OutOfStock",
-    "inStock": false,
-    "stockTotal": 0,
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 21,
     "stockUnlimited": false,
     "sku": null,
-    "variantCount": 1,
+    "variantCount": 6,
     "variants": [
       {
-        "id": 1639075674,
+        "id": 1639100771,
         "sku": null,
-        "price": 250,
+        "price": 300,
         "compareAtPrice": null,
         "promotionalPrice": null,
         "stock": 0,
         "available": false,
-        "attributes": {},
+        "attributes": {
+          "Mystery": "Camisetas L/XL"
+        },
         "image": null
+      },
+      {
+        "id": 1639100772,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 5,
+        "available": true,
+        "attributes": {
+          "Mystery": "Camisetas XXL"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100773,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {
+          "Mystery": "Camisetas XXXL"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100774,
+        "sku": null,
+        "price": 300,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Mystery": "Tom B"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100775,
+        "sku": null,
+        "price": null,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 10,
+        "available": true,
+        "attributes": {
+          "Mystery": "Chic s/m"
+        },
+        "image": null
+      },
+      {
+        "id": 1639100776,
+        "sku": null,
+        "price": null,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {
+          "Mystery": "Chic L/XL"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg"
       }
     ],
     "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg"
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg"
     ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg",
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-de70e99e359c388fad17946109623744-1024-1024.jpg",
     "weightKg": null,
     "storeName": "Peek Store",
     "storeDomain": "peek-store.com",
@@ -2352,8 +2473,8 @@
     "language": "es",
     "platform": "tiendanube",
     "engine": "next",
-    "lastModified": "2026-12-11T17:11:34.000Z",
-    "scrapedAt": "2026-12-17T17:20:26.834Z"
+    "lastModified": "2026-12-18T04:54:13.000Z",
+    "scrapedAt": "2026-12-18T16:55:51.939Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilo-de-lana-50-gramos/",
@@ -2486,130 +2607,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-29T07:00:15.000Z",
-    "scrapedAt": "2026-12-17T17:20:27.417Z"
-  },
-  {
-    "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lana-mexicana-en-crudo/",
-    "productId": 71001017,
-    "name": "Lana Mexicana en crudo",
-    "brand": null,
-    "description": "Hilo de lana mexicanaPresentación en conos de 1 kgHecho en México Hilo de lana 2-3 mm Lana en crudo es el color natural del pelo del borrego. Y la lana gris natural es una mezcla de fibras de lana en crudo y de lana \"negra\". La lana negra es un color café oscuro1 hebra1800 metros aproxSugerencias: crochet, agujas, trama en telar de marco y punch needle. Hilo de lana torcido 1 mm 1 hebra2300 metros aproxSugerencias: crochet, agujas, urdimbre y trama en telar de marco. Hilo de lana extra fino 1 hebragrosor menor a 1 mm3000 metros aproxSugerencias: bordado Este producto está hecho con lanas del tono natural de la fibra, éstos pueden cambiar de una partida a otra porque dependen de la materia prima. Hacemos todo lo posible para que las fotografías sean lo más ilustrativas al color y textura pero ten en consideración que éstos pueden variar. La lana ya está lavada de fábrica pero aún así te sugerimos lavarla con jabón neutro antes de tejerla en la trama y si la tejes a crochet o agujas la puedes lavar después de tejer. Si no la lavas y la guardas en un lugar con poca luz y ventilado le quitas tiempo de vida porque puede atraer a las polillas.",
-    "categories": [
-      "Materiales",
-      "Materiales para Crochet & Agujas"
-    ],
-    "tags": [],
-    "price": 250,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 250,
-    "priceMax": 450,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 1,
-      "maxInterestFreeInstallments": 1,
-      "interestFreeInstallmentValue": null,
-      "processor": null
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 8,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 5,
-    "variants": [
-      {
-        "id": 520436834,
-        "sku": null,
-        "price": 250,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 3,
-        "available": true,
-        "attributes": {
-          "Tipo de Hilo": "Crudo 2-3 mm"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/e8cee073-4d56-45b2-bf96-ed3870afbd5c-5c9a81d83c4e0107ba16630861201212-1024-1024.webp"
-      },
-      {
-        "id": 520436836,
-        "sku": null,
-        "price": 250,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 2,
-        "available": true,
-        "attributes": {
-          "Tipo de Hilo": "Gris 2-3 mm"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d6a3b364-283b-4418-b5f0-a3814f3496c2-66ddd207f1b7a655fb16630861201134-1024-1024.webp"
-      },
-      {
-        "id": 520436838,
-        "sku": null,
-        "price": 350,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {
-          "Tipo de Hilo": "Negra 2-3 mm"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/0d15d10b-5ee0-441b-82f7-dccf59b2fcbd-88e5a42a147363cab216630861200909-1024-1024.webp"
-      },
-      {
-        "id": 520436840,
-        "sku": null,
-        "price": 450,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Tipo de Hilo": "Extra fina"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/ccecfbb8-a395-4434-8a33-672121ecfe47-6fa020431669d8316c16630861201024-1024-1024.webp"
-      },
-      {
-        "id": 520436841,
-        "sku": null,
-        "price": 350,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 2,
-        "available": true,
-        "attributes": {
-          "Tipo de Hilo": "1 mm hilo torcido"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/8474751e-1c98-48d0-8901-787872ed9c05-6d84605f417f1f682a16630861201373-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/2d38a7fb-46d2-4002-8c12-3f0594e8d9f5-0309aee19461d5b49d16630861201243-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/092a607e-b25c-4dbd-b281-8eb3d003c04d_nube-5603c78cc37a26612016147292290443-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d53cc626-2f6a-4580-87f5-f243b1522e44_nube-7c149a60f097e05f0816150841036282-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/7ae444cf-68df-4ffa-b7ef-86a893eb5749_nube-e07919340242b5229a16150841097071-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/22a3f2dc-b8c1-48c6-be50-9afdf8efbbc5-1e48266dfa4f729dad16630861201166-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/ccecfbb8-a395-4434-8a33-672121ecfe47-6fa020431669d8316c16630861201024-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/e8cee073-4d56-45b2-bf96-ed3870afbd5c-5c9a81d83c4e0107ba16630861201212-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d6a3b364-283b-4418-b5f0-a3814f3496c2-66ddd207f1b7a655fb16630861201134-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/0d15d10b-5ee0-441b-82f7-dccf59b2fcbd-88e5a42a147363cab216630861200909-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/8474751e-1c98-48d0-8901-787872ed9c05-6d84605f417f1f682a16630861201373-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_41651-59ab7a163b363bbae416081466829287-1024-1024.webp",
-      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/9cd382dd-6646-4387-9299-0f73edfec9d4-a16d596883d667313616630861201066-1024-1024.webp"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/2d38a7fb-46d2-4002-8c12-3f0594e8d9f5-0309aee19461d5b49d16630861201243-1024-1024.webp",
-    "weightKg": 1.5,
-    "storeName": "Taller Textil Dos Coyotes",
-    "storeDomain": "tallertextildoscoyotes.mitiendanube.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-22T22:59:53.000Z",
-    "scrapedAt": "2026-12-17T17:20:27.701Z"
+    "scrapedAt": "2026-12-18T16:55:52.111Z"
   },
   {
     "url": "https://peek-store.com/productos/hoodie-basic-2026-w33v7",
@@ -2791,7 +2789,183 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-12-11T18:36:59.000Z",
-    "scrapedAt": "2026-12-17T17:20:27.952Z"
+    "scrapedAt": "2026-12-18T16:55:52.209Z"
+  },
+  {
+    "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/lana-mexicana-en-crudo/",
+    "productId": 71001017,
+    "name": "Lana Mexicana en crudo",
+    "brand": null,
+    "description": "Hilo de lana mexicanaPresentación en conos de 1 kgHecho en México Hilo de lana 2-3 mm Lana en crudo es el color natural del pelo del borrego. Y la lana gris natural es una mezcla de fibras de lana en crudo y de lana \"negra\". La lana negra es un color café oscuro1 hebra1800 metros aproxSugerencias: crochet, agujas, trama en telar de marco y punch needle. Hilo de lana torcido 1 mm 1 hebra2300 metros aproxSugerencias: crochet, agujas, urdimbre y trama en telar de marco. Hilo de lana extra fino 1 hebragrosor menor a 1 mm3000 metros aproxSugerencias: bordado Este producto está hecho con lanas del tono natural de la fibra, éstos pueden cambiar de una partida a otra porque dependen de la materia prima. Hacemos todo lo posible para que las fotografías sean lo más ilustrativas al color y textura pero ten en consideración que éstos pueden variar. La lana ya está lavada de fábrica pero aún así te sugerimos lavarla con jabón neutro antes de tejerla en la trama y si la tejes a crochet o agujas la puedes lavar después de tejer. Si no la lavas y la guardas en un lugar con poca luz y ventilado le quitas tiempo de vida porque puede atraer a las polillas.",
+    "categories": [
+      "Materiales",
+      "Materiales para Crochet & Agujas"
+    ],
+    "tags": [],
+    "price": 250,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 250,
+    "priceMax": 450,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 1,
+      "maxInterestFreeInstallments": 1,
+      "interestFreeInstallmentValue": null,
+      "processor": null
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 8,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 5,
+    "variants": [
+      {
+        "id": 520436834,
+        "sku": null,
+        "price": 250,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {
+          "Tipo de Hilo": "Crudo 2-3 mm"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/e8cee073-4d56-45b2-bf96-ed3870afbd5c-5c9a81d83c4e0107ba16630861201212-1024-1024.webp"
+      },
+      {
+        "id": 520436836,
+        "sku": null,
+        "price": 250,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 2,
+        "available": true,
+        "attributes": {
+          "Tipo de Hilo": "Gris 2-3 mm"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d6a3b364-283b-4418-b5f0-a3814f3496c2-66ddd207f1b7a655fb16630861201134-1024-1024.webp"
+      },
+      {
+        "id": 520436838,
+        "sku": null,
+        "price": 350,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 1,
+        "available": true,
+        "attributes": {
+          "Tipo de Hilo": "Negra 2-3 mm"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/0d15d10b-5ee0-441b-82f7-dccf59b2fcbd-88e5a42a147363cab216630861200909-1024-1024.webp"
+      },
+      {
+        "id": 520436840,
+        "sku": null,
+        "price": 450,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {
+          "Tipo de Hilo": "Extra fina"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/ccecfbb8-a395-4434-8a33-672121ecfe47-6fa020431669d8316c16630861201024-1024-1024.webp"
+      },
+      {
+        "id": 520436841,
+        "sku": null,
+        "price": 350,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 2,
+        "available": true,
+        "attributes": {
+          "Tipo de Hilo": "1 mm hilo torcido"
+        },
+        "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/8474751e-1c98-48d0-8901-787872ed9c05-6d84605f417f1f682a16630861201373-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/2d38a7fb-46d2-4002-8c12-3f0594e8d9f5-0309aee19461d5b49d16630861201243-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/092a607e-b25c-4dbd-b281-8eb3d003c04d_nube-5603c78cc37a26612016147292290443-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d53cc626-2f6a-4580-87f5-f243b1522e44_nube-7c149a60f097e05f0816150841036282-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/7ae444cf-68df-4ffa-b7ef-86a893eb5749_nube-e07919340242b5229a16150841097071-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/22a3f2dc-b8c1-48c6-be50-9afdf8efbbc5-1e48266dfa4f729dad16630861201166-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/ccecfbb8-a395-4434-8a33-672121ecfe47-6fa020431669d8316c16630861201024-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/e8cee073-4d56-45b2-bf96-ed3870afbd5c-5c9a81d83c4e0107ba16630861201212-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/d6a3b364-283b-4418-b5f0-a3814f3496c2-66ddd207f1b7a655fb16630861201134-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/0d15d10b-5ee0-441b-82f7-dccf59b2fcbd-88e5a42a147363cab216630861200909-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/8474751e-1c98-48d0-8901-787872ed9c05-6d84605f417f1f682a16630861201373-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/img_41651-59ab7a163b363bbae416081466829287-1024-1024.webp",
+      "https://acdn-us.mitiendanube.com/stores/001/305/440/products/9cd382dd-6646-4387-9299-0f73edfec9d4-a16d596883d667313616630861201066-1024-1024.webp"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/001/305/440/products/2d38a7fb-46d2-4002-8c12-3f0594e8d9f5-0309aee19461d5b49d16630861201243-1024-1024.webp",
+    "weightKg": 1.5,
+    "storeName": "Taller Textil Dos Coyotes",
+    "storeDomain": "tallertextildoscoyotes.mitiendanube.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-22T22:59:53.000Z",
+    "scrapedAt": "2026-12-18T16:55:52.574Z"
+  },
+  {
+    "url": "https://peek-store.com/productos/mystery-cover-16whb",
+    "productId": 381057188,
+    "name": "Mistery: COVER.",
+    "brand": null,
+    "description": "Chamarras, chaquetas , suéter, sudaderas y demás prendas de \"cubierta\" salidas de nuestro clóset más personal , buscando una Second chance por ahí ... ¡Pudiera ser lo que sea! ¿Te atreves?",
+    "categories": [
+      "By Charles Ans",
+      "Colabs by Peek"
+    ],
+    "tags": [],
+    "price": 250,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 250,
+    "priceMax": 250,
+    "currency": "MXN",
+    "installments": null,
+    "availability": "OutOfStock",
+    "inStock": false,
+    "stockTotal": 0,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1639075674,
+        "sku": null,
+        "price": 250,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 0,
+        "available": false,
+        "attributes": {},
+        "image": null
+      }
+    ],
+    "images": [
+      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg"
+    ],
+    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/1000563644-bd86ef2d4c36b79ab917946112196136-1024-1024.jpg",
+    "weightKg": null,
+    "storeName": "Peek Store",
+    "storeDomain": "peek-store.com",
+    "country": "MX",
+    "language": "es",
+    "platform": "tiendanube",
+    "engine": "next",
+    "lastModified": "2026-12-11T17:11:34.000Z",
+    "scrapedAt": "2026-12-18T16:55:53.268Z"
   },
   {
     "url": "https://peek-store.com/productos/mystery-baby-ibn43",
@@ -2859,127 +3033,6 @@
     "platform": "tiendanube",
     "engine": "next",
     "lastModified": "2026-12-10T08:47:35.000Z",
-    "scrapedAt": "2026-12-17T17:20:28.410Z"
-  },
-  {
-    "url": "https://peek-store.com/productos/cd-cta-1pbh9",
-    "productId": 321285513,
-    "name": "CD CTA",
-    "brand": null,
-    "description": "CD físico original de CTA by Charles Ans",
-    "categories": [
-      "By Charles Ans"
-    ],
-    "tags": [],
-    "price": 350,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 350,
-    "priceMax": 450,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 14,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 2,
-    "variants": [
-      {
-        "id": 1424180496,
-        "sku": null,
-        "price": 450,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 0,
-        "available": false,
-        "attributes": {
-          "Con o Sin Firma": "Con Firma"
-        },
-        "image": null
-      },
-      {
-        "id": 1424180502,
-        "sku": null,
-        "price": 350,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 14,
-        "available": true,
-        "attributes": {
-          "Con o Sin Firma": "Sin Firma"
-        },
-        "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/7-cd-cta-c9281989714ad00b1717698998781656-1024-1024.png"
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/6-cd-cta-5edb99f14cddc58b7517698998631688-1024-1024.png",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/7-cd-cta-c9281989714ad00b1717698998781656-1024-1024.png"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/6-cd-cta-5edb99f14cddc58b7517698998631688-1024-1024.png",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-12-02T01:40:51.000Z",
-    "scrapedAt": "2026-12-17T17:20:28.948Z"
-  },
-  {
-    "url": "https://peek-store.com/productos/libro-d-b-y-o-h",
-    "productId": 321284059,
-    "name": "Libro D.B.Y.O.H.",
-    "brand": null,
-    "description": "Libro escrito por Carlos Segura Ramirez, y arte de Ebeth Roldan Perez. En este libro encontrarás, la letra de cada canción del disco junto con su arte y un texto en el que Carlos te explica su inspiración o pensamientos de cada letra. Incluye carta de agradecimiento firmada con mucho cariño.",
-    "categories": [
-      "By Charles Ans"
-    ],
-    "tags": [],
-    "price": 1300,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 1300,
-    "priceMax": 1300,
-    "currency": "MXN",
-    "installments": null,
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 7,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1424167342,
-        "sku": null,
-        "price": 1300,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 7,
-        "available": true,
-        "attributes": {},
-        "image": null
-      }
-    ],
-    "images": [
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
-      "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-13p-m-38abd569bde2f03ca917761375908948-1024-1024.png"
-    ],
-    "image": "https://acdn-us.mitiendanube.com/stores/003/780/562/products/captura-de-pantalla-2026-04-13-a-las-9-32-17p-m-f9878771f3160d5fd317761375913646-1024-1024.png",
-    "weightKg": null,
-    "storeName": "Peek Store",
-    "storeDomain": "peek-store.com",
-    "country": "MX",
-    "language": "es",
-    "platform": "tiendanube",
-    "engine": "next",
-    "lastModified": "2026-12-14T05:56:59.000Z",
-    "scrapedAt": "2026-12-17T17:20:29.213Z"
+    "scrapedAt": "2026-12-18T16:55:53.741Z"
   }
 ]

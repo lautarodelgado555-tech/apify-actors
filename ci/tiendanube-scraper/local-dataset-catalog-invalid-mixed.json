@@ -18,7 +18,7 @@
     "priceMax": 400,
     "currency": "MXN",
     "installments": {
-      "maxInstallments": 1,
+      "maxInstallments": 5,
       "maxInterestFreeInstallments": 1,
       "interestFreeInstallmentValue": null,
       "processor": null
@@ -54,7 +54,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": null,
-    "scrapedAt": "2026-12-17T17:20:21.375Z"
+    "scrapedAt": "2026-12-18T16:55:45.869Z"
   },
   {
     "url": "https://tallertextildoscoyotes.mitiendanube.com/productos/hilo-de-lana-50-gramos/",
@@ -187,6 +187,6 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": null,
-    "scrapedAt": "2026-12-17T17:20:21.601Z"
+    "scrapedAt": "2026-12-18T16:55:46.167Z"
   }
 ]
