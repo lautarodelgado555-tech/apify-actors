@@ -1,5 +1,54 @@
 [
   {
+    "controlNumber": "26251210",
+    "name": "//Seibert/Media Corp",
+    "entityType": "Foreign Profit Corporation",
+    "status": "Active/Compliance",
+    "active": true,
+    "goodStanding": true,
+    "statusNormalized": "active_good_standing",
+    "formationDate": "2026-12-02",
+    "jurisdiction": "Wyoming",
+    "purpose": null,
+    "naicsCode": "Unknown",
+    "naicsSubCode": null,
+    "dissolvedDate": null,
+    "principalAddress": "1621 Central Ave, Cheyenne, WY, 82001, USA",
+    "registeredAgentName": "InCorp Services, Inc.",
+    "registeredAgentAddress": "9040 Roswell Road, Suite 500, Atlanta, GA, 30350, USA",
+    "registeredAgentCounty": "Fulton",
+    "officers": [
+      {
+        "name": "Marissa Helke",
+        "title": "Secretary",
+        "address": "1621 Central Ave, Cheyenne, WY, 82001, USA"
+      },
+      {
+        "name": "Sebastian Martini",
+        "title": "CEO",
+        "address": "43 Rossmere St, Newton, ME, 02460, USA"
+      },
+      {
+        "name": "Sebastian Martini",
+        "title": "CFO",
+        "address": "43 Rossmere St, Newton, MA, 02460, USA"
+      }
+    ],
+    "lastAnnualReportYear": 2026,
+    "annualReportCurrent": true,
+    "annualReportStatus": "not_yet_required",
+    "annualReportDueDate": null,
+    "lateFeeApplies": false,
+    "lateFeeUsd": null,
+    "portalOwesAnnualRegistration": false,
+    "nextAnnualReportWindow": "2027-01-01",
+    "portalBusinessId": "4960658",
+    "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
+    "searchType": "officer",
+    "searchTerm": "Bastian",
+    "scrapedAt": "2026-12-19T16:01:41.114Z"
+  },
+  {
     "controlNumber": "14087446",
     "name": "20 W. Duffy Condominium Association, Inc.",
     "entityType": "Domestic Nonprofit Corporation",
@@ -46,7 +95,7 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "officer",
     "searchTerm": "Bastian",
-    "scrapedAt": "2026-12-18T16:54:10.149Z"
+    "scrapedAt": "2026-12-19T16:01:41.179Z"
   },
   {
     "controlNumber": "10028514",
@@ -95,55 +144,6 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "officer",
     "searchTerm": "Bastian",
-    "scrapedAt": "2026-12-18T16:54:10.217Z"
-  },
-  {
-    "controlNumber": "14053798",
-    "name": "ACSJ & ASSOCIATES, INC",
-    "entityType": "Domestic Profit Corporation",
-    "status": "Active/Compliance",
-    "active": true,
-    "goodStanding": true,
-    "statusNormalized": "active_good_standing",
-    "formationDate": "2014-05-27",
-    "jurisdiction": "Georgia",
-    "purpose": null,
-    "naicsCode": null,
-    "naicsSubCode": null,
-    "dissolvedDate": null,
-    "principalAddress": "2211 old norcross rd, suite C3, LAWRENCEVILLE, GA, 30044, USA",
-    "registeredAgentName": "ALEXANDER SANABRIA",
-    "registeredAgentAddress": "2211 OLD NORCROSS RD, STE C3, LAWRENCEVILLE, GA, 30044, USA",
-    "registeredAgentCounty": "Gwinnett",
-    "officers": [
-      {
-        "name": "Alexander Sanabria",
-        "title": "CEO",
-        "address": "2211 OLD NORCROSS RD, STE C3, lawrenceville, GA, 30044, USA"
-      },
-      {
-        "name": "CLAUDIA P SANABRIA",
-        "title": "CFO",
-        "address": "2211 OLD NORCROSS RD, lawrenceville, GA, 30044, USA"
-      },
-      {
-        "name": "Sebastian Sanabria",
-        "title": "Secretary",
-        "address": "2211 old norcross rd, suite c3, lawrenceville, GA, 30044, USA"
-      }
-    ],
-    "lastAnnualReportYear": 2027,
-    "annualReportCurrent": true,
-    "annualReportStatus": "filed",
-    "annualReportDueDate": null,
-    "lateFeeApplies": false,
-    "lateFeeUsd": null,
-    "portalOwesAnnualRegistration": false,
-    "nextAnnualReportWindow": "2027-01-01",
-    "portalBusinessId": "1945571",
-    "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
-    "searchType": "officer",
-    "searchTerm": "Bastian",
-    "scrapedAt": "2026-12-18T16:54:10.293Z"
+    "scrapedAt": "2026-12-19T16:01:41.244Z"
   }
 ]
