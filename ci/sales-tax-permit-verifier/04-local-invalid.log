@@ -11,11 +11,13 @@
 [32mINFO[39m  MS 123456789: invalid
 [32mINFO[39m  AR 123456789: invalid
 [32mINFO[39m  ND 123456: invalid
-[32mINFO[39m  NC 123456789: invalid
+[33mWARN[39m  NC 123456789: attempt 1 failed: page.fill: Timeout 30000ms exceeded.
+[33mWARN[39m  NC 123456789: attempt 2 failed: page.fill: Timeout 30000ms exceeded.
+[32mINFO[39m  NC 123456789: error
 [32mINFO[39m  TX 12345678901: invalid
 [32mINFO[39m  HI GE-123-456-7890-01: invalid
 [32mINFO[39m  FL 1234567890123: unsupported_state
 [32mINFO[39m  CA 12: invalid_input
 [32mINFO[39m  HI GE-116-386-4064-01: invalid_input
-[32mINFO[39m  Done: {"invalid":8,"error":1,"unsupported_state":1,"invalid_input":2}
+[32mINFO[39m  Done: {"invalid":7,"error":2,"unsupported_state":1,"invalid_input":2}
 items: 12
