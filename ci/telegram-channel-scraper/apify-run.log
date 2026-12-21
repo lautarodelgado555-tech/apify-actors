@@ -1,0 +1,14 @@
+2026-12-21T20:28:20.859Z ACTOR: Pulling container image of build qMdtEhDX8PhB82kPg from registry.
+2026-12-21T20:28:21.617Z ACTOR: Creating container.
+2026-12-21T20:28:21.641Z ACTOR: Starting container.
+2026-12-21T20:28:21.642Z ACTOR: Running under "LIMITED_PERMISSIONS".
+2026-12-21T20:28:24.959Z INFO  System info {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.24.0"}
+2026-12-21T20:28:26.917Z INFO  @durov: 10 messages (1 page read)
+2026-12-21T20:28:26.920Z INFO  [Status message]: 1/3 channels done, 28 messages
+2026-12-21T20:28:26.922Z INFO  @telegram: 10 messages (1 page read)
+2026-12-21T20:28:26.926Z INFO  [Status message]: 2/3 channels done, 29 messages
+2026-12-21T20:28:26.947Z INFO  @contest: 10 messages (1 page read)
+2026-12-21T20:28:26.954Z INFO  [Status message]: 3/3 channels done, 30 messages
+2026-12-21T20:28:26.977Z INFO  Done in 2s: 30 messages from 3 channels. Requests: 3, retries: 0, rate-limited: 0, 0.4 MB.
+2026-12-21T20:28:26.983Z INFO  SUMMARY [{"input":"durov","username":"durov","status":"ok","messages":10,"pages":1,"scanned":10,"seconds":1.8},{"input":"telegram","username":"telegram","status":"ok","messages":10,"pages":1,"scanned":10,"seconds":1.9},{"input":"contest","username":"contest","status":"ok","messages":10,"pages":1,"scanned":10,"seconds":1.9}]
+2026-12-21T20:28:27.049Z INFO  [Status message]: 30 messages from 3 channels; free plan limits applied
