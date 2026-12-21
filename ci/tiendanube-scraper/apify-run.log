@@ -1,0 +1,18 @@
+2026-12-21T20:28:14.262Z ACTOR: Pulling container image of build 263Vkaox8XSgnGNmj from registry.
+2026-12-21T20:28:15.441Z ACTOR: Creating container.
+2026-12-21T20:28:15.495Z ACTOR: Starting container.
+2026-12-21T20:28:15.496Z ACTOR: Running under "LIMITED_PERMISSIONS".
+2026-12-21T20:28:16.546Z INFO  System info {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.24.0"}
+2026-12-21T20:28:16.708Z INFO  Free plan: this run returns at most 10 results. Upgrade to a paid Apify plan to remove the cap.
+2026-12-21T20:28:17.392Z INFO  https://tallertextildoscoyotes.mitiendanube.com: 38 products found, examining 4.
+2026-12-21T20:28:17.691Z INFO  peek-store.com: 44 products found, examining 4.
+2026-12-21T20:28:19.158Z INFO  https://tallertextildoscoyotes.mitiendanube.com: 4 saved, 0 unchanged, 0 skipped, 0 failed.
+2026-12-21T20:28:19.159Z INFO  [Status message]: 4 results so far
+2026-12-21T20:28:21.004Z INFO  peek-store.com: 4 saved, 0 unchanged, 0 skipped, 0 failed.
+2026-12-21T20:28:21.005Z INFO  [Status message]: 8 results so far
+2026-12-21T20:28:21.182Z INFO  https://www.vegpet.com.br: 150 products found, examining 4.
+2026-12-21T20:28:22.170Z WARN  Free plan cap of 10 results reached. Stopping.
+2026-12-21T20:28:22.537Z INFO  https://www.vegpet.com.br: 2 saved, 0 unchanged, 0 skipped, 0 failed.
+2026-12-21T20:28:22.538Z INFO  [Status message]: 10 results so far
+2026-12-21T20:28:22.712Z INFO  Done. 10 results from 3 input(s). Requests: 18 (0 throttled, 0 blocked).
+2026-12-21T20:28:22.824Z INFO  [Status message]: 10 results
