@@ -1,0 +1,420 @@
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@sapphire/duration@2.0.0',
+npm warn EBADENGINE   required: { npm: '>=11.0.0', node: '>=v24.0.0' },
+npm warn EBADENGINE   current: { node: 'v22.24.0', npm: '10.9.9' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@sapphire/result@3.1.0',
+npm warn EBADENGINE   required: { npm: '>=11.0.0', node: '>=v24.0.0' },
+npm warn EBADENGINE   current: { node: 'v22.24.0', npm: '10.9.9' }
+npm warn EBADENGINE }
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: '@sapphire/timestamp@2.0.0',
+npm warn EBADENGINE   required: { npm: '>=11.0.0', node: '>=v24.0.0' },
+npm warn EBADENGINE   current: { node: 'v22.24.0', npm: '10.9.9' }
+npm warn EBADENGINE }
+npm warn deprecated lodash.isequal@4.5.0: This package is deprecated. Use require('node:util').isDeepStrictEqual instead.
+
+added 252 packages in 7s
+
+77 packages are looking for funding
+  run `npm fund` for details
+Info: Apify collects telemetry data about general usage of Apify CLI to help us improve the product.
+This feature is enabled by default, and you can disable it by setting the "APIFY_CLI_DISABLE_TELEMETRY" environment variable to "1", or by running "apify telemetry disable".
+You can find more information about our telemetry in https://docs.apify.com/cli/docs/telemetry.
+Info: Deploying Actor 'us-business-status-monitor' to Apify.
+Run: Updated version 0.1 for Actor us-business-status-monitor.
+Run: Building Actor us-business-status-monitor
+2026-12-21T21:00:57.109Z ACTOR: Selected directory: .
+2026-12-21T21:00:57.113Z ACTOR: Found input schema referenced from .actor/actor.json
+2026-12-21T21:00:57.672Z ACTOR: Found output schema referenced from .actor/actor.json
+2026-12-21T21:00:57.686Z ACTOR: Found dataset schema referenced from .actor/actor.json
+2026-12-21T21:00:57.688Z ACTOR: Using minMemoryMbytes: 256
+2026-12-21T21:00:57.688Z ACTOR: Using maxMemoryMbytes: 4096
+2026-12-21T21:00:57.689Z ACTOR: Extracting Actor documentation from README.md
+2026-12-21T21:00:57.709Z ACTOR: Building container image (cache enabled).
+2026-12-21T21:00:57.980Z #1 [internal] load build definition from Dockerfile
+2026-12-21T21:00:57.981Z #1 transferring dockerfile: 430B done
+2026-12-21T21:00:57.982Z #1 DONE 0.0s
+2026-12-21T21:00:57.985Z #2 DONE 0.0s
+2026-12-21T21:00:57.986Z #3 resolve image config for docker-image://docker.io/docker/dockerfile:1
+2026-12-21T21:00:57.986Z #3 DONE 0.2s
+2026-12-21T21:00:58.089Z #4 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+2026-12-21T21:00:58.090Z #4 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+2026-12-21T21:00:58.091Z #4 CACHED
+2026-12-21T21:00:58.092Z #5 [internal] load metadata for docker.io/apify/actor-node:22
+2026-12-21T21:00:58.234Z #5 DONE 0.1s
+2026-12-21T21:00:58.236Z #6 DONE 0.0s
+2026-12-21T21:00:58.407Z #7 [internal] load .dockerignore
+2026-12-21T21:00:58.408Z #7 transferring context: 82B done
+2026-12-21T21:00:58.408Z #7 DONE 0.0s
+2026-12-21T21:00:58.794Z #8 importing cache manifest from s3:12191181620026361969
+2026-12-21T21:00:59.014Z #8 DONE 0.1s
+2026-12-21T21:00:59.087Z #9 [1/4] FROM docker.io/apify/actor-node:22@sha256:a0ded080d157647c2fb5bc5682ce530bbf122831d5f09727a57323e2867aa10e
+2026-12-21T21:00:59.090Z #9 resolve docker.io/apify/actor-node:22@sha256:a0ded080d157647c2fb5bc5682ce530bbf122831d5f09727a57323e2867aa10e 0.0s done
+2026-12-21T21:00:59.092Z #9 DONE 0.0s
+2026-12-21T21:00:59.108Z #10 [internal] load build context
+2026-12-21T21:00:59.758Z #10 transferring context: 221.51kB 0.6s done
+2026-12-21T21:00:59.759Z #10 DONE 0.7s
+2026-12-21T21:00:59.760Z #9 [1/4] FROM docker.io/apify/actor-node:22@sha256:a0ded080d157647c2fb5bc5682ce530bbf122831d5f09727a57323e2867aa10e
+2026-12-21T21:00:59.761Z #9 CACHED
+2026-12-21T21:00:59.762Z #11 [2/4] COPY --chown=myuser package*.json ./
+2026-12-21T21:01:00.395Z #11 DONE 0.8s
+2026-12-21T21:01:00.549Z #12 [3/4] RUN npm --quiet set progress=false     && npm install --omit=dev --omit=optional     && echo "Installed NPM packages:"     && (npm list --omit=dev --all || true)     && echo "Node.js version:"     && node --version     && echo "NPM version:"     && npm --version
+2026-12-21T21:01:09.562Z #12 9.162 npm warn deprecated lodash.isequal@4.5.0: This package is deprecated. Use require('node:util').isDeepStrictEqual instead.
+2026-12-21T21:01:13.231Z #12 12.83
+2026-12-21T21:01:13.231Z #12 12.83 added 102 packages, removed 102 packages, changed 53 packages, and audited 187 packages in 12s
+2026-12-21T21:01:13.232Z #12 12.83
+2026-12-21T21:01:13.233Z #12 12.83 56 packages are looking for funding
+2026-12-21T21:01:13.233Z #12 12.83   run `npm fund` for details
+2026-12-21T21:01:13.475Z #12 12.87
+2026-12-21T21:01:13.476Z #12 12.87 16 vulnerabilities (9 moderate, 7 high)
+2026-12-21T21:01:13.477Z #12 12.87
+2026-12-21T21:01:13.477Z #12 12.87 To address issues that do not require attention, run:
+2026-12-21T21:01:13.480Z #12 12.87   npm audit fix
+2026-12-21T21:01:13.481Z #12 12.87
+2026-12-21T21:01:13.481Z #12 12.87 To address all issues (including breaking changes), run:
+2026-12-21T21:01:13.482Z #12 12.87   npm audit fix --force
+2026-12-21T21:01:13.483Z #12 12.87
+2026-12-21T21:01:13.484Z #12 12.87 Run `npm audit` for details.
+2026-12-21T21:01:13.485Z #12 12.93 Installed NPM packages:
+2026-12-21T21:01:13.723Z #12 13.32 us-business-status-monitor@0.1.0 /usr/src/app
+2026-12-21T21:01:13.732Z #12 13.32 `-- apify@3.7.2
+2026-12-21T21:01:13.734Z #12 13.32   +-- @apify/consts@2.58.1
+2026-12-21T21:01:13.734Z #12 13.32   +-- @apify/input_secrets@1.2.60
+2026-12-21T21:01:13.735Z #12 13.32   | +-- @apify/log@2.5.54 deduped
+2026-12-21T21:01:13.736Z #12 13.32   | +-- @apify/utilities@2.35.11 deduped
+2026-12-21T21:01:13.737Z #12 13.32   | `-- ow@0.28.2 deduped
+2026-12-21T21:01:13.738Z #12 13.32   +-- @apify/log@2.5.54
+2026-12-21T21:01:13.739Z #12 13.32   | +-- @apify/consts@2.58.1 deduped
+2026-12-21T21:01:13.740Z #12 13.32   | `-- ansi-colors@4.1.3
+2026-12-21T21:01:13.740Z #12 13.32   +-- @apify/timeout@0.3.5
+2026-12-21T21:01:13.741Z #12 13.32   +-- @apify/utilities@2.35.11
+2026-12-21T21:01:13.742Z #12 13.32   | +-- @apify/consts@2.58.1 deduped
+2026-12-21T21:01:13.743Z #12 13.32   | `-- @apify/log@2.5.54 deduped
+2026-12-21T21:01:13.743Z #12 13.32   +-- @crawlee/core@3.18.2
+2026-12-21T21:01:13.744Z #12 13.32   | +-- @apify/consts@2.58.1 deduped
+2026-12-21T21:01:13.745Z #12 13.32   | +-- @apify/datastructures@2.0.6
+2026-12-21T21:01:13.746Z #12 13.32   | +-- @apify/log@2.5.54 deduped
+2026-12-21T21:01:13.747Z #12 13.32   | +-- @apify/pseudo_url@2.0.95
+2026-12-21T21:01:13.748Z #12 13.32   | | `-- @apify/log@2.5.54 deduped
+2026-12-21T21:01:13.748Z #12 13.32   | +-- @apify/timeout@0.4.14
+2026-12-21T21:01:13.749Z #12 13.32   | +-- @apify/utilities@2.35.11 deduped
+2026-12-21T21:01:13.750Z #12 13.32   | +-- @crawlee/memory-storage@3.18.2
+2026-12-21T21:01:13.751Z #12 13.32   | | +-- @apify/log@2.5.54 deduped
+2026-12-21T21:01:13.751Z #12 13.32   | | +-- @crawlee/types@3.18.2 deduped
+2026-12-21T21:01:13.752Z #12 13.32   | | +-- @sapphire/async-queue@1.5.5 deduped
+2026-12-21T21:01:13.753Z #12 13.32   | | +-- @sapphire/shapeshift@3.9.7
+2026-12-21T21:01:13.754Z #12 13.32   | | | +-- fast-deep-equal@3.1.3
+2026-12-21T21:01:13.755Z #12 13.32   | | | `-- lodash@4.18.1
+2026-12-21T21:01:13.756Z #12 13.32   | | +-- content-type@1.0.5 deduped
+2026-12-21T21:01:13.757Z #12 13.32   | | +-- fs-extra@11.4.1 deduped
+2026-12-21T21:01:13.757Z #12 13.32   | | +-- json5@2.2.3 deduped
+2026-12-21T21:01:13.758Z #12 13.32   | | +-- mime-types@2.1.35
+2026-12-21T21:01:13.759Z #12 13.32   | | | `-- mime-db@1.52.0
+2026-12-21T21:01:13.760Z #12 13.32   | | +-- p-limit@3.1.0
+2026-12-21T21:01:13.761Z #12 13.32   | | | `-- yocto-queue@0.1.0
+2026-12-21T21:01:13.761Z #12 13.32   | | +-- proper-lockfile@4.1.2
+2026-12-21T21:01:13.762Z #12 13.32   | | | +-- graceful-fs@4.2.11 deduped
+2026-12-21T21:01:13.763Z #12 13.32   | | | +-- retry@0.12.0
+2026-12-21T21:01:13.764Z #12 13.32   | | | `-- signal-exit@3.0.7
+2026-12-21T21:01:13.765Z #12 13.32   | | `-- tslib@2.8.1 deduped
+2026-12-21T21:01:13.766Z #12 13.32   | +-- @crawlee/types@3.18.2 deduped
+2026-12-21T21:01:13.767Z #12 13.32   | +-- @crawlee/utils@3.18.2 deduped
+2026-12-21T21:01:13.768Z #12 13.32   | +-- @sapphire/async-queue@1.5.5
+2026-12-21T21:01:13.768Z #12 13.32   | +-- @standard-schema/spec@1.1.0
+2026-12-21T21:01:13.769Z #12 13.32   | +-- @vladfrangu/async_event_emitter@2.4.7
+2026-12-21T21:01:13.771Z #12 13.32   | +-- csv-stringify@6.9.0
+2026-12-21T21:01:13.772Z #12 13.32   | +-- fs-extra@11.4.1 deduped
+2026-12-21T21:01:13.772Z #12 13.32   | +-- got-scraping@4.2.2
+2026-12-21T21:01:13.773Z #12 13.32   | | +-- got@14.6.6
+2026-12-21T21:01:13.774Z #12 13.32   | | | +-- @sindresorhus/is@7.2.0
+2026-12-21T21:01:13.775Z #12 13.32   | | | +-- byte-counter@0.1.0
+2026-12-21T21:01:13.776Z #12 13.32   | | | +-- cacheable-lookup@7.0.0
+2026-12-21T21:01:13.778Z #12 13.32   | | | +-- cacheable-request@13.0.19
+2026-12-21T21:01:13.779Z #12 13.32   | | | | +-- @types/http-cache-semantics@4.2.0
+2026-12-21T21:01:13.780Z #12 13.32   | | | | +-- get-stream@9.0.1
+2026-12-21T21:01:13.781Z #12 13.32   | | | | | +-- @sec-ant/readable-stream@0.4.1
+2026-12-21T21:01:13.782Z #12 13.32   | | | | | `-- is-stream@4.0.1
+2026-12-21T21:01:13.782Z #12 13.32   | | | | +-- http-cache-semantics@4.3.0
+2026-12-21T21:01:13.783Z #12 13.32   | | | | +-- keyv@5.6.0 deduped
+2026-12-21T21:01:13.785Z #12 13.32   | | | | +-- mimic-response@4.0.0 deduped
+2026-12-21T21:01:13.788Z #12 13.32   | | | | +-- normalize-url@8.1.1
+2026-12-21T21:01:13.791Z #12 13.32   | | | | `-- responselike@4.0.2 deduped
+2026-12-21T21:01:13.793Z #12 13.32   | | | +-- decompress-response@10.0.0
+2026-12-21T21:01:13.796Z #12 13.32   | | | | `-- mimic-response@4.0.0 deduped
+2026-12-21T21:01:13.798Z #12 13.32   | | | +-- form-data-encoder@4.1.0
+2026-12-21T21:01:13.798Z #12 13.32   | | | +-- http2-wrapper@2.2.1 deduped
+2026-12-21T21:01:13.799Z #12 13.32   | | | +-- keyv@5.6.0
+2026-12-21T21:01:13.801Z #12 13.32   | | | | `-- @keyv/serialize@1.1.1
+2026-12-21T21:01:13.802Z #12 13.32   | | | +-- lowercase-keys@3.0.0
+2026-12-21T21:01:13.804Z #12 13.32   | | | +-- p-cancelable@4.0.1
+2026-12-21T21:01:13.805Z #12 13.32   | | | +-- responselike@4.0.2
+2026-12-21T21:01:13.806Z #12 13.32   | | | | `-- lowercase-keys@3.0.0 deduped
+2026-12-21T21:01:13.807Z #12 13.32   | | | `-- type-fest@4.41.0 deduped
+2026-12-21T21:01:13.808Z #12 13.32   | | +-- header-generator@2.1.88
+2026-12-21T21:01:13.809Z #12 13.32   | | | +-- browserslist@4.29.3
+2026-12-21T21:01:13.810Z #12 13.32   | | | | +-- baseline-browser-mapping@2.11.28
+2026-12-21T21:01:13.811Z #12 13.32   | | | | +-- caniuse-lite@1.0.30001816
+2026-12-21T21:01:13.812Z #12 13.32   | | | | +-- electron-to-chromium@1.5.454
+2026-12-21T21:01:13.813Z #12 13.32   | | | | +-- node-releases@2.0.58
+2026-12-21T21:01:13.814Z #12 13.32   | | | | `-- update-browserslist-db@1.3.4
+2026-12-21T21:01:13.815Z #12 13.32   | | | |   +-- browserslist@4.29.3 deduped
+2026-12-21T21:01:13.816Z #12 13.32   | | | |   +-- escalade@3.2.0
+2026-12-21T21:01:13.816Z #12 13.32   | | | |   `-- picocolors@1.1.1
+2026-12-21T21:01:13.817Z #12 13.32   | | | +-- generative-bayesian-network@2.1.88
+2026-12-21T21:01:13.818Z #12 13.32   | | | | +-- adm-zip@0.6.1
+2026-12-21T21:01:13.819Z #12 13.32   | | | | `-- tslib@2.8.1 deduped
+2026-12-21T21:01:13.820Z #12 13.32   | | | +-- ow@0.28.2 deduped
+2026-12-21T21:01:13.821Z #12 13.32   | | | `-- tslib@2.8.1 deduped
+2026-12-21T21:01:13.821Z #12 13.32   | | +-- http2-wrapper@2.2.1
+2026-12-21T21:01:13.822Z #12 13.32   | | | +-- quick-lru@5.1.1
+2026-12-21T21:01:13.823Z #12 13.32   | | | `-- resolve-alpn@1.2.1
+2026-12-21T21:01:13.824Z #12 13.32   | | +-- mimic-response@4.0.0
+2026-12-21T21:01:13.824Z #12 13.32   | | +-- ow@1.1.1
+2026-12-21T21:01:13.825Z #12 13.32   | | | +-- @sindresorhus/is@5.6.0
+2026-12-21T21:01:13.826Z #12 13.32   | | | +-- callsites@4.2.0
+2026-12-21T21:01:13.827Z #12 13.32   | | | +-- dot-prop@7.2.0
+2026-12-21T21:01:13.829Z #12 13.32   | | | | `-- type-fest@2.19.0
+2026-12-21T21:01:13.829Z #12 13.32   | | | +-- lodash.isequal@4.5.0 deduped
+2026-12-21T21:01:13.831Z #12 13.32   | | | `-- vali-date@1.0.0 deduped
+2026-12-21T21:01:13.832Z #12 13.32   | | +-- quick-lru@7.3.0
+2026-12-21T21:01:13.833Z #12 13.32   | | `-- tslib@2.8.1 deduped
+2026-12-21T21:01:13.834Z #12 13.32   | +-- json5@2.2.3
+2026-12-21T21:01:13.834Z #12 13.32   | +-- minimatch@9.0.9
+2026-12-21T21:01:13.835Z #12 13.32   | | `-- brace-expansion@2.1.7
+2026-12-21T21:01:13.836Z #12 13.32   | |   `-- balanced-match@1.0.2
+2026-12-21T21:01:13.837Z #12 13.32   | +-- ow@0.28.2 deduped
+2026-12-21T21:01:13.838Z #12 13.32   | +-- stream-json@3.7.0
+2026-12-21T21:01:13.838Z #12 13.32   | | `-- stream-chain@4.2.6
+2026-12-21T21:01:13.839Z #12 13.32   | +-- tldts@7.4.18
+2026-12-21T21:01:13.840Z #12 13.32   | | `-- tldts-core@7.4.18
+2026-12-21T21:01:13.841Z #12 13.32   | +-- tough-cookie@6.0.2
+2026-12-21T21:01:13.841Z #12 13.32   | | `-- tldts@7.4.18 deduped
+2026-12-21T21:01:13.842Z #12 13.32   | +-- tslib@2.8.1 deduped
+2026-12-21T21:01:13.847Z #12 13.32   | `-- type-fest@4.41.0
+2026-12-21T21:01:13.848Z #12 13.32   +-- @crawlee/types@3.18.2
+2026-12-21T21:01:13.849Z #12 13.32   | `-- tslib@2.8.1 deduped
+2026-12-21T21:01:13.850Z #12 13.32   +-- @crawlee/utils@3.18.2
+2026-12-21T21:01:13.850Z #12 13.32   | +-- @apify/log@2.5.54 deduped
+2026-12-21T21:01:13.851Z #12 13.32   | +-- @apify/ps-tree@1.2.0
+2026-12-21T21:01:13.852Z #12 13.32   | | `-- event-stream@3.3.4
+2026-12-21T21:01:13.853Z #12 13.32   | |   +-- duplexer@0.1.2
+2026-12-21T21:01:13.853Z #12 13.32   | |   +-- from@0.1.7
+2026-12-21T21:01:13.854Z #12 13.32   | |   +-- map-stream@0.1.0
+2026-12-21T21:01:13.855Z #12 13.32   | |   +-- pause-stream@0.0.11
+2026-12-21T21:01:13.856Z #12 13.32   | |   | `-- through@2.3.8 deduped
+2026-12-21T21:01:13.856Z #12 13.32   | |   +-- split@0.3.3
+2026-12-21T21:01:13.857Z #12 13.32   | |   | `-- through@2.3.8 deduped
+2026-12-21T21:01:13.858Z #12 13.32   | |   +-- stream-combiner@0.0.4
+2026-12-21T21:01:13.859Z #12 13.32   | |   | `-- duplexer@0.1.2 deduped
+2026-12-21T21:01:13.860Z #12 13.32   | |   `-- through@2.3.8
+2026-12-21T21:01:13.860Z #12 13.32   | +-- @crawlee/types@3.18.2 deduped
+2026-12-21T21:01:13.861Z #12 13.32   | +-- @types/sax@1.2.7
+2026-12-21T21:01:13.862Z #12 13.32   | | `-- @types/node@26.6.5
+2026-12-21T21:01:13.863Z #12 13.32   | |   `-- undici-types@8.9.0
+2026-12-21T21:01:13.864Z #12 13.32   | +-- cheerio@1.0.0-rc.12
+2026-12-21T21:01:13.864Z #12 13.32   | | +-- cheerio-select@2.1.0
+2026-12-21T21:01:13.865Z #12 13.32   | | | +-- boolbase@1.0.0
+2026-12-21T21:01:13.866Z #12 13.32   | | | +-- css-select@5.2.2
+2026-12-21T21:01:13.867Z #12 13.32   | | | | +-- boolbase@1.0.0 deduped
+2026-12-21T21:01:13.868Z #12 13.32   | | | | +-- css-what@6.2.2 deduped
+2026-12-21T21:01:13.869Z #12 13.32   | | | | +-- domhandler@5.0.3 deduped
+2026-12-21T21:01:13.870Z #12 13.32   | | | | +-- domutils@3.2.2 deduped
+2026-12-21T21:01:13.871Z #12 13.32   | | | | `-- nth-check@2.1.1
+2026-12-21T21:01:13.872Z #12 13.32   | | | |   `-- boolbase@1.0.0 deduped
+2026-12-21T21:01:13.873Z #12 13.32   | | | +-- css-what@6.2.2
+2026-12-21T21:01:13.874Z #12 13.32   | | | +-- domelementtype@2.3.0
+2026-12-21T21:01:13.875Z #12 13.32   | | | +-- domhandler@5.0.3 deduped
+2026-12-21T21:01:13.876Z #12 13.32   | | | `-- domutils@3.2.2 deduped
+2026-12-21T21:01:13.877Z #12 13.32   | | +-- dom-serializer@2.0.0
+2026-12-21T21:01:13.879Z #12 13.32   | | | +-- domelementtype@2.3.0 deduped
+2026-12-21T21:01:13.879Z #12 13.32   | | | +-- domhandler@5.0.3 deduped
+2026-12-21T21:01:13.880Z #12 13.32   | | | `-- entities@4.5.0
+2026-12-21T21:01:13.881Z #12 13.32   | | +-- domhandler@5.0.3
+2026-12-21T21:01:13.882Z #12 13.32   | | | `-- domelementtype@2.3.0 deduped
+2026-12-21T21:01:13.882Z #12 13.32   | | +-- domutils@3.2.2
+2026-12-21T21:01:13.883Z #12 13.32   | | | +-- dom-serializer@2.0.0 deduped
+2026-12-21T21:01:13.884Z #12 13.32   | | | +-- domelementtype@2.3.0 deduped
+2026-12-21T21:01:13.885Z #12 13.32   | | | `-- domhandler@5.0.3 deduped
+2026-12-21T21:01:13.886Z #12 13.32   | | +-- htmlparser2@8.0.2
+2026-12-21T21:01:13.887Z #12 13.32   | | | +-- domelementtype@2.3.0 deduped
+2026-12-21T21:01:13.888Z #12 13.32   | | | +-- domhandler@5.0.3 deduped
+2026-12-21T21:01:13.889Z #12 13.32   | | | +-- domutils@3.2.2 deduped
+2026-12-21T21:01:13.891Z #12 13.32   | | | `-- entities@4.5.0 deduped
+2026-12-21T21:01:13.893Z #12 13.32   | | +-- parse5-htmlparser2-tree-adapter@7.1.0
+2026-12-21T21:01:13.894Z #12 13.32   | | | +-- domhandler@5.0.3 deduped
+2026-12-21T21:01:13.895Z #12 13.32   | | | `-- parse5@7.3.0 deduped
+2026-12-21T21:01:13.896Z #12 13.32   | | `-- parse5@7.3.0
+2026-12-21T21:01:13.898Z #12 13.32   | |   `-- entities@6.0.1
+2026-12-21T21:01:13.899Z #12 13.32   | +-- file-type@21.3.4
+2026-12-21T21:01:13.900Z #12 13.32   | | | +-- debug@4.4.3 deduped
+2026-12-21T21:01:13.902Z #12 13.32   | | +-- strtok3@10.5.0
+2026-12-21T21:01:13.904Z #12 13.32   | | | +-- @borewit/text-codec@0.2.2
+2026-12-21T21:01:13.906Z #12 13.32   | | | `-- ieee754@1.2.1
+2026-12-21T21:01:13.906Z #12 13.32   | | `-- uint8array-extras@1.6.0
+2026-12-21T21:01:13.907Z #12 13.32   | +-- got-scraping@4.2.2 deduped
+2026-12-21T21:01:13.908Z #12 13.32   | +-- ow@0.28.2 deduped
+2026-12-21T21:01:13.909Z #12 13.32   | +-- robots-parser@3.0.1
+2026-12-21T21:01:13.910Z #12 13.32   | +-- sax@1.6.1
+2026-12-21T21:01:13.911Z #12 13.32   | +-- tldts@7.4.18 deduped
+2026-12-21T21:01:13.912Z #12 13.32   | +-- tslib@2.8.1 deduped
+2026-12-21T21:01:13.913Z #12 13.32   | `-- whatwg-mimetype@4.0.0
+2026-12-21T21:01:13.914Z #12 13.32   +-- apify-client@2.25.0
+2026-12-21T21:01:13.915Z #12 13.32   | +-- @apify/consts@2.58.1 deduped
+2026-12-21T21:01:13.915Z #12 13.32   | +-- @apify/log@2.5.54 deduped
+2026-12-21T21:01:13.916Z #12 13.32   | +-- @apify/utilities@2.35.11 deduped
+2026-12-21T21:01:13.917Z #12 13.32   | +-- @crawlee/types@3.18.2 deduped
+2026-12-21T21:01:13.918Z #12 13.32   | +-- ansi-colors@4.1.3 deduped
+2026-12-21T21:01:13.919Z #12 13.32   | +-- async-retry@1.3.3
+2026-12-21T21:01:13.920Z #12 13.32   | | `-- retry@0.13.1
+2026-12-21T21:01:13.920Z #12 13.32   | +-- axios@1.20.0
+2026-12-21T21:01:13.921Z #12 13.32   | | +-- follow-redirects@1.16.1
+2026-12-21T21:01:13.922Z #12 13.32   | | +-- form-data@4.0.6
+2026-12-21T21:01:13.923Z #12 13.32   | | | +-- asynckit@0.4.0
+2026-12-21T21:01:13.924Z #12 13.32   | | | +-- combined-stream@1.0.8
+2026-12-21T21:01:13.924Z #12 13.32   | | | | `-- delayed-stream@1.0.0
+2026-12-21T21:01:13.925Z #12 13.32   | | | +-- es-set-tostringtag@2.1.0
+2026-12-21T21:01:13.926Z #12 13.32   | | | | +-- es-errors@1.3.0
+2026-12-21T21:01:13.927Z #12 13.32   | | | | +-- get-intrinsic@1.3.0
+2026-12-21T21:01:13.927Z #12 13.32   | | | | | +-- call-bind-apply-helpers@1.0.2
+2026-12-21T21:01:13.929Z #12 13.32   | | | | | | +-- es-errors@1.3.0 deduped
+2026-12-21T21:01:13.929Z #12 13.32   | | | | | | `-- function-bind@1.1.2 deduped
+2026-12-21T21:01:13.930Z #12 13.32   | | | | | +-- es-define-property@1.0.1
+2026-12-21T21:01:13.931Z #12 13.32   | | | | | +-- es-errors@1.3.0 deduped
+2026-12-21T21:01:13.932Z #12 13.32   | | | | | +-- es-object-atoms@1.1.2
+2026-12-21T21:01:13.933Z #12 13.32   | | | | | | `-- es-errors@1.3.0 deduped
+2026-12-21T21:01:13.934Z #12 13.32   | | | | | +-- function-bind@1.1.2 deduped
+2026-12-21T21:01:13.935Z #12 13.32   | | | | | +-- get-proto@1.0.1
+2026-12-21T21:01:13.936Z #12 13.32   | | | | | | +-- dunder-proto@1.0.1
+2026-12-21T21:01:13.936Z #12 13.32   | | | | | | | +-- call-bind-apply-helpers@1.0.2 deduped
+2026-12-21T21:01:13.937Z #12 13.32   | | | | | | | +-- es-errors@1.3.0 deduped
+2026-12-21T21:01:13.938Z #12 13.32   | | | | | | | `-- gopd@1.2.0 deduped
+2026-12-21T21:01:13.939Z #12 13.32   | | | | | | `-- es-object-atoms@1.1.2 deduped
+2026-12-21T21:01:13.940Z #12 13.32   | | | | | +-- gopd@1.2.0
+2026-12-21T21:01:13.941Z #12 13.32   | | | | | +-- has-symbols@1.1.0
+2026-12-21T21:01:13.942Z #12 13.32   | | | | | +-- hasown@2.0.4 deduped
+2026-12-21T21:01:13.942Z #12 13.32   | | | | | `-- math-intrinsics@1.1.0
+2026-12-21T21:01:13.943Z #12 13.32   | | | | +-- has-tostringtag@1.0.2
+2026-12-21T21:01:13.944Z #12 13.32   | | | | | `-- has-symbols@1.1.0 deduped
+2026-12-21T21:01:13.945Z #12 13.32   | | | | `-- hasown@2.0.4 deduped
+2026-12-21T21:01:13.946Z #12 13.32   | | | +-- hasown@2.0.4
+2026-12-21T21:01:13.947Z #12 13.32   | | | | `-- function-bind@1.1.2
+2026-12-21T21:01:13.948Z #12 13.32   | | | `-- mime-types@2.1.35 deduped
+2026-12-21T21:01:13.948Z #12 13.32   | | +-- https-proxy-agent@5.0.1
+2026-12-21T21:01:13.949Z #12 13.32   | | | +-- agent-base@6.0.2
+2026-12-21T21:01:13.950Z #12 13.32   | | | | `-- debug@4.4.3 deduped
+2026-12-21T21:01:13.952Z #12 13.32   | | | `-- debug@4.4.3 deduped
+2026-12-21T21:01:13.953Z #12 13.32   | | `-- proxy-from-env@2.1.0
+2026-12-21T21:01:13.954Z #12 13.32   | +-- content-type@1.0.5
+2026-12-21T21:01:13.954Z #12 13.32   | +-- ow@0.28.2 deduped
+2026-12-21T21:01:13.955Z #12 13.32   | +-- proxy-agent@6.5.0
+2026-12-21T21:01:13.956Z #12 13.32   | | +-- agent-base@7.1.4
+2026-12-21T21:01:13.957Z #12 13.32   | | +-- debug@4.4.3
+2026-12-21T21:01:13.958Z #12 13.32   | | | `-- ms@2.1.3
+2026-12-21T21:01:13.959Z #12 13.32   | | +-- http-proxy-agent@7.0.2
+2026-12-21T21:01:13.959Z #12 13.32   | | | +-- agent-base@7.1.4
+2026-12-21T21:01:13.960Z #12 13.32   | | | `-- debug@4.4.3 deduped
+2026-12-21T21:01:13.961Z #12 13.32   | | +-- https-proxy-agent@7.0.6
+2026-12-21T21:01:13.962Z #12 13.32   | | | +-- agent-base@7.1.4 deduped
+2026-12-21T21:01:13.963Z #12 13.32   | | | `-- debug@4.4.3 deduped
+2026-12-21T21:01:13.964Z #12 13.32   | | +-- lru-cache@7.18.3
+2026-12-21T21:01:13.965Z #12 13.32   | | +-- pac-proxy-agent@7.2.0
+2026-12-21T21:01:13.966Z #12 13.32   | | | +-- @tootallnate/quickjs-emscripten@0.23.0
+2026-12-21T21:01:13.967Z #12 13.32   | | | +-- agent-base@7.1.4
+2026-12-21T21:01:13.968Z #12 13.32   | | | +-- debug@4.4.3 deduped
+2026-12-21T21:01:13.969Z #12 13.32   | | | +-- get-uri@6.0.5
+2026-12-21T21:01:13.970Z #12 13.32   | | | | +-- basic-ftp@5.3.1
+2026-12-21T21:01:13.971Z #12 13.32   | | | | +-- data-uri-to-buffer@6.0.2
+2026-12-21T21:01:13.973Z #12 13.32   | | | | `-- debug@4.4.3 deduped
+2026-12-21T21:01:13.974Z #12 13.32   | | | +-- http-proxy-agent@7.0.2 deduped
+2026-12-21T21:01:13.975Z #12 13.32   | | | +-- https-proxy-agent@7.0.6
+2026-12-21T21:01:13.975Z #12 13.32   | | | | +-- agent-base@7.1.4 deduped
+2026-12-21T21:01:13.976Z #12 13.32   | | | | `-- debug@4.4.3 deduped
+2026-12-21T21:01:13.977Z #12 13.32   | | | +-- pac-resolver@7.0.1
+2026-12-21T21:01:13.980Z #12 13.32   | | | | +-- degenerator@5.0.1
+2026-12-21T21:01:13.981Z #12 13.32   | | | | | +-- ast-types@0.13.4
+2026-12-21T21:01:13.982Z #12 13.32   | | | | | | `-- tslib@2.8.1 deduped
+2026-12-21T21:01:13.983Z #12 13.32   | | | | | +-- escodegen@2.1.0
+2026-12-21T21:01:14.019Z #12 13.32   | | | | | | +-- esprima@4.0.1 deduped
+2026-12-21T21:01:14.020Z #12 13.32   | | | | | | +-- estraverse@5.3.0
+2026-12-21T21:01:14.020Z #12 13.32   | | | | | | +-- esutils@2.0.3
+2026-12-21T21:01:14.022Z #12 13.32   | | | | | | `-- UNMET OPTIONAL DEPENDENCY source-map@~0.6.1
+2026-12-21T21:01:14.023Z #12 13.32   | | | | | `-- esprima@4.0.1
+2026-12-21T21:01:14.023Z #12 13.32   | | | | `-- netmask@2.1.1
+2026-12-21T21:01:14.024Z #12 13.32   | | | `-- socks-proxy-agent@8.0.5 deduped
+2026-12-21T21:01:14.025Z #12 13.32   | | +-- proxy-from-env@1.1.0
+2026-12-21T21:01:14.026Z #12 13.32   | | `-- socks-proxy-agent@8.0.5
+2026-12-21T21:01:14.027Z #12 13.32   | |   +-- agent-base@7.1.4
+2026-12-21T21:01:14.028Z #12 13.32   | |   +-- debug@4.4.3 deduped
+2026-12-21T21:01:14.029Z #12 13.32   | |   `-- socks@2.8.10
+2026-12-21T21:01:14.029Z #12 13.32   | |     +-- ip-address@10.7.4
+2026-12-21T21:01:14.030Z #12 13.32   | |     `-- smart-buffer@4.2.0
+2026-12-21T21:01:14.031Z #12 13.32   | +-- tslib@2.8.1 deduped
+2026-12-21T21:01:14.032Z #12 13.32   | `-- type-fest@4.41.0 deduped
+2026-12-21T21:01:14.033Z #12 13.32   +-- fs-extra@11.4.1
+2026-12-21T21:01:14.033Z #12 13.32   | +-- graceful-fs@4.2.11
+2026-12-21T21:01:14.034Z #12 13.32   | +-- jsonfile@6.2.1
+2026-12-21T21:01:14.035Z #12 13.32   | | +-- graceful-fs@4.2.11 deduped
+2026-12-21T21:01:14.036Z #12 13.32   | | `-- universalify@2.0.1 deduped
+2026-12-21T21:01:14.037Z #12 13.32   | `-- universalify@2.0.1
+2026-12-21T21:01:14.037Z #12 13.32   +-- ow@0.28.2
+2026-12-21T21:01:14.038Z #12 13.32   | +-- @sindresorhus/is@4.6.0
+2026-12-21T21:01:14.039Z #12 13.32   | +-- callsites@3.1.0
+2026-12-21T21:01:14.040Z #12 13.32   | +-- dot-prop@6.0.1
+2026-12-21T21:01:14.041Z #12 13.32   | | `-- is-obj@2.0.0
+2026-12-21T21:01:14.041Z #12 13.32   | +-- lodash.isequal@4.5.0
+2026-12-21T21:01:14.043Z #12 13.32   | `-- vali-date@1.0.0
+2026-12-21T21:01:14.043Z #12 13.32   +-- semver@7.8.5
+2026-12-21T21:01:14.044Z #12 13.32   +-- tslib@2.8.1
+2026-12-21T21:01:14.045Z #12 13.32   `-- ws@8.22.0
+2026-12-21T21:01:14.046Z #12 13.32     +-- UNMET OPTIONAL DEPENDENCY bufferutil@^4.0.1
+2026-12-21T21:01:14.047Z #12 13.32     `-- UNMET OPTIONAL DEPENDENCY utf-8-validate@>=5.0.2
+2026-12-21T21:01:14.047Z #12 13.32
+2026-12-21T21:01:14.048Z #12 13.33 Node.js version:
+2026-12-21T21:01:14.049Z #12 13.34 v22.24.0
+2026-12-21T21:01:14.050Z #12 13.34 NPM version:
+2026-12-21T21:01:14.050Z #12 13.44 10.9.9
+2026-12-21T21:01:14.051Z #12 DONE 13.5s
+2026-12-21T21:01:14.189Z #13 [4/4] COPY --chown=myuser . ./
+2026-12-21T21:01:14.190Z #13 DONE 0.1s
+2026-12-21T21:01:14.192Z ACTOR: Pushing container image to repository.
+2026-12-21T21:01:14.193Z #14 exporting to image
+2026-12-21T21:01:14.193Z #14 exporting layers
+2026-12-21T21:01:15.695Z #14 exporting layers 1.7s done
+2026-12-21T21:01:15.799Z #14 ...
+2026-12-21T21:01:15.800Z #15 [auth] sharing credentials for 031263542130.dkr.ecr.us-east-1.amazonaws.com
+2026-12-21T21:01:15.801Z #15 DONE 0.0s
+2026-12-21T21:01:15.802Z #14 exporting to image
+2026-12-21T21:01:15.803Z #14 exporting manifest sha256:0973a9d5638fd8fd17f04babb32508eb41c44f33b5aa702e94284bb186ba6d3d 0.0s done
+2026-12-21T21:01:15.804Z #14 exporting config sha256:4a95bf9ff63a82dc94e86fbbd5f3c59bf115232785399545f96c380ca969cc38 0.0s done
+2026-12-21T21:01:15.805Z #14 pushing layers
+2026-12-21T21:01:16.322Z #14 ...
+2026-12-21T21:01:16.330Z #16 exporting cache to Amazon S3
+2026-12-21T21:01:16.338Z #16 preparing build cache for export done
+2026-12-21T21:01:16.376Z #16 sending cache export 0.4s done
+2026-12-21T21:01:16.379Z #16 writing layer sha256:3ae5831dd3a287f30e5a7f7abdeb09d793b6803158654c757befa39caca2c703 0.0s done
+2026-12-21T21:01:16.379Z #16 writing layer sha256:ba0a8b01a51687a0d0a70b639e9a1ecfe8bbb2d57b0ec47123135371f10d24aa 0.3s done
+2026-12-21T21:01:16.381Z #16 writing layer sha256:eaacf7011ba938fe43821e15f8c0860440317ef5e58737b0d4811f848a1d3cab 0.0s done
+2026-12-21T21:01:16.382Z #16 DONE 0.4s
+2026-12-21T21:01:16.383Z #14 exporting to image
+2026-12-21T21:01:16.385Z #14 pushing layers 0.6s done
+2026-12-21T21:01:16.386Z #14 pushing manifest for 031263542130.dkr.ecr.us-east-1.amazonaws.com/act-builds-prod-00437:DH4AblZXhdBI1OGqc@sha256:0973a9d5638fd8fd17f04babb32508eb41c44f33b5aa702e94284bb186ba6d3d
+2026-12-21T21:01:16.553Z #14 pushing manifest for 031263542130.dkr.ecr.us-east-1.amazonaws.com/act-builds-prod-00437:DH4AblZXhdBI1OGqc@sha256:0973a9d5638fd8fd17f04babb32508eb41c44f33b5aa702e94284bb186ba6d3d 0.2s done
+2026-12-21T21:01:16.554Z #14 DONE 2.5s
+2026-12-21T21:01:16.627Z ACTOR: Build finished.
+Run: Applying build tag "latest"...
+Apify push result: SUCCEEDED
+
+Upload: SUCCEEDED
+Build: SUCCEEDED
+Actor ID: 969kXcZRR2fVat2GC
+Build ID: DH4AblZXhdBI1OGqc
+Build number: 0.1.15
+
+Actor URL: https://console.apify.com/actors/969kXcZRR2fVat2GC
+Build URL: https://console.apify.com/actors/969kXcZRR2fVat2GC/builds/0.1.15
+configuring lautarodelgado~us-business-status-monitor
+ok defaultRunOptions={"build":"latest","timeoutSecs":3600,"memoryMbytes":2048}
+saved build log DH4AblZXhdBI1OGqc (385 lines)
+stats {"totalBuilds":15,"totalRuns":56,"totalUsers":2,"totalUsers7Days":1,"totalUsers30Days":1,"totalUsers90Days":1,"lastRunStartedAt":"2026-12-14T03:42:50.916Z","actorReviewCount":0,"actorReviewRating":0,"bookmarkCount":0,"publicActorRunStats30Days":{"ABORTED":0,"FAILED":0,"SUCCEEDED":29,"TIMED-OUT":0,"TOTAL":29}}
