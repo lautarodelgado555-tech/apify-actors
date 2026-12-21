@@ -1,12 +1,24 @@
 {
-  "checkedAt": "2026-12-20T16:21:23.493Z",
-  "previousCheckedAt": "2026-12-19T16:04:07.649Z",
+  "checkedAt": "2026-12-21T20:28:18.540Z",
+  "previousCheckedAt": "2026-12-20T16:21:23.493Z",
   "changes": [
     {
       "actor": "florida-sunbiz-scraper",
       "field": "totalRuns",
-      "before": 120,
-      "after": 121
+      "before": 121,
+      "after": 122
+    },
+    {
+      "actor": "georgia-sos-scraper",
+      "field": "totalRuns",
+      "before": 125,
+      "after": 126
+    },
+    {
+      "actor": "tiendanube-scraper",
+      "field": "totalRuns",
+      "before": 144,
+      "after": 145
     }
   ]
 }
