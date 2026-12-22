@@ -31,7 +31,7 @@
     "note": null,
     "source": "Texas Comptroller of Public Accounts, Active Sales Tax Permit Holders (data.texas.gov)",
     "sourceUrl": "https://comptroller.texas.gov/taxes/sales/taxpayer-search.php",
-    "checkedAt": "2026-12-21T20:31:29.380Z"
+    "checkedAt": "2026-12-22T18:20:06.029Z"
   },
   {
     "state": "HI",
@@ -57,7 +57,7 @@
     "note": null,
     "source": "Hawaii Department of Taxation, Hawaii Tax Online, Search Tax Licenses",
     "sourceUrl": "https://hitax.hawaii.gov/_/",
-    "checkedAt": "2026-12-21T20:31:35.463Z"
+    "checkedAt": "2026-12-22T18:20:11.939Z"
   },
   {
     "state": "ID",
@@ -80,6 +80,6 @@
     "note": "Could not get an answer from the Idaho portal (Field \"/Permit type/i\" not found on the page). Not charged; try again later.",
     "source": "Idaho State Tax Commission TAP, Validate a Permit",
     "sourceUrl": "https://tap.tax.idaho.gov/_/",
-    "checkedAt": "2026-12-21T20:31:41.971Z"
+    "checkedAt": "2026-12-22T18:20:19.150Z"
   }
 ]
