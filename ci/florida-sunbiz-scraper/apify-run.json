@@ -1,10 +1,10 @@
 {
   "data": {
-    "id": "gAEF2FOYmIccyZbe5",
+    "id": "oL2apVV0JdSpyBsd7",
     "actId": "CMZgu5pK5biEMTPVc",
     "userId": "ejg6JY7N3cozjC5Ny",
-    "startedAt": "2026-12-22T17:59:14.338Z",
-    "finishedAt": "2026-12-22T18:00:54.878Z",
+    "startedAt": "2026-12-23T17:55:07.970Z",
+    "finishedAt": "2026-12-23T17:56:12.445Z",
     "status": "SUCCEEDED",
     "statusMessage": "Finished! Total 10 requests: 10 succeeded, 0 failed.",
     "isStatusMessageTerminal": true,
@@ -17,43 +17,43 @@
       "migrationCount": 0,
       "rebootCount": 0,
       "restartCount": 0,
-      "durationMillis": 100412,
+      "durationMillis": 64165,
       "resurrectCount": 0,
-      "runTimeSecs": 100.412,
+      "runTimeSecs": 64.165,
       "metamorph": 0,
-      "computeUnits": 0.05578444444444444,
-      "memAvgBytes": 692264048.70886,
-      "memMaxBytes": 937099264,
+      "computeUnits": 0.03564722222222222,
+      "memAvgBytes": 578752837.7397491,
+      "memMaxBytes": 960520192,
       "memCurrentBytes": 0,
-      "cpuAvgUsage": 21.74998999034334,
-      "cpuMaxUsage": 199.5978241745476,
+      "cpuAvgUsage": 27.969029181781202,
+      "cpuMaxUsage": 207.02570893191753,
       "cpuCurrentUsage": 0,
-      "netRxBytes": 2466011,
-      "netTxBytes": 255477
+      "netRxBytes": 2479802,
+      "netTxBytes": 241272
     },
     "options": {
       "build": "latest",
       "timeoutSecs": 900,
       "memoryMbytes": 2048,
-      "maxTotalChargeUsd": 4.663318,
+      "maxTotalChargeUsd": 4.641558,
       "maxItems": null,
       "isMaxTotalChargeUsdSetByUser": false,
       "diskMbytes": 4096
     },
-    "buildId": "sDQIDVcdUK6OUdVKs",
+    "buildId": "1VYikMOEPqQdDSMVR",
     "exitCode": 0,
-    "defaultKeyValueStoreId": "IpiR47beMrvAZTAcA",
-    "defaultDatasetId": "MKX8gZaTZVt7bNX2H",
-    "defaultRequestQueueId": "OkkbayJXlx3c6dvzw",
+    "defaultKeyValueStoreId": "somepq2c6x1QZ2sV2",
+    "defaultDatasetId": "a3MeW1NqTrRDQZcol",
+    "defaultRequestQueueId": "pxrk4K2q5Vj3uXuuq",
     "storageIds": {
       "keyValueStores": {
-        "default": "IpiR47beMrvAZTAcA"
+        "default": "somepq2c6x1QZ2sV2"
       },
       "datasets": {
-        "default": "MKX8gZaTZVt7bNX2H"
+        "default": "a3MeW1NqTrRDQZcol"
       },
       "requestQueues": {
-        "default": "OkkbayJXlx3c6dvzw"
+        "default": "pxrk4K2q5Vj3uXuuq"
       }
     },
     "pricingInfo": {
@@ -81,43 +81,43 @@
     },
     "standby": null,
     "generalAccess": "FOLLOW_USER_SETTING",
-    "buildNumber": "0.1.78",
-    "containerUrl": "https://qpiikwgdtbds.runs.apify.net",
+    "buildNumber": "0.1.79",
+    "containerUrl": "https://k4uiegdechxk.runs.apify.net",
     "usage": {
-      "ACTOR_COMPUTE_UNITS": 0.05578444444444444,
+      "ACTOR_COMPUTE_UNITS": 0.03564722222222222,
       "DATASET_READS": 0,
       "DATASET_WRITES": 8,
       "KEY_VALUE_STORE_READS": 1,
-      "KEY_VALUE_STORE_WRITES": 4,
+      "KEY_VALUE_STORE_WRITES": 5,
       "KEY_VALUE_STORE_LISTS": 0,
       "REQUEST_QUEUE_READS": 10,
       "REQUEST_QUEUE_WRITES": 40,
-      "DATA_TRANSFER_INTERNAL_GBYTES": 0.002090941183269024,
-      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0001928703859448433,
+      "DATA_TRANSFER_INTERNAL_GBYTES": 0.002169986255466938,
+      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.00018433574587106705,
       "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
       "PROXY_SERPS": 0,
       "PROXY_UNBLOCKER_UNITS": 0
     },
-    "usageTotalUsd": 0.007744682306433718,
+    "usageTotalUsd": 0.004996987178625332,
     "usageUsd": {
-      "ACTOR_COMPUTE_UNITS": 0.01115688888888889,
+      "ACTOR_COMPUTE_UNITS": 0.007129444444444444,
       "DATASET_READS": 0,
       "DATASET_WRITES": 0.00004,
       "KEY_VALUE_STORE_READS": 0.000005,
-      "KEY_VALUE_STORE_WRITES": 0.0002,
+      "KEY_VALUE_STORE_WRITES": 0.00025,
       "KEY_VALUE_STORE_LISTS": 0,
       "REQUEST_QUEUE_READS": 0.000039999999999999996,
       "REQUEST_QUEUE_WRITES": 0.0004,
-      "DATA_TRANSFER_INTERNAL_GBYTES": 0.0001045470591634512,
-      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000038574077188968664,
+      "DATA_TRANSFER_INTERNAL_GBYTES": 0.0001084993127733469,
+      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.00003686714917421341,
       "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
       "PROXY_SERPS": 0,
       "PROXY_UNBLOCKER_UNITS": 0
     },
-    "consoleUrl": "https://console.apify.com/view/runs/gAEF2FOYmIccyZbe5",
+    "consoleUrl": "https://console.apify.com/view/runs/oL2apVV0JdSpyBsd7",
     "output": {
-      "entities": "https://api.apify.com/v2/datasets/MKX8gZaTZVt7bNX2H/items?signature=MC4wLmJaWWxZWktDTlRBZnY3YWFzMkt0",
-      "entitiesCsv": "https://api.apify.com/v2/datasets/MKX8gZaTZVt7bNX2H/items?format=csv&signature=MC4wLmJaWWxZWktDTlRBZnY3YWFzMkt0"
+      "entities": "https://api.apify.com/v2/datasets/a3MeW1NqTrRDQZcol/items?signature=MC4wLjE3SEF5TWNJQzR0RmJNY3o0Ulliag",
+      "entitiesCsv": "https://api.apify.com/v2/datasets/a3MeW1NqTrRDQZcol/items?format=csv&signature=MC4wLjE3SEF5TWNJQzR0RmJNY3o0Ulliag"
     }
   }
 }

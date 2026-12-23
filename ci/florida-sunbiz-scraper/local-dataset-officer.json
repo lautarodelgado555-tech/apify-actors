@@ -68,7 +68,7 @@
     "matchedName": "SMITH, JOHN",
     "searchType": "officerOrRegisteredAgent",
     "searchTerm": "Smith John",
-    "scrapedAt": "2026-12-22T17:58:53.066Z"
+    "scrapedAt": "2026-12-23T17:54:48.751Z"
   },
   {
     "entityName": "FIRM-A-FORM INC",
@@ -121,69 +121,7 @@
     "matchedName": "SMITH, JOHN",
     "searchType": "officerOrRegisteredAgent",
     "searchTerm": "Smith John",
-    "scrapedAt": "2026-12-22T17:58:53.254Z"
-  },
-  {
-    "entityName": "F M E CONSTRUCTION, INC.",
-    "entityType": "Florida Profit Corporation",
-    "documentNumber": "341228",
-    "feiEin": "59-1288090",
-    "dateFiled": "02/06/1969",
-    "effectiveDate": null,
-    "state": "FL",
-    "status": "INACTIVE",
-    "lastEvent": "CANCEL FOR NON-PAYMENT",
-    "eventDateFiled": "09/03/1976",
-    "eventEffectiveDate": "NONE",
-    "principalAddress": "24 WEST ENID DRIVE, KEY BISCAYNE, FL 33149",
-    "principalAddressNotes": [
-      "Changed: 06/25/1974"
-    ],
-    "mailingAddress": "24 WEST ENID DRIVE, KEY BISCAYNE, FL 33149",
-    "mailingAddressNotes": [
-      "Changed: 06/25/1974"
-    ],
-    "registeredAgentName": "SMITH, JOHN",
-    "registeredAgentAddress": "24 WEST ENID DRIVE, KEY BISCAYNE, FL 33149",
-    "registeredAgentNotes": [],
-    "officerSectionTitle": "Officer/Director Detail",
-    "officers": [
-      {
-        "title": "PD",
-        "name": "MURRAY, KENNETH",
-        "address": "ATLANTA, GA"
-      },
-      {
-        "title": "VD",
-        "name": "MURRAY, LYLE",
-        "address": "KEY BISCAYNE, FL"
-      },
-      {
-        "title": "SD",
-        "name": "SMITH, JOHN",
-        "address": "NORTH MIAMI, FL"
-      }
-    ],
-    "annualReports": [
-      {
-        "reportYear": 1974,
-        "filedDate": "07/19/1974"
-      }
-    ],
-    "documents": [],
-    "eventHistoryUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/EventHistory?aggregateId=domp-341228-ba3036f6-930c-4505-9c42-21e4edef1263&entityId=341228&CurrentPage=0&SearchTerm=Smith%20John&InquiryType=OfficerRegisteredAgentName&inquiryDirectionType=CurrentList&SearchNameOrder=SMITHJOHN%203412280&ListNameOrder=SMITHJOHN%201871892",
-    "sunbizUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=OfficerRegisteredAgentName&directionType=Initial&searchNameOrder=SMITHJOHN+3412280&aggregateId=domp-341228-ba3036f6-930c-4505-9c42-21e4edef1263",
-    "lastAnnualReportYear": 1974,
-    "annualReportCurrent": null,
-    "annualReportStatus": "not_applicable_inactive",
-    "annualReportDueDate": null,
-    "lateFeeApplies": false,
-    "dissolutionDeadline": null,
-    "nextAnnualReportWindow": null,
-    "matchedName": "SMITH, JOHN",
-    "searchType": "officerOrRegisteredAgent",
-    "searchTerm": "Smith John",
-    "scrapedAt": "2026-12-22T17:58:53.735Z"
+    "scrapedAt": "2026-12-23T17:54:48.997Z"
   },
   {
     "entityName": "PERFORMANCE CHEMICAL, INC.",
@@ -254,6 +192,68 @@
     "matchedName": "SMITH JOHN",
     "searchType": "officerOrRegisteredAgent",
     "searchTerm": "Smith John",
-    "scrapedAt": "2026-12-22T17:58:53.871Z"
+    "scrapedAt": "2026-12-23T17:54:49.591Z"
+  },
+  {
+    "entityName": "F M E CONSTRUCTION, INC.",
+    "entityType": "Florida Profit Corporation",
+    "documentNumber": "341228",
+    "feiEin": "59-1288090",
+    "dateFiled": "02/06/1969",
+    "effectiveDate": null,
+    "state": "FL",
+    "status": "INACTIVE",
+    "lastEvent": "CANCEL FOR NON-PAYMENT",
+    "eventDateFiled": "09/03/1976",
+    "eventEffectiveDate": "NONE",
+    "principalAddress": "24 WEST ENID DRIVE, KEY BISCAYNE, FL 33149",
+    "principalAddressNotes": [
+      "Changed: 06/25/1974"
+    ],
+    "mailingAddress": "24 WEST ENID DRIVE, KEY BISCAYNE, FL 33149",
+    "mailingAddressNotes": [
+      "Changed: 06/25/1974"
+    ],
+    "registeredAgentName": "SMITH, JOHN",
+    "registeredAgentAddress": "24 WEST ENID DRIVE, KEY BISCAYNE, FL 33149",
+    "registeredAgentNotes": [],
+    "officerSectionTitle": "Officer/Director Detail",
+    "officers": [
+      {
+        "title": "PD",
+        "name": "MURRAY, KENNETH",
+        "address": "ATLANTA, GA"
+      },
+      {
+        "title": "VD",
+        "name": "MURRAY, LYLE",
+        "address": "KEY BISCAYNE, FL"
+      },
+      {
+        "title": "SD",
+        "name": "SMITH, JOHN",
+        "address": "NORTH MIAMI, FL"
+      }
+    ],
+    "annualReports": [
+      {
+        "reportYear": 1974,
+        "filedDate": "07/19/1974"
+      }
+    ],
+    "documents": [],
+    "eventHistoryUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/EventHistory?aggregateId=domp-341228-ba3036f6-930c-4505-9c42-21e4edef1263&entityId=341228&CurrentPage=0&SearchTerm=Smith%20John&InquiryType=OfficerRegisteredAgentName&inquiryDirectionType=CurrentList&SearchNameOrder=SMITHJOHN%203412280&ListNameOrder=SMITHJOHN%201871892",
+    "sunbizUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=OfficerRegisteredAgentName&directionType=Initial&searchNameOrder=SMITHJOHN+3412280&aggregateId=domp-341228-ba3036f6-930c-4505-9c42-21e4edef1263",
+    "lastAnnualReportYear": 1974,
+    "annualReportCurrent": null,
+    "annualReportStatus": "not_applicable_inactive",
+    "annualReportDueDate": null,
+    "lateFeeApplies": false,
+    "dissolutionDeadline": null,
+    "nextAnnualReportWindow": null,
+    "matchedName": "SMITH, JOHN",
+    "searchType": "officerOrRegisteredAgent",
+    "searchTerm": "Smith John",
+    "scrapedAt": "2026-12-23T17:54:49.732Z"
   }
 ]
