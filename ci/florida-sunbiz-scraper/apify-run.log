@@ -1,16 +1,14 @@
-2026-12-25T17:45:46.916Z ACTOR: Pulling container image of build Ay1iXX0sc3R8daIrn from registry.
-2026-12-25T17:45:58.860Z ACTOR: Creating container.
-2026-12-25T17:45:58.946Z ACTOR: Starting container.
-2026-12-25T17:45:58.948Z ACTOR: Running under "LIMITED_PERMISSIONS".
-2026-12-25T17:45:59.118Z Running on architecture: x86_64
-2026-12-25T17:45:59.128Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
-2026-12-25T17:46:00.994Z INFO  System info {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.24.0"}
-2026-12-25T17:46:01.716Z INFO  PlaywrightCrawler: Starting the crawler.
-2026-12-25T17:46:25.437Z INFO  "Publix Super Markets": 0 saved, 2 in flight (end of matches)
-2026-12-25T17:46:25.536Z INFO  "Acme": 0 saved, 6 in flight
-2026-12-25T17:47:01.734Z INFO  PlaywrightCrawler:Statistics: PlaywrightCrawler request statistics: {"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":9638,"requestsFinishedPerMinute":8,"requestsFailedPerMinute":0,"requestTotalDurationMillis":77101,"requestsTotal":8,"crawlerRuntimeMillis":60348,"retryHistogram":[8]}
-2026-12-25T17:47:01.941Z INFO  PlaywrightCrawler:AutoscaledPool: state {"currentConcurrency":1,"desiredConcurrency":1,"systemStatus":{"isSystemIdle":false,"memInfo":{"isOverloaded":false,"limitRatio":0.2,"actualRatio":0},"eventLoopInfo":{"isOverloaded":false,"limitRatio":0.6,"actualRatio":0.1},"cpuInfo":{"isOverloaded":true,"limitRatio":0.4,"actualRatio":0.794},"clientInfo":{"isOverloaded":false,"limitRatio":0.3,"actualRatio":0}}}
-2026-12-25T17:47:07.559Z INFO  PlaywrightCrawler: All requests from the queue have been processed, the crawler will shut down.
-2026-12-25T17:47:09.344Z INFO  PlaywrightCrawler: Final request statistics: {"requestsFinished":10,"requestsFailed":0,"retryHistogram":[10],"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":8701,"requestsFinishedPerMinute":9,"requestsFailedPerMinute":0,"requestTotalDurationMillis":87013,"requestsTotal":10,"crawlerRuntimeMillis":67958}
-2026-12-25T17:47:09.365Z INFO  PlaywrightCrawler: Finished! Total 10 requests: 10 succeeded, 0 failed. {"terminal":true}
-2026-12-25T17:47:09.368Z INFO  Done. 8 entities saved for 2 search term(s).
+2026-12-26T16:52:33.269Z ACTOR: Pulling container image of build PllfvsK8Ra3yfZ9fD from registry.
+2026-12-26T16:52:43.092Z ACTOR: Creating container.
+2026-12-26T16:52:43.160Z ACTOR: Starting container.
+2026-12-26T16:52:43.161Z ACTOR: Running under "LIMITED_PERMISSIONS".
+2026-12-26T16:52:43.223Z Running on architecture: x86_64
+2026-12-26T16:52:43.224Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
+2026-12-26T16:52:44.621Z INFO  System info {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.24.0"}
+2026-12-26T16:52:45.170Z INFO  PlaywrightCrawler: Starting the crawler.
+2026-12-26T16:52:49.786Z INFO  "Publix Super Markets": 0 saved, 2 in flight (end of matches)
+2026-12-26T16:52:49.859Z INFO  "Acme": 0 saved, 6 in flight
+2026-12-26T16:53:25.140Z INFO  PlaywrightCrawler: All requests from the queue have been processed, the crawler will shut down.
+2026-12-26T16:53:26.742Z INFO  PlaywrightCrawler: Final request statistics: {"requestsFinished":10,"requestsFailed":0,"retryHistogram":[10],"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":4835,"requestsFinishedPerMinute":14,"requestsFailedPerMinute":0,"requestTotalDurationMillis":48350,"requestsTotal":10,"crawlerRuntimeMillis":41878}
+2026-12-26T16:53:26.744Z INFO  PlaywrightCrawler: Finished! Total 10 requests: 10 succeeded, 0 failed. {"terminal":true}
+2026-12-26T16:53:26.749Z INFO  Done. 8 entities saved for 2 search term(s).
