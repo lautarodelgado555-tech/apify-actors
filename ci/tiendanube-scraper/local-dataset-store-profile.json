@@ -1,5 +1,37 @@
 [
   {
+    "url": "https://peek-store.com",
+    "domain": "peek-store.com",
+    "name": "Peek Store",
+    "platform": "tiendanube",
+    "country": "MX",
+    "currency": "MXN",
+    "language": "es",
+    "description": "Comprá productos de Peek Store por internet. Tenemos by charles ans, peek kiddos, colabs by peek, exclusive peek, accesorios peek y más. Hacé tu pedido y pagalo online",
+    "logo": "https://d1a9qnv764bsoo.cloudfront.net/stores/003/780/562/themes/common/logo-2354907205025270730-1770258092-1c452e891931f5851a7f31b95ef6c9a51770258092.png?0",
+    "emails": [
+      "peekstoremx@gmail.com"
+    ],
+    "phones": [],
+    "whatsapp": [
+      "+523315301476"
+    ],
+    "instagram": "https://instagram.com/peekstoremx",
+    "facebook": "https://www.facebook.com/share/1EJN3WwscS",
+    "tiktok": null,
+    "youtube": null,
+    "twitter": null,
+    "pinterest": null,
+    "linkedin": null,
+    "businessName": null,
+    "businessAddress": null,
+    "productCount": 44,
+    "lastProductUpdate": "2026-12-25T01:12:07.000Z",
+    "createdAt": "2023-10-01T02:18:01.000Z",
+    "engine": "next",
+    "scrapedAt": "2026-12-26T16:59:21.524Z"
+  },
+  {
     "url": "https://dailyskincaremx.com",
     "domain": "dailyskincaremx.com",
     "name": "Dailyskincaremx",
@@ -31,39 +63,7 @@
     "lastProductUpdate": "2026-12-19T02:27:11.000Z",
     "createdAt": null,
     "engine": "classic",
-    "scrapedAt": "2026-12-25T17:57:48.963Z"
-  },
-  {
-    "url": "https://peek-store.com",
-    "domain": "peek-store.com",
-    "name": "Peek Store",
-    "platform": "tiendanube",
-    "country": "MX",
-    "currency": "MXN",
-    "language": "es",
-    "description": "Comprá productos de Peek Store por internet. Tenemos by charles ans, peek kiddos, colabs by peek, exclusive peek, accesorios peek y más. Hacé tu pedido y pagalo online",
-    "logo": "https://d1a9qnv764bsoo.cloudfront.net/stores/003/780/562/themes/common/logo-2354907205025270730-1770258092-1c452e891931f5851a7f31b95ef6c9a51770258092.png?0",
-    "emails": [
-      "peekstoremx@gmail.com"
-    ],
-    "phones": [],
-    "whatsapp": [
-      "+523315301476"
-    ],
-    "instagram": "https://instagram.com/peekstoremx",
-    "facebook": "https://www.facebook.com/share/1EJN3WwscS",
-    "tiktok": null,
-    "youtube": null,
-    "twitter": null,
-    "pinterest": null,
-    "linkedin": null,
-    "businessName": null,
-    "businessAddress": null,
-    "productCount": 44,
-    "lastProductUpdate": "2026-12-20T17:23:12.000Z",
-    "createdAt": "2023-10-01T02:18:01.000Z",
-    "engine": "next",
-    "scrapedAt": "2026-12-25T17:57:49.306Z"
+    "scrapedAt": "2026-12-26T16:59:21.846Z"
   },
   {
     "url": "https://cocora.mitiendanube.com",
@@ -97,7 +97,7 @@
     "lastProductUpdate": "2024-11-13T21:19:44.000Z",
     "createdAt": null,
     "engine": "classic",
-    "scrapedAt": "2026-12-25T17:57:49.871Z"
+    "scrapedAt": "2026-12-26T16:59:22.455Z"
   },
   {
     "url": "https://www.vegpet.com.br",
@@ -128,9 +128,9 @@
     "businessName": null,
     "businessAddress": null,
     "productCount": 150,
-    "lastProductUpdate": "2026-12-24T13:00:18.000Z",
+    "lastProductUpdate": "2026-12-25T22:35:32.000Z",
     "createdAt": null,
     "engine": "classic",
-    "scrapedAt": "2026-12-25T17:57:50.339Z"
+    "scrapedAt": "2026-12-26T16:59:22.952Z"
   }
 ]
