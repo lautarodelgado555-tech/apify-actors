@@ -52,7 +52,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-12-19T02:27:11.000Z",
-    "scrapedAt": "2026-12-26T16:58:46.116Z"
+    "scrapedAt": "2026-12-27T17:30:24.531Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/skin1004-madagascar-centella-tea-trica-purifying-toner-mfb0x/",
@@ -116,130 +116,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:44:27.000Z",
-    "scrapedAt": "2026-12-26T16:58:46.448Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/good-molecules-niacinamide-serum-1ooo1/",
-    "productId": 357886084,
-    "name": "Good Molecules Niacinamide Serum",
-    "brand": "GOOD MOLECULES",
-    "description": "Good Molecules Niacinamide Serum es un tratamiento facial ligero y accesible, formulado con 10% de Niacinamida (Vitamina B3) para mejorar la textura, unificar el tono y minimizar poros. Acción Principal: Regula la producción de sebo, reduce la apariencia de poros dilatados, calma rojeces y atenúa manchas por acné o sol. Ingredientes Clave: 10% Niacinamida: Concentración efectiva para tratar imperfecciones sin ser excesivamente irritante para la mayoría. Glicerina y Betaína: Aportan hidratación ligera para evitar la resequedad. Tocoferol (Vitamina E): Antioxidante que protege la barrera cutánea. 30ml",
-    "categories": [
-      "Marcas",
-      "Good Molecules"
-    ],
-    "tags": [
-      "Good Molecules Niacinamide Serum es un tratamiento facial ligero y accesible",
-      "formulado con 10% de Niacinamida (Vitamina B3) para mejorar la textura",
-      "unificar el tono y minimizar poros."
-    ],
-    "price": 320,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 320,
-    "priceMax": 320,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 26.67,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 3,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1566281542,
-        "sku": null,
-        "price": 320,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 3,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-niacinamide-baacf53bff1565c85e17851772043997-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-niacinamide-baacf53bff1565c85e17851772043997-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-niacinamide-baacf53bff1565c85e17851772043997-1024-1024.webp",
-    "weightKg": 0.05,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:38:33.000Z",
-    "scrapedAt": "2026-12-26T16:58:46.786Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/good-molecules-yerba-mate-wake-up-eye-gel-1xgd0/",
-    "productId": 357888733,
-    "name": "Good Molecules Yerba Mate Wake Up Eye Gel",
-    "brand": "GOOD MOLECULES",
-    "description": "Good Molecules Yerba Mate Wake Up Eye Gel es un contorno de ojos en gel diseñado para despertar la mirada, reducir la hinchazón matutina y proporcionar hidratación ligera sin sensación grasa. Extracto de Yerba Mate: Rico en antioxidantes, polifenoles y cafeína natural. Protege contra el daño oxidativo y ayuda a desinflamar la zona. Cafeína y Acetil Tetrapéptido-5: Trabajan en sinergia para estimular la microcirculación, reducir la retención de líquidos y disminuir visiblemente las bolsas y la hinchazón. 3 Tipos de Ácido Hialurónico: (Alto, bajo y hidrolizado) para hidratar en diferentes capas, rellenar líneas finas de deshidratación y suavizar la textura. Textura: Gel acuoso, transparente y de rápida absorción. Deja un acabado fresco y no migra bajo el maquillaje. 15ml",
-    "categories": [
-      "Marcas",
-      "Good Molecules"
-    ],
-    "tags": [
-      "Good Molecules Yerba Mate Wake Up Eye Gel es un contorno de ojos en gel diseñado para despertar la mirada",
-      "reducir la hinchazón matutina y proporcionar hidratación ligera sin sensación grasa."
-    ],
-    "price": 320,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 320,
-    "priceMax": 320,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 26.67,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 2,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1566294458,
-        "sku": null,
-        "price": 320,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 2,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-yerba-mate-a79ec4173d733d5e9217851780588099-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-yerba-mate-a79ec4173d733d5e9217851780588099-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-yerba-mate-a79ec4173d733d5e9217851780588099-1024-1024.webp",
-    "weightKg": 0.03,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:38:25.000Z",
-    "scrapedAt": "2026-12-26T16:58:47.477Z"
+    "scrapedAt": "2026-12-27T17:30:24.740Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/good-molecules-hyaluronic-acid-serum-nxme8/",
@@ -301,7 +178,69 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:38:28.000Z",
-    "scrapedAt": "2026-12-26T16:58:47.551Z"
+    "scrapedAt": "2026-12-27T17:30:25.026Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/good-molecules-niacinamide-serum-1ooo1/",
+    "productId": 357886084,
+    "name": "Good Molecules Niacinamide Serum",
+    "brand": "GOOD MOLECULES",
+    "description": "Good Molecules Niacinamide Serum es un tratamiento facial ligero y accesible, formulado con 10% de Niacinamida (Vitamina B3) para mejorar la textura, unificar el tono y minimizar poros. Acción Principal: Regula la producción de sebo, reduce la apariencia de poros dilatados, calma rojeces y atenúa manchas por acné o sol. Ingredientes Clave: 10% Niacinamida: Concentración efectiva para tratar imperfecciones sin ser excesivamente irritante para la mayoría. Glicerina y Betaína: Aportan hidratación ligera para evitar la resequedad. Tocoferol (Vitamina E): Antioxidante que protege la barrera cutánea. 30ml",
+    "categories": [
+      "Marcas",
+      "Good Molecules"
+    ],
+    "tags": [
+      "Good Molecules Niacinamide Serum es un tratamiento facial ligero y accesible",
+      "formulado con 10% de Niacinamida (Vitamina B3) para mejorar la textura",
+      "unificar el tono y minimizar poros."
+    ],
+    "price": 320,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 320,
+    "priceMax": 320,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 26.67,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 3,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1566281542,
+        "sku": null,
+        "price": 320,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-niacinamide-baacf53bff1565c85e17851772043997-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-niacinamide-baacf53bff1565c85e17851772043997-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-niacinamide-baacf53bff1565c85e17851772043997-1024-1024.webp",
+    "weightKg": 0.05,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:38:33.000Z",
+    "scrapedAt": "2026-12-27T17:30:25.083Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/svr-sebiaclear-tratamiento-mat-pores-con-el-gel-moussant-1jv25/",
@@ -361,7 +300,68 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:38:16.000Z",
-    "scrapedAt": "2026-12-26T16:58:47.821Z"
+    "scrapedAt": "2026-12-27T17:30:25.583Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/good-molecules-yerba-mate-wake-up-eye-gel-1xgd0/",
+    "productId": 357888733,
+    "name": "Good Molecules Yerba Mate Wake Up Eye Gel",
+    "brand": "GOOD MOLECULES",
+    "description": "Good Molecules Yerba Mate Wake Up Eye Gel es un contorno de ojos en gel diseñado para despertar la mirada, reducir la hinchazón matutina y proporcionar hidratación ligera sin sensación grasa. Extracto de Yerba Mate: Rico en antioxidantes, polifenoles y cafeína natural. Protege contra el daño oxidativo y ayuda a desinflamar la zona. Cafeína y Acetil Tetrapéptido-5: Trabajan en sinergia para estimular la microcirculación, reducir la retención de líquidos y disminuir visiblemente las bolsas y la hinchazón. 3 Tipos de Ácido Hialurónico: (Alto, bajo y hidrolizado) para hidratar en diferentes capas, rellenar líneas finas de deshidratación y suavizar la textura. Textura: Gel acuoso, transparente y de rápida absorción. Deja un acabado fresco y no migra bajo el maquillaje. 15ml",
+    "categories": [
+      "Marcas",
+      "Good Molecules"
+    ],
+    "tags": [
+      "Good Molecules Yerba Mate Wake Up Eye Gel es un contorno de ojos en gel diseñado para despertar la mirada",
+      "reducir la hinchazón matutina y proporcionar hidratación ligera sin sensación grasa."
+    ],
+    "price": 320,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 320,
+    "priceMax": 320,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 26.67,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 2,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1566294458,
+        "sku": null,
+        "price": 320,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 2,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-yerba-mate-a79ec4173d733d5e9217851780588099-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-yerba-mate-a79ec4173d733d5e9217851780588099-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/good-molecules-yerba-mate-a79ec4173d733d5e9217851780588099-1024-1024.webp",
+    "weightKg": 0.03,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:38:25.000Z",
+    "scrapedAt": "2026-12-27T17:30:25.641Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/haruharu-wonder-black-rice-moisture-airyfit-daily-sunscreen-spf50-pa-yxcz1/",
@@ -424,7 +424,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:31:46.000Z",
-    "scrapedAt": "2026-12-26T16:58:48.154Z"
+    "scrapedAt": "2026-12-27T17:30:26.054Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/cerave-locion-protectora-invisible-hidratante-spf50-7k7sa/",
@@ -484,7 +484,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:31:35.000Z",
-    "scrapedAt": "2026-12-26T16:58:48.769Z"
+    "scrapedAt": "2026-12-27T17:30:26.261Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/cantabria-labs-heliocare-360-water-gel-color-beige-spf-50-13ndc/",
@@ -545,7 +545,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:31:33.000Z",
-    "scrapedAt": "2026-12-26T16:58:48.810Z"
+    "scrapedAt": "2026-12-27T17:30:26.600Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/vichy-dermablend-base-correctora-fluida-spf-28-tono-30-beige-12rq3/",
@@ -608,7 +608,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:31:28.000Z",
-    "scrapedAt": "2026-12-26T16:58:49.077Z"
+    "scrapedAt": "2026-12-27T17:30:27.044Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/vichy-dermablend-3d-correction-spf-25-tono-15-opal-l2h4p/",
@@ -669,7 +669,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:31:25.000Z",
-    "scrapedAt": "2026-12-26T16:58:49.467Z"
+    "scrapedAt": "2026-12-27T17:30:27.370Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/skin1004-madagascar-centella-teca-cream-9d9tf/",
@@ -732,7 +732,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:31:23.000Z",
-    "scrapedAt": "2026-12-26T16:58:49.826Z"
+    "scrapedAt": "2026-12-27T17:30:27.594Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/purito-seoul-best-kit-1qc7p/",
@@ -792,7 +792,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:31:02.000Z",
-    "scrapedAt": "2026-12-26T16:58:50.260Z"
+    "scrapedAt": "2026-12-27T17:30:28.453Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/roc-retinol-correxion-deep-wrinkle-night-cream-bc2pt/",
@@ -853,7 +853,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:29:39.000Z",
-    "scrapedAt": "2026-12-26T16:58:50.448Z"
+    "scrapedAt": "2026-12-27T17:30:28.732Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/vanicream-daily-facial-moisturizer-with-hyaluronic-acid-ceramides-pufqs/",
@@ -913,7 +913,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:29:35.000Z",
-    "scrapedAt": "2026-12-26T16:58:50.778Z"
+    "scrapedAt": "2026-12-27T17:30:29.001Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/eucerin-anti-pigment-locion-corporal-diaria-2istb/",
@@ -973,7 +973,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:29:31.000Z",
-    "scrapedAt": "2026-12-26T16:58:51.109Z"
+    "scrapedAt": "2026-12-27T17:30:29.316Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/natures-bounty-optimal-solutions-hair-skin-nails-gummies-lhpuw/",
@@ -1028,7 +1028,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:29:27.000Z",
-    "scrapedAt": "2026-12-26T16:58:51.411Z"
+    "scrapedAt": "2026-12-27T17:30:29.708Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/natures-bounty-optimal-solutions-hair-skin-nails-gummies-advancded-1df5v/",
@@ -1083,7 +1083,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:29:24.000Z",
-    "scrapedAt": "2026-12-26T16:58:51.773Z"
+    "scrapedAt": "2026-12-27T17:30:30.016Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/the-ordinary-glycolic-acid-7-toning-solution-1xa43/",
@@ -1141,7 +1141,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:29:19.000Z",
-    "scrapedAt": "2026-12-26T16:58:52.361Z"
+    "scrapedAt": "2026-12-27T17:30:30.319Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/loreal-paris-infallible-3-second-setting-mist-1jafb/",
@@ -1199,65 +1199,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:29:13.000Z",
-    "scrapedAt": "2026-12-26T16:58:52.434Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/sephora-favorites-mini-holiday-must-haves-value-set-fferj/",
-    "productId": 374538929,
-    "name": "Sephora Favorites – Mini Holiday Must-Haves Value Set",
-    "brand": "SEPHORA",
-    "description": "Set edición limitada de 5 piezas con esenciales de maquillaje y skincare en tamaños de viaje, perfecto para llevar contigo. 1 Benefit Cosmetics 24-HR Brow Setter Clear Brow Gel con efecto laminación Mini (3.5 mL) 2 LANEIGE Glaze Craze Tinted Polypeptide Lip Serum en Strawberry Sprinkles Full size (12 g) 3 Peace Out Skincare Salicylic Acid & Hydrocolloid Acne Healing Pimple Patches (10 dots) Mini 4 Rare Beauty by Selena Gomez Soft Pinch Liquid Blush Mini (3.2 mL) 5 Yves Saint Laurent Lash Latex Sculpting & Lengthening Mascara en Sculpted Black Deluxe (2 mL)",
-    "categories": [
-      "Marcas",
-      "Otras marcas"
-    ],
-    "tags": [],
-    "price": 890,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 890,
-    "priceMax": 890,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 74.17,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 1,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1620083352,
-        "sku": null,
-        "price": 890,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-must-have-values-4d03d49d5ed361170117921057939711-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-must-have-values-4d03d49d5ed361170117921057939711-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-must-have-values-4d03d49d5ed361170117921057939711-1024-1024.webp",
-    "weightKg": 0.3,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:29:08.000Z",
-    "scrapedAt": "2026-12-26T16:58:52.845Z"
+    "scrapedAt": "2026-12-27T17:30:30.656Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/difeel-rosemary-mint-premium-hair-oil-infused-with-biotin-1maf9/",
@@ -1315,62 +1257,65 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:29:00.000Z",
-    "scrapedAt": "2026-12-26T16:58:53.126Z"
+    "scrapedAt": "2026-12-27T17:30:30.926Z"
   },
   {
-    "url": "https://dailyskincaremx.com/productos/eqqualberry-glow-filter-vitamin-illuminating-serum-yodpt/",
-    "productId": 374540487,
-    "name": "EQQUALBERRY Glow Filter – Vitamin Illuminating Serum",
-    "brand": "EQQUALBERRY",
-    "description": "EQQUALBERRY Glow Filter – Vitamin Illuminating Serum – Sérum iluminador coreano de alta concentración que actúa sobre las manchas oscuras y el tono desigual de la piel, con una fórmula suave apta incluso para pieles sensibles. Acerola al 40% (400,000 ppm) Fuente natural de Vitamina C — 8x más que el limón, 127x más que la manzana Niacinamida 4% Ilumina, unifica tono, minimiza poros y fortalece la barrera cutánea Arbutina Previene la formación de manchas y atenúa la pigmentación existente Ácido Tranexámico (TXA) Combate manchas oscuras en múltiples etapas 30 ml",
-    "categories": [],
+    "url": "https://dailyskincaremx.com/productos/sephora-favorites-mini-holiday-must-haves-value-set-fferj/",
+    "productId": 374538929,
+    "name": "Sephora Favorites – Mini Holiday Must-Haves Value Set",
+    "brand": "SEPHORA",
+    "description": "Set edición limitada de 5 piezas con esenciales de maquillaje y skincare en tamaños de viaje, perfecto para llevar contigo. 1 Benefit Cosmetics 24-HR Brow Setter Clear Brow Gel con efecto laminación Mini (3.5 mL) 2 LANEIGE Glaze Craze Tinted Polypeptide Lip Serum en Strawberry Sprinkles Full size (12 g) 3 Peace Out Skincare Salicylic Acid & Hydrocolloid Acne Healing Pimple Patches (10 dots) Mini 4 Rare Beauty by Selena Gomez Soft Pinch Liquid Blush Mini (3.2 mL) 5 Yves Saint Laurent Lash Latex Sculpting & Lengthening Mascara en Sculpted Black Deluxe (2 mL)",
+    "categories": [
+      "Marcas",
+      "Otras marcas"
+    ],
     "tags": [],
-    "price": 550,
+    "price": 890,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 550,
-    "priceMax": 550,
+    "priceMin": 890,
+    "priceMax": 890,
     "currency": "MXN",
     "installments": {
       "maxInstallments": 24,
       "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 45.83,
+      "interestFreeInstallmentValue": 74.17,
       "processor": "PayPal"
     },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 2,
+    "stockTotal": 1,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 1,
     "variants": [
       {
-        "id": 1620088817,
+        "id": 1620083352,
         "sku": null,
-        "price": 550,
+        "price": 890,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 2,
+        "stock": 1,
         "available": true,
         "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/equalberry-serum-vitamin-a12dbcde530cb9d81917921064762661-1024-1024.webp"
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-must-have-values-4d03d49d5ed361170117921057939711-1024-1024.webp"
       }
     ],
     "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/equalberry-serum-vitamin-a12dbcde530cb9d81917921064762661-1024-1024.webp"
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-must-have-values-4d03d49d5ed361170117921057939711-1024-1024.webp"
     ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/equalberry-serum-vitamin-a12dbcde530cb9d81917921064762661-1024-1024.webp",
-    "weightKg": 0.05,
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-must-have-values-4d03d49d5ed361170117921057939711-1024-1024.webp",
+    "weightKg": 0.3,
     "storeName": "Dailyskincaremx",
     "storeDomain": "dailyskincaremx.com",
     "country": "MX",
     "language": "es_MX",
     "platform": "tiendanube",
     "engine": "classic",
-    "lastModified": "2026-11-12T19:28:57.000Z",
-    "scrapedAt": "2026-12-26T16:58:53.482Z"
+    "lastModified": "2026-11-12T19:29:08.000Z",
+    "scrapedAt": "2026-12-27T17:30:31.003Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/elizavecca-cer-100-collagen-coating-hair-a-muscle-essence-1chrn/",
@@ -1428,7 +1373,62 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:28:56.000Z",
-    "scrapedAt": "2026-12-26T16:58:53.794Z"
+    "scrapedAt": "2026-12-27T17:30:31.694Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/eqqualberry-glow-filter-vitamin-illuminating-serum-yodpt/",
+    "productId": 374540487,
+    "name": "EQQUALBERRY Glow Filter – Vitamin Illuminating Serum",
+    "brand": "EQQUALBERRY",
+    "description": "EQQUALBERRY Glow Filter – Vitamin Illuminating Serum – Sérum iluminador coreano de alta concentración que actúa sobre las manchas oscuras y el tono desigual de la piel, con una fórmula suave apta incluso para pieles sensibles. Acerola al 40% (400,000 ppm) Fuente natural de Vitamina C — 8x más que el limón, 127x más que la manzana Niacinamida 4% Ilumina, unifica tono, minimiza poros y fortalece la barrera cutánea Arbutina Previene la formación de manchas y atenúa la pigmentación existente Ácido Tranexámico (TXA) Combate manchas oscuras en múltiples etapas 30 ml",
+    "categories": [],
+    "tags": [],
+    "price": 550,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 550,
+    "priceMax": 550,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 45.83,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 2,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1620088817,
+        "sku": null,
+        "price": 550,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 2,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/equalberry-serum-vitamin-a12dbcde530cb9d81917921064762661-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/equalberry-serum-vitamin-a12dbcde530cb9d81917921064762661-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/equalberry-serum-vitamin-a12dbcde530cb9d81917921064762661-1024-1024.webp",
+    "weightKg": 0.05,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:28:57.000Z",
+    "scrapedAt": "2026-12-27T17:30:31.766Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/difeel-biotin-premium-hair-oil-1n3jk/",
@@ -1486,7 +1486,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:28:51.000Z",
-    "scrapedAt": "2026-12-26T16:58:54.434Z"
+    "scrapedAt": "2026-12-27T17:30:32.356Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/moev-annurcatin-treatment-1d9un/",
@@ -1544,7 +1544,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:28:46.000Z",
-    "scrapedAt": "2026-12-26T16:58:54.491Z"
+    "scrapedAt": "2026-12-27T17:30:32.660Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/moev-annurcatin-hair-tonic-1nsq3/",
@@ -1602,7 +1602,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:28:44.000Z",
-    "scrapedAt": "2026-12-26T16:58:54.779Z"
+    "scrapedAt": "2026-12-27T17:30:32.978Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/bath-body-works-strawberry-bite-gentle-clean-foaming-hand-soap-17je5/",
@@ -1660,65 +1660,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:28:40.000Z",
-    "scrapedAt": "2026-12-26T16:58:55.016Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/bath-body-works-japanese-cherry-blossom-gentle-clean-foaming-hand-soap-ax43z/",
-    "productId": 374556149,
-    "name": "Bath & Body Works JAPANESE CHERRY BLOSSOM – Gentle & Clean Foaming Hand Soap",
-    "brand": "Bath &amp; Body Works ",
-    "description": "Jabón de manos espumoso con un aroma floral-frutal sofisticado y atemporal, descrito por la marca como \"el vestido negro de las fragancias\". Limpia eficazmente sin resecar, dejando las manos suaves y perfumadas como un jardín de primavera. Salida Flor de cerezo japonés Corazón Pera asiática crujiente + pétalos frescos de mimosa Fondo Jazmín blanco + sándalo rosado (blushing sandalwood) Vitamina E: protege y suaviza Extracto de Mantequilla de Karité: hidrata y nutre Aloe Vera: calma e hidrata 259ml",
-    "categories": [
-      "Marcas",
-      "Bath & Body Works"
-    ],
-    "tags": [],
-    "price": 200,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 200,
-    "priceMax": 200,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 16.67,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 2,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1620138202,
-        "sku": "",
-        "price": 200,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 2,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-japanese-cherry-blossom-ea91a74309c06eca6717921107552003-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-japanese-cherry-blossom-ea91a74309c06eca6717921107552003-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-japanese-cherry-blossom-ea91a74309c06eca6717921107552003-1024-1024.webp",
-    "weightKg": 0.3,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:28:35.000Z",
-    "scrapedAt": "2026-12-26T16:58:55.586Z"
+    "scrapedAt": "2026-12-27T17:30:33.290Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/bath-body-works-mahogany-teakwood-gentle-clean-foaming-hand-soap-4l475/",
@@ -1776,14 +1718,14 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:28:38.000Z",
-    "scrapedAt": "2026-12-26T16:58:55.711Z"
+    "scrapedAt": "2026-12-27T17:30:33.579Z"
   },
   {
-    "url": "https://dailyskincaremx.com/productos/bath-body-works-wrapped-in-spice-gentle-clean-foaming-hand-soap-1s65f/",
-    "productId": 374556875,
-    "name": "Bath & Body Works WRAPPED IN SPICE – Gentle & Clean Foaming Hand Soap",
+    "url": "https://dailyskincaremx.com/productos/bath-body-works-japanese-cherry-blossom-gentle-clean-foaming-hand-soap-ax43z/",
+    "productId": 374556149,
+    "name": "Bath & Body Works JAPANESE CHERRY BLOSSOM – Gentle & Clean Foaming Hand Soap",
     "brand": "Bath &amp; Body Works ",
-    "description": "Jabón de manos espumoso con un aroma dulce, amaderado y a té, descrito por la marca como \"un abrazo acogedor de té infusionado y maderas dulces\". Limpia eficazmente sin resecar, dejando las manos suaves y perfumadas con calidez otoñal. Salida Té infusionado (steeped tea) Corazón Maderas dulces (sweet woods) Fondo Especias cálidas Vitamina E: protege y suaviza Extracto de Mantequilla de Karité: hidrata y nutre Aloe Vera: calma e hidrata 259ml",
+    "description": "Jabón de manos espumoso con un aroma floral-frutal sofisticado y atemporal, descrito por la marca como \"el vestido negro de las fragancias\". Limpia eficazmente sin resecar, dejando las manos suaves y perfumadas como un jardín de primavera. Salida Flor de cerezo japonés Corazón Pera asiática crujiente + pétalos frescos de mimosa Fondo Jazmín blanco + sándalo rosado (blushing sandalwood) Vitamina E: protege y suaviza Extracto de Mantequilla de Karité: hidrata y nutre Aloe Vera: calma e hidrata 259ml",
     "categories": [
       "Marcas",
       "Bath & Body Works"
@@ -1805,27 +1747,27 @@
     },
     "availability": "InStock",
     "inStock": true,
-    "stockTotal": 3,
+    "stockTotal": 2,
     "stockUnlimited": false,
     "sku": null,
     "variantCount": 1,
     "variants": [
       {
-        "id": 1620140466,
+        "id": 1620138202,
         "sku": "",
         "price": 200,
         "compareAtPrice": null,
         "promotionalPrice": null,
-        "stock": 3,
+        "stock": 2,
         "available": true,
         "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-wrapped-in-spice-79bcc1661bf106a97b17921111855183-1024-1024.webp"
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-japanese-cherry-blossom-ea91a74309c06eca6717921107552003-1024-1024.webp"
       }
     ],
     "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-wrapped-in-spice-79bcc1661bf106a97b17921111855183-1024-1024.webp"
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-japanese-cherry-blossom-ea91a74309c06eca6717921107552003-1024-1024.webp"
     ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-wrapped-in-spice-79bcc1661bf106a97b17921111855183-1024-1024.webp",
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-japanese-cherry-blossom-ea91a74309c06eca6717921107552003-1024-1024.webp",
     "weightKg": 0.3,
     "storeName": "Dailyskincaremx",
     "storeDomain": "dailyskincaremx.com",
@@ -1833,8 +1775,8 @@
     "language": "es_MX",
     "platform": "tiendanube",
     "engine": "classic",
-    "lastModified": "2026-11-12T19:28:34.000Z",
-    "scrapedAt": "2026-12-26T16:58:55.862Z"
+    "lastModified": "2026-11-12T19:28:35.000Z",
+    "scrapedAt": "2026-12-27T17:30:33.841Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/bath-body-works-champagne-toast-gentle-clean-foaming-hand-soap-2m8pk/",
@@ -1892,14 +1834,14 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:28:31.000Z",
-    "scrapedAt": "2026-12-26T16:58:56.133Z"
+    "scrapedAt": "2026-12-27T17:30:34.077Z"
   },
   {
-    "url": "https://dailyskincaremx.com/productos/bath-body-works-mahogany-taekwood-gentle-clean-foaming-hand-soap-1sk4a/",
-    "productId": 374558991,
-    "name": "Bath & Body Works MAHOGANY TAEKWOOD – Gentle & Clean Foaming Hand Soap",
+    "url": "https://dailyskincaremx.com/productos/bath-body-works-wrapped-in-spice-gentle-clean-foaming-hand-soap-1s65f/",
+    "productId": 374556875,
+    "name": "Bath & Body Works WRAPPED IN SPICE – Gentle & Clean Foaming Hand Soap",
     "brand": "Bath &amp; Body Works ",
-    "description": "Jabón de manos espumoso suave con un aroma amaderado, cálido y misterioso, inspirado en un paseo por el bosque al atardecer. Limpia eficazmente sin resecar, dejando las manos suaves y perfumadas con la riqueza de la madera. Salida Caoba rica (rich mahogany) Corazón Madera de teca negra (black teakwood) Fondo Roble oscuro (dark oak) + lavanda helada Vitamina E: protege y suaviza Extracto de Mantequilla de Karité: hidrata y nutre Aloe Vera: calma e hidrata 259ml",
+    "description": "Jabón de manos espumoso con un aroma dulce, amaderado y a té, descrito por la marca como \"un abrazo acogedor de té infusionado y maderas dulces\". Limpia eficazmente sin resecar, dejando las manos suaves y perfumadas con calidez otoñal. Salida Té infusionado (steeped tea) Corazón Maderas dulces (sweet woods) Fondo Especias cálidas Vitamina E: protege y suaviza Extracto de Mantequilla de Karité: hidrata y nutre Aloe Vera: calma e hidrata 259ml",
     "categories": [
       "Marcas",
       "Bath & Body Works"
@@ -1927,7 +1869,7 @@
     "variantCount": 1,
     "variants": [
       {
-        "id": 1620148848,
+        "id": 1620140466,
         "sku": "",
         "price": 200,
         "compareAtPrice": null,
@@ -1935,13 +1877,13 @@
         "stock": 3,
         "available": true,
         "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-mohagany-taekwood-2-29615d77be8c0454f617921120605934-1024-1024.webp"
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-wrapped-in-spice-79bcc1661bf106a97b17921111855183-1024-1024.webp"
       }
     ],
     "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-mohagany-taekwood-2-29615d77be8c0454f617921120605934-1024-1024.webp"
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-wrapped-in-spice-79bcc1661bf106a97b17921111855183-1024-1024.webp"
     ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-mohagany-taekwood-2-29615d77be8c0454f617921120605934-1024-1024.webp",
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-wrapped-in-spice-79bcc1661bf106a97b17921111855183-1024-1024.webp",
     "weightKg": 0.3,
     "storeName": "Dailyskincaremx",
     "storeDomain": "dailyskincaremx.com",
@@ -1949,66 +1891,8 @@
     "language": "es_MX",
     "platform": "tiendanube",
     "engine": "classic",
-    "lastModified": "2026-11-12T19:28:30.000Z",
-    "scrapedAt": "2026-12-26T16:58:56.503Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/sephora-favorites-holiday-must-haves-makeup-skincare-value-set-1519b/",
-    "productId": 374563417,
-    "name": "Sephora Favorites – Holiday Must-Haves Makeup & Skincare Value Set",
-    "brand": "SEPHORA",
-    "description": "Set edición limitada de 9 productos que combina maquillaje, skincare y haircare de marcas top para un look radiante. 1 Glow Recipe Watermelon Glow PHA + BHA Pore-Tight Toner Mini (40 mL) 2 HUDA BEAUTY Easy Bake Setting Spray Mini (30 mL) 3 ILIA Limitless Lash Lengthening Mascara en After Midnight Mini (3 g) 4 MERIT Flush Balm Cream Blush en Postmodern Full size (9 g) 5 Sol de Janeiro Delícia Drench™ Deeply Moisturizing Body Butter Mini (75 mL) 6 Rare Beauty by Selena Gomez Soft Pinch Liquid Blush en Encourage Full size (7.5 mL) 7 Tatcha The Dewy Skin Cream Hydrating & Firming Moisturizer Mini (15 mL) 8 Fenty Beauty by Rihanna Gloss Bomb Stix en Is It Fu$$Y Full size (3.6 g) 9 Color Wow Dream Coat Supernatural Spray Mini (50 mL)",
-    "categories": [
-      "Marcas",
-      "Makeup / variado"
-    ],
-    "tags": [],
-    "price": 1990,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 1990,
-    "priceMax": 1990,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 165.83,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 1,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1620164037,
-        "sku": null,
-        "price": 1990,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-holiday-must-have-0a75d7d7c8342b9afb17921136966042-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-holiday-must-have-0a75d7d7c8342b9afb17921136966042-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-holiday-must-have-0a75d7d7c8342b9afb17921136966042-1024-1024.webp",
-    "weightKg": 0.3,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:27:10.000Z",
-    "scrapedAt": "2026-12-26T16:58:57.034Z"
+    "lastModified": "2026-11-12T19:28:34.000Z",
+    "scrapedAt": "2026-12-27T17:30:34.118Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/cozy-clean-makeup-value-set-1um2b/",
@@ -2066,7 +1950,123 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:28:25.000Z",
-    "scrapedAt": "2026-12-26T16:58:57.076Z"
+    "scrapedAt": "2026-12-27T17:30:34.547Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/bath-body-works-mahogany-taekwood-gentle-clean-foaming-hand-soap-1sk4a/",
+    "productId": 374558991,
+    "name": "Bath & Body Works MAHOGANY TAEKWOOD – Gentle & Clean Foaming Hand Soap",
+    "brand": "Bath &amp; Body Works ",
+    "description": "Jabón de manos espumoso suave con un aroma amaderado, cálido y misterioso, inspirado en un paseo por el bosque al atardecer. Limpia eficazmente sin resecar, dejando las manos suaves y perfumadas con la riqueza de la madera. Salida Caoba rica (rich mahogany) Corazón Madera de teca negra (black teakwood) Fondo Roble oscuro (dark oak) + lavanda helada Vitamina E: protege y suaviza Extracto de Mantequilla de Karité: hidrata y nutre Aloe Vera: calma e hidrata 259ml",
+    "categories": [
+      "Marcas",
+      "Bath & Body Works"
+    ],
+    "tags": [],
+    "price": 200,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 200,
+    "priceMax": 200,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 16.67,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 3,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1620148848,
+        "sku": "",
+        "price": 200,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 3,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-mohagany-taekwood-2-29615d77be8c0454f617921120605934-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-mohagany-taekwood-2-29615d77be8c0454f617921120605934-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/jabon-mohagany-taekwood-2-29615d77be8c0454f617921120605934-1024-1024.webp",
+    "weightKg": 0.3,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:28:30.000Z",
+    "scrapedAt": "2026-12-27T17:30:34.662Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/sephora-favorites-holiday-must-haves-makeup-skincare-value-set-1519b/",
+    "productId": 374563417,
+    "name": "Sephora Favorites – Holiday Must-Haves Makeup & Skincare Value Set",
+    "brand": "SEPHORA",
+    "description": "Set edición limitada de 9 productos que combina maquillaje, skincare y haircare de marcas top para un look radiante. 1 Glow Recipe Watermelon Glow PHA + BHA Pore-Tight Toner Mini (40 mL) 2 HUDA BEAUTY Easy Bake Setting Spray Mini (30 mL) 3 ILIA Limitless Lash Lengthening Mascara en After Midnight Mini (3 g) 4 MERIT Flush Balm Cream Blush en Postmodern Full size (9 g) 5 Sol de Janeiro Delícia Drench™ Deeply Moisturizing Body Butter Mini (75 mL) 6 Rare Beauty by Selena Gomez Soft Pinch Liquid Blush en Encourage Full size (7.5 mL) 7 Tatcha The Dewy Skin Cream Hydrating & Firming Moisturizer Mini (15 mL) 8 Fenty Beauty by Rihanna Gloss Bomb Stix en Is It Fu$$Y Full size (3.6 g) 9 Color Wow Dream Coat Supernatural Spray Mini (50 mL)",
+    "categories": [
+      "Marcas",
+      "Makeup / variado"
+    ],
+    "tags": [],
+    "price": 1990,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 1990,
+    "priceMax": 1990,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 165.83,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 1,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1620164037,
+        "sku": null,
+        "price": 1990,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 1,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-holiday-must-have-0a75d7d7c8342b9afb17921136966042-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-holiday-must-have-0a75d7d7c8342b9afb17921136966042-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/sephora-favorites-holiday-must-have-0a75d7d7c8342b9afb17921136966042-1024-1024.webp",
+    "weightKg": 0.3,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:27:10.000Z",
+    "scrapedAt": "2026-12-27T17:30:35.240Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/color-wow-iconic-frizz-fighters-gift-set-1996i/",
@@ -2124,123 +2124,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:27:04.000Z",
-    "scrapedAt": "2026-12-26T16:58:57.290Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/elizavecca-cer-100-collagen-coating-hair-a-muscle-shampoo-151va/",
-    "productId": 374680015,
-    "name": "Elizavecca CER-100 Collagen Coating Hair A+ Muscle Shampoo",
-    "brand": "ELIZAVECCA",
-    "description": "Es un champú coreano formulado con colágeno hidrolizado (100 ppm), ceramida NP, queratina hidrolizada y proteínas vegetales (avena, soya, maíz, trigo). Limpia sin resecar, fortalece la fibra capilar desde la raíz, hidrata y aporta brillo. 500ml",
-    "categories": [
-      "Marcas",
-      "Otras marcas"
-    ],
-    "tags": [],
-    "price": 450,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 450,
-    "priceMax": 450,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 37.5,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 2,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1620529170,
-        "sku": null,
-        "price": 450,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 2,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/elizavecca-cer-100-collagen-coating-hair-a-muscle-shampoo-70f9a8889c4910cad217921736728424-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/elizavecca-cer-100-collagen-coating-hair-a-muscle-shampoo-70f9a8889c4910cad217921736728424-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/elizavecca-cer-100-collagen-coating-hair-a-muscle-shampoo-70f9a8889c4910cad217921736728424-1024-1024.webp",
-    "weightKg": null,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:26:57.000Z",
-    "scrapedAt": "2026-12-26T16:58:57.573Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/medicube-kojic-acid-turmeric-vita-capsule-cream-m7sks/",
-    "productId": 374682158,
-    "name": "Medicube Kojic Acid Turmeric Vita Capsule Cream",
-    "brand": "GOOD MOLECULES",
-    "description": "Medicube Kojic Acid Turmeric Vita Capsule Cream es una crema facial coreana de tratamiento despigmentante e iluminador. Su formato es innovador: combina un gel transparente con microcápsulas amarillas que se rompen al aplicar, liberando activos concentrados sobre la piel. Niacinamida (Vit. B3) 50,000 ppm (~5%) Unifica tono, fortalece barrera, reduce poros Extracto de cúrcuma 1,000 ppm Antioxidante, antiinflamatorio, calma la piel Ácido kójico 50 ppm Inhibe la melanina, reduce manchas e hiperpigmentación Vitamina C (ácido ascórbico) 10 ppm Luminosidad y claridad 53g",
-    "categories": [
-      "Marcas",
-      "Good Molecules"
-    ],
-    "tags": [],
-    "price": 490,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 490,
-    "priceMax": 490,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 40.83,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 1,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1620536936,
-        "sku": null,
-        "price": 490,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/medicube-kojic-acid-e28d5150e68529546f17921742621703-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/medicube-kojic-acid-e28d5150e68529546f17921742621703-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/medicube-kojic-acid-e28d5150e68529546f17921742621703-1024-1024.webp",
-    "weightKg": 0.1,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:26:52.000Z",
-    "scrapedAt": "2026-12-26T16:58:58.154Z"
+    "scrapedAt": "2026-12-27T17:30:35.515Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/elizavecca-cer-100-collagen-coating-hair-a-muscle-treatment-rinse-lg6lu/",
@@ -2298,7 +2182,65 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:26:57.000Z",
-    "scrapedAt": "2026-12-26T16:58:58.186Z"
+    "scrapedAt": "2026-12-27T17:30:35.653Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/elizavecca-cer-100-collagen-coating-hair-a-muscle-shampoo-151va/",
+    "productId": 374680015,
+    "name": "Elizavecca CER-100 Collagen Coating Hair A+ Muscle Shampoo",
+    "brand": "ELIZAVECCA",
+    "description": "Es un champú coreano formulado con colágeno hidrolizado (100 ppm), ceramida NP, queratina hidrolizada y proteínas vegetales (avena, soya, maíz, trigo). Limpia sin resecar, fortalece la fibra capilar desde la raíz, hidrata y aporta brillo. 500ml",
+    "categories": [
+      "Marcas",
+      "Otras marcas"
+    ],
+    "tags": [],
+    "price": 450,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 450,
+    "priceMax": 450,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 37.5,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 2,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1620529170,
+        "sku": null,
+        "price": 450,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 2,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/elizavecca-cer-100-collagen-coating-hair-a-muscle-shampoo-70f9a8889c4910cad217921736728424-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/elizavecca-cer-100-collagen-coating-hair-a-muscle-shampoo-70f9a8889c4910cad217921736728424-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/elizavecca-cer-100-collagen-coating-hair-a-muscle-shampoo-70f9a8889c4910cad217921736728424-1024-1024.webp",
+    "weightKg": null,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:26:57.000Z",
+    "scrapedAt": "2026-12-27T17:30:35.776Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/dr-althea-vitamin-c-boosting-serum-63-nfdxc/",
@@ -2356,7 +2298,65 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:26:48.000Z",
-    "scrapedAt": "2026-12-26T16:58:58.437Z"
+    "scrapedAt": "2026-12-27T17:30:36.331Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/medicube-kojic-acid-turmeric-vita-capsule-cream-m7sks/",
+    "productId": 374682158,
+    "name": "Medicube Kojic Acid Turmeric Vita Capsule Cream",
+    "brand": "GOOD MOLECULES",
+    "description": "Medicube Kojic Acid Turmeric Vita Capsule Cream es una crema facial coreana de tratamiento despigmentante e iluminador. Su formato es innovador: combina un gel transparente con microcápsulas amarillas que se rompen al aplicar, liberando activos concentrados sobre la piel. Niacinamida (Vit. B3) 50,000 ppm (~5%) Unifica tono, fortalece barrera, reduce poros Extracto de cúrcuma 1,000 ppm Antioxidante, antiinflamatorio, calma la piel Ácido kójico 50 ppm Inhibe la melanina, reduce manchas e hiperpigmentación Vitamina C (ácido ascórbico) 10 ppm Luminosidad y claridad 53g",
+    "categories": [
+      "Marcas",
+      "Good Molecules"
+    ],
+    "tags": [],
+    "price": 490,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 490,
+    "priceMax": 490,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 40.83,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 1,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1620536936,
+        "sku": null,
+        "price": 490,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 1,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/medicube-kojic-acid-e28d5150e68529546f17921742621703-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/medicube-kojic-acid-e28d5150e68529546f17921742621703-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/medicube-kojic-acid-e28d5150e68529546f17921742621703-1024-1024.webp",
+    "weightKg": 0.1,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:26:52.000Z",
+    "scrapedAt": "2026-12-27T17:30:36.380Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/dr-althea-345-relief-serum-145sn/",
@@ -2414,7 +2414,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:26:46.000Z",
-    "scrapedAt": "2026-12-26T16:58:58.638Z"
+    "scrapedAt": "2026-12-27T17:30:36.966Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/dr-althea-345-relief-travel-kit-11r01/",
@@ -2472,123 +2472,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:26:42.000Z",
-    "scrapedAt": "2026-12-26T16:58:58.940Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/shiseido-fino-premium-touch-hair-oil-1y7li/",
-    "productId": 374690255,
-    "name": "Shiseido Fino Premium Touch Hair Oil",
-    "brand": "Shiseido",
-    "description": "Shiseido Fino Premium Touch Hair Oil es un aceite capilar japonés de textura ligera diseñado para reparar cabello seco, dañado o con frizz. Su fórmula penetra en la fibra capilar sin dejar residuo graso, dejando un acabado sedoso con brillo espejo y aroma floral. 70ml",
-    "categories": [
-      "Marcas",
-      "K-Beauty"
-    ],
-    "tags": [],
-    "price": 490,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 490,
-    "priceMax": 490,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 40.83,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 1,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1620565593,
-        "sku": null,
-        "price": 490,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/shiseido-hair-oil-30af9383a6ff338ee017921761139538-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/shiseido-hair-oil-30af9383a6ff338ee017921761139538-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/shiseido-hair-oil-30af9383a6ff338ee017921761139538-1024-1024.webp",
-    "weightKg": 0.2,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:26:39.000Z",
-    "scrapedAt": "2026-12-26T16:58:59.195Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/numbuzin-no-9-nad-trial-kit-for-anti-aging-firming-qel0y/",
-    "productId": 374695265,
-    "name": "Numbuzin No.9 NAD+ Trial Kit for Anti-Aging & Firming",
-    "brand": "Numbuzin",
-    "description": "Numbuzin No.9 NAD+ Trial Kit for Anti-Aging & Firming es un set de 6 productos en tamaño de prueba (exclusivo de Stylevana) de la línea No.9 NAD+ de Numbuzin, diseñado para combatir la pérdida de firmeza, arrugas y flacidez. 1 No.9 NAD+ PDRN Glow Boosting Toner 30 ml Tónico hidratante con 1,000 ppm Salmon PDRN, NAD+ y 50 péptidos. Ilumina, hidrata y prepara la piel. 2 No.9 NAD+ BIO Lifting-sil Essence 10 ml Esencia elástica tipo \"hilo\" que levanta, reafirma y reduce arrugas. NAD+ + adenosina + 50 péptidos. Clínicamente probado: mejora arrugas 21.9% y resiliencia 229% en 1 mes. 3 No.9 NAD+ Retinol Volumetox Eye Cream 5 ml Crema de ojos antiedad con retinol, NAD+, 50 péptidos, niacinamida y ceramidas. 4-5 No.9 NAD+ Collagen Under Eye Patches (2 pares) 8 g c/u Parches de hidrogel con colágeno de bajo peso molecular (300 Da), cafeína, NAD+ y péptidos. Efecto lifting instantáneo bajo los ojos. 6 No.9 NAD+ BIO Lifting-sil Full Face Mask 20 ml + 28 ml Mascarilla facial de dos piezas con NAD+, colágeno, péptidos y adenosina. Hidratación intensa + efecto lifting.",
-    "categories": [
-      "Marcas",
-      "K-Beauty"
-    ],
-    "tags": [],
-    "price": 550,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 550,
-    "priceMax": 550,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 45.83,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 1,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1620577902,
-        "sku": null,
-        "price": 550,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/numbuzin-no-9-26e24f5ab67e4763b117921769660892-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/numbuzin-no-9-26e24f5ab67e4763b117921769660892-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/numbuzin-no-9-26e24f5ab67e4763b117921769660892-1024-1024.webp",
-    "weightKg": 0.4,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:26:30.000Z",
-    "scrapedAt": "2026-12-26T16:58:59.789Z"
+    "scrapedAt": "2026-12-27T17:30:37.160Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/purito-oat-in-calming-gel-cream-39ab6/",
@@ -2646,31 +2530,31 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:26:32.000Z",
-    "scrapedAt": "2026-12-26T16:58:59.827Z"
+    "scrapedAt": "2026-12-27T17:30:37.317Z"
   },
   {
-    "url": "https://dailyskincaremx.com/productos/skin1004-madagascar-centella-glow-1004-duo-5ldui/",
-    "productId": 374698445,
-    "name": "Skin1004 Madagascar Centella Glow 1004 Duo",
-    "brand": "SKIN1004",
-    "description": "Skin1004 Madagascar Centella Glow 1004 Duo es un set de 2 piezas que reúne los dos productos más icónicos de la línea Madagascar Centella de Skin1004: una rutina minimalista de protección + reparación para piel luminosa. 1 Madagascar Centella Probio-Cica Intensive Ampoule 50 ml Ampolla intensiva con Centella fermentada (ProBio-Cica), TECA, ceramida NP, niacinamida, pantenol y 3 tipos de ácido hialurónico. Calma, repara y fortalece la barrera. 2 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF50+ PA++++ 50 ml Sérum solar ultraligero con Centella, ácido hialurónico y 7 extractos de brotes. Protege UVA/UVB, hidrata y refresca.",
+    "url": "https://dailyskincaremx.com/productos/shiseido-fino-premium-touch-hair-oil-1y7li/",
+    "productId": 374690255,
+    "name": "Shiseido Fino Premium Touch Hair Oil",
+    "brand": "Shiseido",
+    "description": "Shiseido Fino Premium Touch Hair Oil es un aceite capilar japonés de textura ligera diseñado para reparar cabello seco, dañado o con frizz. Su fórmula penetra en la fibra capilar sin dejar residuo graso, dejando un acabado sedoso con brillo espejo y aroma floral. 70ml",
     "categories": [
       "Marcas",
       "K-Beauty"
     ],
     "tags": [],
-    "price": 600,
+    "price": 490,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 600,
-    "priceMax": 600,
+    "priceMin": 490,
+    "priceMax": 490,
     "currency": "MXN",
     "installments": {
       "maxInstallments": 24,
       "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 50,
+      "interestFreeInstallmentValue": 40.83,
       "processor": "PayPal"
     },
     "availability": "InStock",
@@ -2681,30 +2565,88 @@
     "variantCount": 1,
     "variants": [
       {
-        "id": 1620587315,
+        "id": 1620565593,
         "sku": null,
-        "price": 600,
+        "price": 490,
         "compareAtPrice": null,
         "promotionalPrice": null,
         "stock": 1,
         "available": true,
         "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/skin1004-madagascar-centella-1004-duo-0c17d7f3134fac694e17921774427829-1024-1024.webp"
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/shiseido-hair-oil-30af9383a6ff338ee017921761139538-1024-1024.webp"
       }
     ],
     "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/skin1004-madagascar-centella-1004-duo-0c17d7f3134fac694e17921774427829-1024-1024.webp"
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/shiseido-hair-oil-30af9383a6ff338ee017921761139538-1024-1024.webp"
     ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/skin1004-madagascar-centella-1004-duo-0c17d7f3134fac694e17921774427829-1024-1024.webp",
-    "weightKg": 0.5,
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/shiseido-hair-oil-30af9383a6ff338ee017921761139538-1024-1024.webp",
+    "weightKg": 0.2,
     "storeName": "Dailyskincaremx",
     "storeDomain": "dailyskincaremx.com",
     "country": "MX",
     "language": "es_MX",
     "platform": "tiendanube",
     "engine": "classic",
-    "lastModified": "2026-11-12T19:26:21.000Z",
-    "scrapedAt": "2026-12-26T16:59:00.379Z"
+    "lastModified": "2026-11-12T19:26:39.000Z",
+    "scrapedAt": "2026-12-27T17:30:37.403Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/numbuzin-no-9-nad-trial-kit-for-anti-aging-firming-qel0y/",
+    "productId": 374695265,
+    "name": "Numbuzin No.9 NAD+ Trial Kit for Anti-Aging & Firming",
+    "brand": "Numbuzin",
+    "description": "Numbuzin No.9 NAD+ Trial Kit for Anti-Aging & Firming es un set de 6 productos en tamaño de prueba (exclusivo de Stylevana) de la línea No.9 NAD+ de Numbuzin, diseñado para combatir la pérdida de firmeza, arrugas y flacidez. 1 No.9 NAD+ PDRN Glow Boosting Toner 30 ml Tónico hidratante con 1,000 ppm Salmon PDRN, NAD+ y 50 péptidos. Ilumina, hidrata y prepara la piel. 2 No.9 NAD+ BIO Lifting-sil Essence 10 ml Esencia elástica tipo \"hilo\" que levanta, reafirma y reduce arrugas. NAD+ + adenosina + 50 péptidos. Clínicamente probado: mejora arrugas 21.9% y resiliencia 229% en 1 mes. 3 No.9 NAD+ Retinol Volumetox Eye Cream 5 ml Crema de ojos antiedad con retinol, NAD+, 50 péptidos, niacinamida y ceramidas. 4-5 No.9 NAD+ Collagen Under Eye Patches (2 pares) 8 g c/u Parches de hidrogel con colágeno de bajo peso molecular (300 Da), cafeína, NAD+ y péptidos. Efecto lifting instantáneo bajo los ojos. 6 No.9 NAD+ BIO Lifting-sil Full Face Mask 20 ml + 28 ml Mascarilla facial de dos piezas con NAD+, colágeno, péptidos y adenosina. Hidratación intensa + efecto lifting.",
+    "categories": [
+      "Marcas",
+      "K-Beauty"
+    ],
+    "tags": [],
+    "price": 550,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 550,
+    "priceMax": 550,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 45.83,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 1,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1620577902,
+        "sku": null,
+        "price": 550,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 1,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/numbuzin-no-9-26e24f5ab67e4763b117921769660892-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/numbuzin-no-9-26e24f5ab67e4763b117921769660892-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/numbuzin-no-9-26e24f5ab67e4763b117921769660892-1024-1024.webp",
+    "weightKg": 0.4,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:26:30.000Z",
+    "scrapedAt": "2026-12-27T17:30:37.592Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/skin1004-madagascar-centella-air-fit-suncream-light-1o8f6/",
@@ -2762,31 +2704,31 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:26:27.000Z",
-    "scrapedAt": "2026-12-26T16:59:00.424Z"
+    "scrapedAt": "2026-12-27T17:30:37.868Z"
   },
   {
-    "url": "https://dailyskincaremx.com/productos/purito-mighty-bamboo-panthenol-cream-3hr6e/",
-    "productId": 374701659,
-    "name": "Purito Mighty Bamboo Panthenol Cream",
-    "brand": "PURITO",
-    "description": "Purito Mighty Bamboo Panthenol Cream es una crema hidratante coreana de Purito (anteriormente llamada B5 Panthenol Re-Barrier Cream) formulada con 10% de pantenol (Vitamina B5) y extracto de bambú de Damyang (3,497 ppm). Está diseñada para reparar y fortalecer la barrera cutánea, especialmente en pieles sensibles, reactivas o en recuperación post-acné. 100ml",
+    "url": "https://dailyskincaremx.com/productos/skin1004-madagascar-centella-glow-1004-duo-5ldui/",
+    "productId": 374698445,
+    "name": "Skin1004 Madagascar Centella Glow 1004 Duo",
+    "brand": "SKIN1004",
+    "description": "Skin1004 Madagascar Centella Glow 1004 Duo es un set de 2 piezas que reúne los dos productos más icónicos de la línea Madagascar Centella de Skin1004: una rutina minimalista de protección + reparación para piel luminosa. 1 Madagascar Centella Probio-Cica Intensive Ampoule 50 ml Ampolla intensiva con Centella fermentada (ProBio-Cica), TECA, ceramida NP, niacinamida, pantenol y 3 tipos de ácido hialurónico. Calma, repara y fortalece la barrera. 2 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF50+ PA++++ 50 ml Sérum solar ultraligero con Centella, ácido hialurónico y 7 extractos de brotes. Protege UVA/UVB, hidrata y refresca.",
     "categories": [
       "Marcas",
       "K-Beauty"
     ],
     "tags": [],
-    "price": 500,
+    "price": 600,
     "compareAtPrice": null,
     "promotionalPrice": null,
     "onSale": false,
     "discountPercent": null,
-    "priceMin": 500,
-    "priceMax": 500,
+    "priceMin": 600,
+    "priceMax": 600,
     "currency": "MXN",
     "installments": {
       "maxInstallments": 24,
       "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 41.67,
+      "interestFreeInstallmentValue": 50,
       "processor": "PayPal"
     },
     "availability": "InStock",
@@ -2797,30 +2739,30 @@
     "variantCount": 1,
     "variants": [
       {
-        "id": 1620596431,
+        "id": 1620587315,
         "sku": null,
-        "price": 500,
+        "price": 600,
         "compareAtPrice": null,
         "promotionalPrice": null,
         "stock": 1,
         "available": true,
         "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/purito-tanthenol-cream-74663efea45a26bb3c17921780956682-1024-1024.webp"
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/skin1004-madagascar-centella-1004-duo-0c17d7f3134fac694e17921774427829-1024-1024.webp"
       }
     ],
     "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/purito-tanthenol-cream-74663efea45a26bb3c17921780956682-1024-1024.webp"
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/skin1004-madagascar-centella-1004-duo-0c17d7f3134fac694e17921774427829-1024-1024.webp"
     ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/purito-tanthenol-cream-74663efea45a26bb3c17921780956682-1024-1024.webp",
-    "weightKg": 0.15,
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/skin1004-madagascar-centella-1004-duo-0c17d7f3134fac694e17921774427829-1024-1024.webp",
+    "weightKg": 0.5,
     "storeName": "Dailyskincaremx",
     "storeDomain": "dailyskincaremx.com",
     "country": "MX",
     "language": "es_MX",
     "platform": "tiendanube",
     "engine": "classic",
-    "lastModified": "2026-11-12T19:26:10.000Z",
-    "scrapedAt": "2026-12-26T16:59:00.858Z"
+    "lastModified": "2026-11-12T19:26:21.000Z",
+    "scrapedAt": "2026-12-27T17:30:38.164Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/anua-rice-70-intensive-moisturizing-milk-qbxeo/",
@@ -2878,7 +2820,65 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:26:17.000Z",
-    "scrapedAt": "2026-12-26T16:59:00.905Z"
+    "scrapedAt": "2026-12-27T17:30:38.545Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/purito-mighty-bamboo-panthenol-cream-3hr6e/",
+    "productId": 374701659,
+    "name": "Purito Mighty Bamboo Panthenol Cream",
+    "brand": "PURITO",
+    "description": "Purito Mighty Bamboo Panthenol Cream es una crema hidratante coreana de Purito (anteriormente llamada B5 Panthenol Re-Barrier Cream) formulada con 10% de pantenol (Vitamina B5) y extracto de bambú de Damyang (3,497 ppm). Está diseñada para reparar y fortalecer la barrera cutánea, especialmente en pieles sensibles, reactivas o en recuperación post-acné. 100ml",
+    "categories": [
+      "Marcas",
+      "K-Beauty"
+    ],
+    "tags": [],
+    "price": 500,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 500,
+    "priceMax": 500,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 41.67,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 1,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1620596431,
+        "sku": null,
+        "price": 500,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 1,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/purito-tanthenol-cream-74663efea45a26bb3c17921780956682-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/purito-tanthenol-cream-74663efea45a26bb3c17921780956682-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/purito-tanthenol-cream-74663efea45a26bb3c17921780956682-1024-1024.webp",
+    "weightKg": 0.15,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:26:10.000Z",
+    "scrapedAt": "2026-12-27T17:30:38.805Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/vt-cosmetics-pdrn-reedle-shot-hair-ampoule-100dl-yhjc8/",
@@ -2936,7 +2936,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:26:03.000Z",
-    "scrapedAt": "2026-12-26T16:59:01.141Z"
+    "scrapedAt": "2026-12-27T17:30:39.068Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/mixsoon-glacier-water-hyaluronic-acid-serum-n44hf/",
@@ -2994,65 +2994,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:25:58.000Z",
-    "scrapedAt": "2026-12-26T16:59:01.462Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/anua-pdrn-hyaluronic-acid-100-moisturizing-cream-1jo80/",
-    "productId": 374706232,
-    "name": "Anua PDRN Hyaluronic Acid 100 Moisturizing Cream",
-    "brand": "ANUA",
-    "description": "Anua PDRN Hyaluronic Acid 100 Moisturizing Creames una crema hidratante coreana de Anua de textura ligera y sedosa, formulada con PDRN de bajo peso molecular (Sodium DNA), 10 tipos de ácido hialurónico y colágeno hidrolizado. Está diseñada para hidratar en profundidad, reafirmar y revitalizar la piel deshidratada o apagada. 60ml",
-    "categories": [
-      "Marcas",
-      "K-Beauty"
-    ],
-    "tags": [],
-    "price": 430,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 430,
-    "priceMax": 430,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 35.83,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 1,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1620620135,
-        "sku": null,
-        "price": 430,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/anua-100-72a28c655c2838e52717921790458563-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/anua-100-72a28c655c2838e52717921790458563-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/anua-100-72a28c655c2838e52717921790458563-1024-1024.webp",
-    "weightKg": 0.1,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-11-12T19:25:51.000Z",
-    "scrapedAt": "2026-12-26T16:59:01.957Z"
+    "scrapedAt": "2026-12-27T17:30:39.643Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/numbuzin-no-9-nad-retinol-volumetox-eye-cream-1s37v/",
@@ -3110,7 +3052,65 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-11-12T19:25:55.000Z",
-    "scrapedAt": "2026-12-26T16:59:02.050Z"
+    "scrapedAt": "2026-12-27T17:30:39.985Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/anua-pdrn-hyaluronic-acid-100-moisturizing-cream-1jo80/",
+    "productId": 374706232,
+    "name": "Anua PDRN Hyaluronic Acid 100 Moisturizing Cream",
+    "brand": "ANUA",
+    "description": "Anua PDRN Hyaluronic Acid 100 Moisturizing Creames una crema hidratante coreana de Anua de textura ligera y sedosa, formulada con PDRN de bajo peso molecular (Sodium DNA), 10 tipos de ácido hialurónico y colágeno hidrolizado. Está diseñada para hidratar en profundidad, reafirmar y revitalizar la piel deshidratada o apagada. 60ml",
+    "categories": [
+      "Marcas",
+      "K-Beauty"
+    ],
+    "tags": [],
+    "price": 430,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 430,
+    "priceMax": 430,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 35.83,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 1,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1620620135,
+        "sku": null,
+        "price": 430,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 1,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/anua-100-72a28c655c2838e52717921790458563-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/anua-100-72a28c655c2838e52717921790458563-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/anua-100-72a28c655c2838e52717921790458563-1024-1024.webp",
+    "weightKg": 0.1,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-11-12T19:25:51.000Z",
+    "scrapedAt": "2026-12-27T17:30:40.294Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/eucerin-baby-sensitive-mineral-zinc-oxide-protection-1cw21/",
@@ -3171,7 +3171,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-10-26T18:20:09.000Z",
-    "scrapedAt": "2026-12-26T16:59:02.195Z"
+    "scrapedAt": "2026-12-27T17:30:40.416Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/medicube-zero-pore-pad-1mzle/",
@@ -3233,7 +3233,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-10-16T19:12:00.000Z",
-    "scrapedAt": "2026-12-26T16:59:03.100Z"
+    "scrapedAt": "2026-12-27T17:30:41.397Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/skin1004-madagascar-centella-hyalu-cica-moisture-cream-jno35/",
@@ -3294,68 +3294,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-10-16T03:42:37.000Z",
-    "scrapedAt": "2026-12-26T16:59:05.640Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/cerave-fluido-protector-invisible-oil-control-spf50-y0b9o/",
-    "productId": 374507438,
-    "name": "cerave fluido protector invisible Oil control spf50",
-    "brand": "CeraVe",
-    "description": "El CeraVe Fluido Protector Invisible Oil Control SPF 50+ (50 ml) es un protector solar facial de uso diario formulado para piel normal a grasa con tendencia acneica 50ml",
-    "categories": [
-      "Marcas",
-      "CeraVe"
-    ],
-    "tags": [
-      "El CeraVe Fluido Protector Invisible Hidratante SPF50 (envase de 50 ml) es un protector solar facial de alta protección diseñado específicamente para ofrecer una textura ultraligera con acabado invisible",
-      "ideal para pieles normales a secas y sensibles."
-    ],
-    "price": 527,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 527,
-    "priceMax": 527,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 43.92,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 5,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1619995084,
-        "sku": "",
-        "price": 527,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 5,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/cerave-fluido-protector-oil-control-50ml-332c93860a83f8aee017920995626377-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/cerave-fluido-protector-oil-control-50ml-332c93860a83f8aee017920995626377-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/cerave-fluido-protector-oil-control-50ml-332c93860a83f8aee017920995626377-1024-1024.webp",
-    "weightKg": 0.07,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-10-15T21:30:45.000Z",
-    "scrapedAt": "2026-12-26T16:59:14.522Z"
+    "scrapedAt": "2026-12-27T17:30:43.848Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/isdin-fotoprotector-invisible-stick-spf-50-sfro0/",
@@ -3420,7 +3359,68 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-10-15T01:36:13.000Z",
-    "scrapedAt": "2026-12-26T16:59:14.612Z"
+    "scrapedAt": "2026-12-27T17:30:52.574Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/cerave-fluido-protector-invisible-oil-control-spf50-y0b9o/",
+    "productId": 374507438,
+    "name": "cerave fluido protector invisible Oil control spf50",
+    "brand": "CeraVe",
+    "description": "El CeraVe Fluido Protector Invisible Oil Control SPF 50+ (50 ml) es un protector solar facial de uso diario formulado para piel normal a grasa con tendencia acneica 50ml",
+    "categories": [
+      "Marcas",
+      "CeraVe"
+    ],
+    "tags": [
+      "El CeraVe Fluido Protector Invisible Hidratante SPF50 (envase de 50 ml) es un protector solar facial de alta protección diseñado específicamente para ofrecer una textura ultraligera con acabado invisible",
+      "ideal para pieles normales a secas y sensibles."
+    ],
+    "price": 527,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 527,
+    "priceMax": 527,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 43.92,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 5,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1619995084,
+        "sku": "",
+        "price": 527,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 5,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/cerave-fluido-protector-oil-control-50ml-332c93860a83f8aee017920995626377-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/cerave-fluido-protector-oil-control-50ml-332c93860a83f8aee017920995626377-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/cerave-fluido-protector-oil-control-50ml-332c93860a83f8aee017920995626377-1024-1024.webp",
+    "weightKg": 0.07,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-10-15T21:30:45.000Z",
+    "scrapedAt": "2026-12-27T17:30:52.747Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/la-roche-posay-effaclar-a-z-gel-crema-2mhtt/",
@@ -3484,7 +3484,69 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-10-15T01:29:51.000Z",
-    "scrapedAt": "2026-12-26T16:59:14.867Z"
+    "scrapedAt": "2026-12-27T17:30:53.106Z"
+  },
+  {
+    "url": "https://dailyskincaremx.com/productos/locion-corporal-eucerin-urearepair-plus-10-de-urea-pad6e/",
+    "productId": 303407404,
+    "name": "Loción corporal Eucerin UreaRepair Plus, 10% de urea.",
+    "brand": "Eucerin",
+    "description": "Locion corporal con 10% de urea, para piel extremadamente seca y áspera. Humecta y ayuda a reestabelcer la barrera natural de la piel, retrasa la aparición de piel secay áspera.",
+    "categories": [
+      "Marcas",
+      "Eucerin"
+    ],
+    "tags": [
+      "Locion corporal con 10% de urea",
+      "para piel extremadamente seca y aspera.  Humecta y ayuda a reestabelcer la barrera natural de la piel",
+      "retrasa la aparicion de piel secay aspera."
+    ],
+    "price": 529,
+    "compareAtPrice": null,
+    "promotionalPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "priceMin": 529,
+    "priceMax": 529,
+    "currency": "MXN",
+    "installments": {
+      "maxInstallments": 24,
+      "maxInterestFreeInstallments": 12,
+      "interestFreeInstallmentValue": 44.08,
+      "processor": "PayPal"
+    },
+    "availability": "InStock",
+    "inStock": true,
+    "stockTotal": 1,
+    "stockUnlimited": false,
+    "sku": null,
+    "variantCount": 1,
+    "variants": [
+      {
+        "id": 1350350707,
+        "sku": null,
+        "price": 529,
+        "compareAtPrice": null,
+        "promotionalPrice": null,
+        "stock": 1,
+        "available": true,
+        "attributes": {},
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/locion-hidratante-10urea-0e220af8721ac184b517616078434810-1024-1024.webp"
+      }
+    ],
+    "images": [
+      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/locion-hidratante-10urea-0e220af8721ac184b517616078434810-1024-1024.webp"
+    ],
+    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/locion-hidratante-10urea-0e220af8721ac184b517616078434810-1024-1024.webp",
+    "weightKg": 0.28,
+    "storeName": "Dailyskincaremx",
+    "storeDomain": "dailyskincaremx.com",
+    "country": "MX",
+    "language": "es_MX",
+    "platform": "tiendanube",
+    "engine": "classic",
+    "lastModified": "2026-10-15T00:17:22.000Z",
+    "scrapedAt": "2026-12-27T17:30:53.186Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/eucerin-anti-pigment-serum-corporal-para-areas-sensibles-1obnz/",
@@ -3550,7 +3612,7 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-10-15T00:58:41.000Z",
-    "scrapedAt": "2026-12-26T16:59:15.016Z"
+    "scrapedAt": "2026-12-27T17:30:53.246Z"
   },
   {
     "url": "https://dailyskincaremx.com/productos/eucerin-sun-hydro-protect-fluid-tinted-acabado-invisible-itc6m/",
@@ -3611,68 +3673,6 @@
     "platform": "tiendanube",
     "engine": "classic",
     "lastModified": "2026-10-15T00:24:22.000Z",
-    "scrapedAt": "2026-12-26T16:59:15.182Z"
-  },
-  {
-    "url": "https://dailyskincaremx.com/productos/locion-corporal-eucerin-urearepair-plus-10-de-urea-pad6e/",
-    "productId": 303407404,
-    "name": "Loción corporal Eucerin UreaRepair Plus, 10% de urea.",
-    "brand": "Eucerin",
-    "description": "Locion corporal con 10% de urea, para piel extremadamente seca y áspera. Humecta y ayuda a reestabelcer la barrera natural de la piel, retrasa la aparición de piel secay áspera.",
-    "categories": [
-      "Marcas",
-      "Eucerin"
-    ],
-    "tags": [
-      "Locion corporal con 10% de urea",
-      "para piel extremadamente seca y aspera.  Humecta y ayuda a reestabelcer la barrera natural de la piel",
-      "retrasa la aparicion de piel secay aspera."
-    ],
-    "price": 529,
-    "compareAtPrice": null,
-    "promotionalPrice": null,
-    "onSale": false,
-    "discountPercent": null,
-    "priceMin": 529,
-    "priceMax": 529,
-    "currency": "MXN",
-    "installments": {
-      "maxInstallments": 24,
-      "maxInterestFreeInstallments": 12,
-      "interestFreeInstallmentValue": 44.08,
-      "processor": "PayPal"
-    },
-    "availability": "InStock",
-    "inStock": true,
-    "stockTotal": 1,
-    "stockUnlimited": false,
-    "sku": null,
-    "variantCount": 1,
-    "variants": [
-      {
-        "id": 1350350707,
-        "sku": null,
-        "price": 529,
-        "compareAtPrice": null,
-        "promotionalPrice": null,
-        "stock": 1,
-        "available": true,
-        "attributes": {},
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/locion-hidratante-10urea-0e220af8721ac184b517616078434810-1024-1024.webp"
-      }
-    ],
-    "images": [
-      "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/locion-hidratante-10urea-0e220af8721ac184b517616078434810-1024-1024.webp"
-    ],
-    "image": "https://dcdn-us.mitiendanube.com/stores/001/934/203/products/locion-hidratante-10urea-0e220af8721ac184b517616078434810-1024-1024.webp",
-    "weightKg": 0.28,
-    "storeName": "Dailyskincaremx",
-    "storeDomain": "dailyskincaremx.com",
-    "country": "MX",
-    "language": "es_MX",
-    "platform": "tiendanube",
-    "engine": "classic",
-    "lastModified": "2026-10-15T00:17:22.000Z",
-    "scrapedAt": "2026-12-26T16:59:15.262Z"
+    "scrapedAt": "2026-12-27T17:30:53.368Z"
   }
 ]
