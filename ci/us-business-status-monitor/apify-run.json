@@ -1,0 +1,131 @@
+{
+  "data": {
+    "id": "4uUTYcFEsqxHaoKDt",
+    "actId": "969kXcZRR2fVat2GC",
+    "userId": "ejg6JY7N3cozjC5Ny",
+    "startedAt": "2026-12-28T22:17:46.332Z",
+    "finishedAt": "2026-12-28T22:17:54.514Z",
+    "status": "SUCCEEDED",
+    "statusMessage": "4 check(s), 0 entities changed, 0 new baseline(s), 0 not found, 0 error(s)",
+    "isStatusMessageTerminal": null,
+    "meta": {
+      "origin": "API",
+      "userAgent": "curl/8.18.0"
+    },
+    "stats": {
+      "inputBodyLen": 292,
+      "migrationCount": 0,
+      "rebootCount": 0,
+      "restartCount": 0,
+      "durationMillis": 7914,
+      "resurrectCount": 0,
+      "runTimeSecs": 7.914,
+      "metamorph": 0,
+      "computeUnits": 0.004396666666666667,
+      "memAvgBytes": 50313957.8435507,
+      "memMaxBytes": 66691072,
+      "memCurrentBytes": 0,
+      "cpuAvgUsage": 5.525173138759153,
+      "cpuMaxUsage": 29.135144286263948,
+      "cpuCurrentUsage": 0,
+      "netRxBytes": 104881,
+      "netTxBytes": 39469
+    },
+    "options": {
+      "build": "latest",
+      "timeoutSecs": 900,
+      "memoryMbytes": 2048,
+      "maxTotalChargeUsd": 4.565594,
+      "maxItems": null,
+      "isMaxTotalChargeUsdSetByUser": false,
+      "diskMbytes": 4096
+    },
+    "buildId": "L04T6QcqBdF3LfuFw",
+    "exitCode": 0,
+    "defaultKeyValueStoreId": "ubc3yF5ICf88KkgqZ",
+    "defaultDatasetId": "ox7AxbaNBLnO9dLlP",
+    "defaultRequestQueueId": "JEn3SzsFlh91bnN8j",
+    "storageIds": {
+      "keyValueStores": {
+        "default": "ubc3yF5ICf88KkgqZ"
+      },
+      "datasets": {
+        "default": "ox7AxbaNBLnO9dLlP"
+      },
+      "requestQueues": {
+        "default": "JEn3SzsFlh91bnN8j"
+      }
+    },
+    "pricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "createdAt": "2026-10-14T02:20:24.009Z",
+      "startedAt": "2026-10-14T02:20:24.009Z",
+      "apifyMarginPercentage": 0.2,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "entity-check": {
+            "eventTitle": "Normalized entity check",
+            "eventDescription": "One entity returned with canonical status, good standing and annual report due date (name searches charge once per candidate returned).",
+            "isPrimaryEvent": true,
+            "eventPriceUsd": 0.02
+          },
+          "change-alert": {
+            "eventTitle": "Change alert",
+            "eventDescription": "One alert per monitored entity whose status, good standing or annual report due date changed since the previous run (all of its changes are bundled in one alert).",
+            "eventPriceUsd": 0.01
+          }
+        }
+      }
+    },
+    "chargedEventCounts": {
+      "entity-check": 0,
+      "change-alert": 0
+    },
+    "platformUsageBillingModel": "USER",
+    "accountedChargedEventCounts": {
+      "entity-check": 0,
+      "change-alert": 0
+    },
+    "standby": null,
+    "generalAccess": "FOLLOW_USER_SETTING",
+    "buildNumber": "0.1.16",
+    "containerUrl": "https://xjqxlczclfof.runs.apify.net",
+    "usage": {
+      "ACTOR_COMPUTE_UNITS": 0.004396666666666667,
+      "DATASET_READS": 0,
+      "DATASET_WRITES": 0,
+      "KEY_VALUE_STORE_READS": 0,
+      "KEY_VALUE_STORE_WRITES": 1,
+      "KEY_VALUE_STORE_LISTS": 0,
+      "REQUEST_QUEUE_READS": 0,
+      "REQUEST_QUEUE_WRITES": 0,
+      "DATA_TRANSFER_INTERNAL_GBYTES": 0,
+      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.00003675837069749832,
+      "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+      "PROXY_SERPS": 0,
+      "PROXY_UNBLOCKER_UNITS": 0
+    },
+    "usageTotalUsd": 0.0009366850074728332,
+    "usageUsd": {
+      "ACTOR_COMPUTE_UNITS": 0.0008793333333333334,
+      "DATASET_READS": 0,
+      "DATASET_WRITES": 0,
+      "KEY_VALUE_STORE_READS": 0,
+      "KEY_VALUE_STORE_WRITES": 0.00005,
+      "KEY_VALUE_STORE_LISTS": 0,
+      "REQUEST_QUEUE_READS": 0,
+      "REQUEST_QUEUE_WRITES": 0,
+      "DATA_TRANSFER_INTERNAL_GBYTES": 0,
+      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.0000073516741394996645,
+      "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+      "PROXY_SERPS": 0,
+      "PROXY_UNBLOCKER_UNITS": 0
+    },
+    "consoleUrl": "https://console.apify.com/view/runs/4uUTYcFEsqxHaoKDt",
+    "output": {
+      "results": "https://api.apify.com/v2/datasets/ox7AxbaNBLnO9dLlP/items?signature=MC4wLkRad3paRUw2V2JnbUZ4OVJ3N2dM",
+      "resultsCsv": "https://api.apify.com/v2/datasets/ox7AxbaNBLnO9dLlP/items?format=csv&signature=MC4wLkRad3paRUw2V2JnbUZ4OVJ3N2dM",
+      "summary": "https://api.apify.com/v2/key-value-stores/ubc3yF5ICf88KkgqZ/records/OUTPUT?signature=1OzTgpye4GBNQj5eH5OIP"
+    }
+  }
+}
