@@ -1,0 +1,136 @@
+{
+  "data": {
+    "id": "wFusLla4Paa4tFJKr",
+    "actId": "fiq7WRxAoyDviwTXP",
+    "userId": "ejg6JY7N3cozjC5Ny",
+    "startedAt": "2026-12-28T21:42:51.846Z",
+    "finishedAt": "2026-12-28T21:43:00.683Z",
+    "status": "SUCCEEDED",
+    "statusMessage": "10 results",
+    "isStatusMessageTerminal": true,
+    "meta": {
+      "origin": "API",
+      "userAgent": "curl/8.18.0"
+    },
+    "stats": {
+      "inputBodyLen": 267,
+      "migrationCount": 0,
+      "rebootCount": 0,
+      "restartCount": 0,
+      "durationMillis": 8705,
+      "resurrectCount": 0,
+      "runTimeSecs": 8.705,
+      "metamorph": 0,
+      "computeUnits": 0.004836111111111111,
+      "memAvgBytes": 121871895.92864788,
+      "memMaxBytes": 199266304,
+      "memCurrentBytes": 0,
+      "cpuAvgUsage": 32.070288854754466,
+      "cpuMaxUsage": 82.38044331855605,
+      "cpuCurrentUsage": 0,
+      "netRxBytes": 1329353,
+      "netTxBytes": 71423
+    },
+    "options": {
+      "build": "latest",
+      "timeoutSecs": 900,
+      "memoryMbytes": 2048,
+      "maxTotalChargeUsd": 4.585389,
+      "maxItems": null,
+      "isMaxTotalChargeUsdSetByUser": false,
+      "diskMbytes": 4096
+    },
+    "buildId": "LP3HoCWFEp0bih7VL",
+    "exitCode": 0,
+    "defaultKeyValueStoreId": "W1kkDOgdacX3QsqW2",
+    "defaultDatasetId": "9Kh6WC0l85c8XjlHb",
+    "defaultRequestQueueId": "Tq2fsMbJFuhfWX4V0",
+    "storageIds": {
+      "keyValueStores": {
+        "default": "W1kkDOgdacX3QsqW2"
+      },
+      "datasets": {
+        "default": "9Kh6WC0l85c8XjlHb"
+      },
+      "requestQueues": {
+        "default": "Tq2fsMbJFuhfWX4V0"
+      }
+    },
+    "pricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "startedAt": "2026-12-27T21:49:44.411Z",
+      "reasonForChange": "Store profiles return public contact details (email, phone, WhatsApp, social links), which take extra work to collect and keep reliable. The new price reflects that. Product pricing stays the same.",
+      "createdAt": "2026-12-13T21:50:04.306Z",
+      "apifyMarginPercentage": 0.2,
+      "notifiedAboutFutureChangeAt": "2026-12-13T21:50:24.626Z",
+      "notifiedAboutChangeAt": "2026-12-27T22:01:02.766Z",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "product": {
+            "eventTitle": "Product",
+            "eventDescription": "One product returned with price, variants, stock, images and categories (in incremental mode only new or changed products are returned and charged).",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.001
+          },
+          "store": {
+            "eventTitle": "Store profile",
+            "eventDescription": "One store profile returned with country, currency, public contacts, social links and product count.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.01
+          }
+        }
+      }
+    },
+    "chargedEventCounts": {
+      "product": 4,
+      "store": 0
+    },
+    "platformUsageBillingModel": "USER",
+    "accountedChargedEventCounts": {
+      "product": 0,
+      "store": 0
+    },
+    "standby": null,
+    "generalAccess": "FOLLOW_USER_SETTING",
+    "buildNumber": "0.1.16",
+    "containerUrl": "https://hj3qsd7fregn.runs.apify.net",
+    "usage": {
+      "ACTOR_COMPUTE_UNITS": 0.004836111111111111,
+      "DATASET_READS": 0,
+      "DATASET_WRITES": 4,
+      "KEY_VALUE_STORE_READS": 1,
+      "KEY_VALUE_STORE_WRITES": 1,
+      "KEY_VALUE_STORE_LISTS": 0,
+      "REQUEST_QUEUE_READS": 0,
+      "REQUEST_QUEUE_WRITES": 0,
+      "DATA_TRANSFER_INTERNAL_GBYTES": 0,
+      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.00006651785224676132,
+      "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+      "PROXY_SERPS": 0,
+      "PROXY_UNBLOCKER_UNITS": 0
+    },
+    "usageTotalUsd": 0.0010555257926715745,
+    "usageUsd": {
+      "ACTOR_COMPUTE_UNITS": 0.0009672222222222223,
+      "DATASET_READS": 0,
+      "DATASET_WRITES": 0.00002,
+      "KEY_VALUE_STORE_READS": 0.000005,
+      "KEY_VALUE_STORE_WRITES": 0.00005,
+      "KEY_VALUE_STORE_LISTS": 0,
+      "REQUEST_QUEUE_READS": 0,
+      "REQUEST_QUEUE_WRITES": 0,
+      "DATA_TRANSFER_INTERNAL_GBYTES": 0,
+      "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000013303570449352265,
+      "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+      "PROXY_SERPS": 0,
+      "PROXY_UNBLOCKER_UNITS": 0
+    },
+    "consoleUrl": "https://console.apify.com/view/runs/wFusLla4Paa4tFJKr",
+    "output": {
+      "results": "https://api.apify.com/v2/datasets/9Kh6WC0l85c8XjlHb/items?signature=MC4wLnpHUEFSTzZHcmNJNEpjblpDV1Y",
+      "resultsCsv": "https://api.apify.com/v2/datasets/9Kh6WC0l85c8XjlHb/items?format=csv&signature=MC4wLnpHUEFSTzZHcmNJNEpjblpDV1Y",
+      "summary": "https://api.apify.com/v2/key-value-stores/W1kkDOgdacX3QsqW2/records/OUTPUT?signature=ZCnLXNUUmqHIvmdKQgdT"
+    }
+  }
+}
