@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-28T21:42:37.271Z",
+  "name": "telegram-channel-scraper",
+  "isPublic": true,
+  "pricing": [
+    "PAY_PER_EVENT",
+    "PAY_PER_EVENT"
+  ],
+  "stats": {
+    "totalBuilds": 22,
+    "totalRuns": 74,
+    "totalUsers": 6,
+    "totalUsers7Days": 0,
+    "totalUsers30Days": 0,
+    "totalUsers90Days": 2,
+    "lastRunStartedAt": "2026-12-21T20:28:20.512Z",
+    "actorReviewCount": 0,
+    "actorReviewRating": 0,
+    "bookmarkCount": 0,
+    "publicActorRunStats30Days": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 6,
+      "TIMED-OUT": 0,
+      "TOTAL": 6
+    }
+  }
+}
