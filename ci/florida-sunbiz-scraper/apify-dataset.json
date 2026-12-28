@@ -1,6 +1,59 @@
 [{
   "entityName": "ACME CORPORATION",
   "entityType": "Florida Profit Corporation",
+  "documentNumber": "143138",
+  "feiEin": "00-0000000",
+  "dateFiled": "07/20/1944",
+  "effectiveDate": null,
+  "state": "FL",
+  "status": "INACTIVE",
+  "lastEvent": "EVENT CONVERTED TO NOTES",
+  "eventDateFiled": "05/16/1949",
+  "eventEffectiveDate": "NONE",
+  "principalAddress": "., JACKSONVILLE, FL",
+  "principalAddressNotes": [],
+  "mailingAddress": "., JACKSONVILLE, FL",
+  "mailingAddressNotes": [],
+  "registeredAgentName": "NONE",
+  "registeredAgentAddress": null,
+  "registeredAgentNotes": [],
+  "officerSectionTitle": "Officer/Director Detail",
+  "officers": [
+    {
+      "title": "D",
+      "name": "CRAVEN, E. FRANK",
+      "address": "., JACKSONVILLE, FL"
+    },
+    {
+      "title": "D",
+      "name": "HUGHES, FRANK R.",
+      "address": "., JACKSONVILLE, FL"
+    },
+    {
+      "title": "D",
+      "name": "HUGHES, CHARLES W.",
+      "address": "., JACKSONVILLE, FL"
+    }
+  ],
+  "annualReports": [],
+  "documents": [],
+  "eventHistoryUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/EventHistory?aggregateId=domp-143138-d615c4e5-25e9-412a-b31c-1f3f2eaa5295&entityId=143138&CurrentPage=0&SearchTerm=Acme&InquiryType=EntityName&inquiryDirectionType=CurrentList&SearchNameOrder=ACME%201431380&ListNameOrder=ACME%201125450",
+  "sunbizUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ACME+1431380&aggregateId=domp-143138-d615c4e5-25e9-412a-b31c-1f3f2eaa5295",
+  "lastAnnualReportYear": null,
+  "annualReportCurrent": null,
+  "annualReportStatus": "not_applicable_inactive",
+  "annualReportDueDate": null,
+  "lateFeeApplies": false,
+  "dissolutionDeadline": null,
+  "nextAnnualReportWindow": null,
+  "matchedName": null,
+  "searchType": "entityName",
+  "searchTerm": "Acme",
+  "scrapedAt": "2026-12-28T21:31:00.882Z"
+},
+{
+  "entityName": "ACME CORPORATION",
+  "entityType": "Florida Profit Corporation",
   "documentNumber": "112545",
   "feiEin": "00-0000000",
   "dateFiled": "12/20/1926",
@@ -33,7 +86,44 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Acme",
-  "scrapedAt": "2026-12-27T17:24:25.572Z"
+  "scrapedAt": "2026-12-28T21:31:01.926Z"
+},
+{
+  "entityName": "THE ACME COMPANY",
+  "entityType": "Florida Profit Corporation",
+  "documentNumber": "188374",
+  "feiEin": "00-0000000",
+  "dateFiled": "10/13/1955",
+  "effectiveDate": null,
+  "state": "FL",
+  "status": "INACTIVE",
+  "lastEvent": "DISSOLVED BY PROCLAMATION",
+  "eventDateFiled": "05/01/1962",
+  "eventEffectiveDate": "NONE",
+  "principalAddress": "., .",
+  "principalAddressNotes": [],
+  "mailingAddress": "., .",
+  "mailingAddressNotes": [],
+  "registeredAgentName": "NONE",
+  "registeredAgentAddress": null,
+  "registeredAgentNotes": [],
+  "officerSectionTitle": "Officer/Director Detail",
+  "officers": [],
+  "annualReports": [],
+  "documents": [],
+  "eventHistoryUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/EventHistory?aggregateId=domp-188374-366c153b-ce5d-4f93-97d0-03ce5d4bd312&entityId=188374&CurrentPage=0&SearchTerm=Acme&InquiryType=EntityName&inquiryDirectionType=CurrentList&SearchNameOrder=ACME%201883741&ListNameOrder=ACME%201125450",
+  "sunbizUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ACME+1883741&aggregateId=domp-188374-366c153b-ce5d-4f93-97d0-03ce5d4bd312",
+  "lastAnnualReportYear": null,
+  "annualReportCurrent": null,
+  "annualReportStatus": "not_applicable_inactive",
+  "annualReportDueDate": null,
+  "lateFeeApplies": false,
+  "dissolutionDeadline": null,
+  "nextAnnualReportWindow": null,
+  "matchedName": null,
+  "searchType": "entityName",
+  "searchTerm": "Acme",
+  "scrapedAt": "2026-12-28T21:31:08.143Z"
 },
 {
   "entityName": "ACME, INC.",
@@ -94,97 +184,7 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Acme",
-  "scrapedAt": "2026-12-27T17:24:35.771Z"
-},
-{
-  "entityName": "ACME CORPORATION",
-  "entityType": "Florida Profit Corporation",
-  "documentNumber": "143138",
-  "feiEin": "00-0000000",
-  "dateFiled": "07/20/1944",
-  "effectiveDate": null,
-  "state": "FL",
-  "status": "INACTIVE",
-  "lastEvent": "EVENT CONVERTED TO NOTES",
-  "eventDateFiled": "05/16/1949",
-  "eventEffectiveDate": "NONE",
-  "principalAddress": "., JACKSONVILLE, FL",
-  "principalAddressNotes": [],
-  "mailingAddress": "., JACKSONVILLE, FL",
-  "mailingAddressNotes": [],
-  "registeredAgentName": "NONE",
-  "registeredAgentAddress": null,
-  "registeredAgentNotes": [],
-  "officerSectionTitle": "Officer/Director Detail",
-  "officers": [
-    {
-      "title": "D",
-      "name": "CRAVEN, E. FRANK",
-      "address": "., JACKSONVILLE, FL"
-    },
-    {
-      "title": "D",
-      "name": "HUGHES, FRANK R.",
-      "address": "., JACKSONVILLE, FL"
-    },
-    {
-      "title": "D",
-      "name": "HUGHES, CHARLES W.",
-      "address": "., JACKSONVILLE, FL"
-    }
-  ],
-  "annualReports": [],
-  "documents": [],
-  "eventHistoryUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/EventHistory?aggregateId=domp-143138-d615c4e5-25e9-412a-b31c-1f3f2eaa5295&entityId=143138&CurrentPage=0&SearchTerm=Acme&InquiryType=EntityName&inquiryDirectionType=CurrentList&SearchNameOrder=ACME%201431380&ListNameOrder=ACME%201125450",
-  "sunbizUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ACME+1431380&aggregateId=domp-143138-d615c4e5-25e9-412a-b31c-1f3f2eaa5295",
-  "lastAnnualReportYear": null,
-  "annualReportCurrent": null,
-  "annualReportStatus": "not_applicable_inactive",
-  "annualReportDueDate": null,
-  "lateFeeApplies": false,
-  "dissolutionDeadline": null,
-  "nextAnnualReportWindow": null,
-  "matchedName": null,
-  "searchType": "entityName",
-  "searchTerm": "Acme",
-  "scrapedAt": "2026-12-27T17:24:43.978Z"
-},
-{
-  "entityName": "THE ACME COMPANY",
-  "entityType": "Florida Profit Corporation",
-  "documentNumber": "188374",
-  "feiEin": "00-0000000",
-  "dateFiled": "10/13/1955",
-  "effectiveDate": null,
-  "state": "FL",
-  "status": "INACTIVE",
-  "lastEvent": "DISSOLVED BY PROCLAMATION",
-  "eventDateFiled": "05/01/1962",
-  "eventEffectiveDate": "NONE",
-  "principalAddress": "., .",
-  "principalAddressNotes": [],
-  "mailingAddress": "., .",
-  "mailingAddressNotes": [],
-  "registeredAgentName": "NONE",
-  "registeredAgentAddress": null,
-  "registeredAgentNotes": [],
-  "officerSectionTitle": "Officer/Director Detail",
-  "officers": [],
-  "annualReports": [],
-  "documents": [],
-  "eventHistoryUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/EventHistory?aggregateId=domp-188374-366c153b-ce5d-4f93-97d0-03ce5d4bd312&entityId=188374&CurrentPage=0&SearchTerm=Acme&InquiryType=EntityName&inquiryDirectionType=CurrentList&SearchNameOrder=ACME%201883741&ListNameOrder=ACME%201125450",
-  "sunbizUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ACME+1883741&aggregateId=domp-188374-366c153b-ce5d-4f93-97d0-03ce5d4bd312",
-  "lastAnnualReportYear": null,
-  "annualReportCurrent": null,
-  "annualReportStatus": "not_applicable_inactive",
-  "annualReportDueDate": null,
-  "lateFeeApplies": false,
-  "dissolutionDeadline": null,
-  "nextAnnualReportWindow": null,
-  "matchedName": null,
-  "searchType": "entityName",
-  "searchTerm": "Acme",
-  "scrapedAt": "2026-12-27T17:24:44.171Z"
+  "scrapedAt": "2026-12-28T21:31:08.339Z"
 },
 {
   "entityName": "\"ACME\"",
@@ -221,7 +221,7 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Acme",
-  "scrapedAt": "2026-12-27T17:24:50.175Z"
+  "scrapedAt": "2026-12-28T21:31:11.341Z"
 },
 {
   "entityName": "ACME COMPANY, L.C.",
@@ -324,7 +324,7 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Acme",
-  "scrapedAt": "2026-12-27T17:25:05.285Z"
+  "scrapedAt": "2026-12-28T21:31:17.333Z"
 },
 {
   "entityName": "PUBLIX SUPER MARKETS, INC.",
@@ -803,7 +803,7 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Publix Super Markets",
-  "scrapedAt": "2026-12-27T17:25:29.077Z"
+  "scrapedAt": "2026-12-28T21:31:21.932Z"
 },
 {
   "entityName": "PUBLIX SUPER MARKETS CHARITIES, INC.",
@@ -1052,5 +1052,5 @@
   "matchedName": null,
   "searchType": "entityName",
   "searchTerm": "Publix Super Markets",
-  "scrapedAt": "2026-12-27T17:25:34.903Z"
+  "scrapedAt": "2026-12-28T21:31:26.748Z"
 }]
