@@ -1,0 +1,15 @@
+2026-12-28T21:44:49.600Z ACTOR: Pulling container image of build Bpi0Pg1hIvho2GIIB from registry.
+2026-12-28T21:45:07.332Z ACTOR: Creating container.
+2026-12-28T21:45:07.395Z ACTOR: Starting container.
+2026-12-28T21:45:07.398Z ACTOR: Running under "LIMITED_PERMISSIONS".
+2026-12-28T21:45:07.518Z Running on architecture: x86_64
+2026-12-28T21:45:07.519Z Will run command: xvfb-run -a -s "-ac -screen 0 1920x1080x24+32 -nolisten tcp" /bin/bash -o pipefail -c npm start --silent
+2026-12-28T21:45:09.017Z INFO  System info {"apifyVersion":"3.8.0","apifyClientVersion":"2.26.1","crawleeVersion":"3.18.3","osType":"Linux","nodeVersion":"v22.24.0"}
+2026-12-28T21:45:09.137Z INFO  Free plan: up to 10 verifications per run. Upgrade to verify more.
+2026-12-28T21:45:09.448Z INFO  TX 17515166332: valid (LANDMARK INTERIOR BUILDERS, INC.)
+2026-12-28T21:45:15.782Z INFO  HI GE-116-386-4064-01: valid (WALMART INC)
+2026-12-28T21:45:20.723Z WARN  ID 000236926: attempt 1 failed: Field "/Permit type/i" not found on the page
+2026-12-28T21:45:26.716Z WARN  ID 000236926: attempt 2 failed: Field "/Permit type/i" not found on the page
+2026-12-28T21:45:26.723Z INFO  ID 000236926: error
+2026-12-28T21:45:35.154Z INFO  CA 123456789: invalid
+2026-12-28T21:45:35.480Z INFO  Done: {"valid":2,"error":1,"invalid":1}
