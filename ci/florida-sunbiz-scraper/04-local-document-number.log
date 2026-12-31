@@ -4,9 +4,48 @@
 
 [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.24.0"}[39m
 [32mINFO[39m [33m PlaywrightCrawler:[39m Starting the crawler.
-[32mINFO[39m  No results for "Z99999999999"
+[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+[90m {"id":"7Njo54nOUssPthz","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","retryCount":1}[39m
+[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+[90m {"id":"oEpmPu396ZMR3Pj","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","retryCount":1}[39m
+[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+[90m {"id":"aabkXCYFWFc3kz7","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","retryCount":1}[39m
+[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+[90m {"id":"oEpmPu396ZMR3Pj","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","retryCount":2}[39m
+[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+[90m {"id":"7Njo54nOUssPthz","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","retryCount":2}[39m
+[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+[90m {"id":"aabkXCYFWFc3kz7","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","retryCount":2}[39m
+[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+[90m {"id":"oEpmPu396ZMR3Pj","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","retryCount":3}[39m
+[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+[90m {"id":"7Njo54nOUssPthz","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","retryCount":3}[39m
+[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
+[90m {"id":"aabkXCYFWFc3kz7","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","retryCount":3}[39m
+[31mERROR[39m[33m PlaywrightCrawler:[39m Request failed and reached maximum retries. Error: Request blocked - received 403 status code.
+    at PlaywrightCrawler._throwOnBlockedRequest (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/internals/basic-crawler.js:954:19)
+    at PlaywrightCrawler._responseHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/browser/internals/browser-crawler.js:395:22)
+    at PlaywrightCrawler._runRequestHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/browser/internals/browser-crawler.js:270:24)
+    at async PlaywrightCrawler._runRequestHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/playwright/internals/playwright-crawler.js:120:9)
+    at async wrap (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/node_modules/@apify/timeout/cjs/index.cjs:56:21)[90m {"id":"oEpmPu396ZMR3Pj","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","method":"GET","uniqueKey":"form:documentNumber:l15000160389"}[39m
+[31mERROR[39m Giving up on https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber: Request blocked - received 403 status code.
+[31mERROR[39m[33m PlaywrightCrawler:[39m Request failed and reached maximum retries. Error: Request blocked - received 403 status code.
+    at PlaywrightCrawler._throwOnBlockedRequest (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/internals/basic-crawler.js:954:19)
+    at PlaywrightCrawler._responseHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/browser/internals/browser-crawler.js:395:22)
+    at PlaywrightCrawler._runRequestHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/browser/internals/browser-crawler.js:270:24)
+    at async PlaywrightCrawler._runRequestHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/playwright/internals/playwright-crawler.js:120:9)
+    at async wrap (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/node_modules/@apify/timeout/cjs/index.cjs:56:21)[90m {"id":"7Njo54nOUssPthz","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","method":"GET","uniqueKey":"form:documentNumber:p21000072292"}[39m
+[31mERROR[39m Giving up on https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber: Request blocked - received 403 status code.
+[31mERROR[39m[33m PlaywrightCrawler:[39m Request failed and reached maximum retries. Error: Request blocked - received 403 status code.
+    at PlaywrightCrawler._throwOnBlockedRequest (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/internals/basic-crawler.js:954:19)
+    at PlaywrightCrawler._responseHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/browser/internals/browser-crawler.js:395:22)
+    at PlaywrightCrawler._runRequestHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/browser/internals/browser-crawler.js:270:24)
+    at async PlaywrightCrawler._runRequestHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/playwright/internals/playwright-crawler.js:120:9)
+    at async wrap (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/node_modules/@apify/timeout/cjs/index.cjs:56:21)[90m {"id":"aabkXCYFWFc3kz7","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber","method":"GET","uniqueKey":"form:documentNumber:z99999999999"}[39m
+[31mERROR[39m Giving up on https://search.sunbiz.org/Inquiry/CorporationSearch/ByDocumentNumber: Request blocked - received 403 status code.
 [32mINFO[39m [33m PlaywrightCrawler:[39m All requests from the queue have been processed, the crawler will shut down.
-[32mINFO[39m [33m PlaywrightCrawler:[39m Final request statistics:[90m {"requestsFinished":3,"requestsFailed":0,"retryHistogram":[3],"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":3538,"requestsFinishedPerMinute":28,"requestsFailedPerMinute":0,"requestTotalDurationMillis":10615,"requestsTotal":3,"crawlerRuntimeMillis":6321}[39m
-[32mINFO[39m [33m PlaywrightCrawler:[39m Finished! Total 3 requests: 3 succeeded, 0 failed.[90m {"terminal":true}[39m
-[32mINFO[39m  Done. 2 entities saved for 3 search term(s).
-items: 2
+[32mINFO[39m [33m PlaywrightCrawler:[39m Final request statistics:[90m {"requestsFinished":0,"requestsFailed":3,"retryHistogram":[null,null,null,3],"requestAvgFailedDurationMillis":2486,"requestAvgFinishedDurationMillis":null,"requestsFinishedPerMinute":0,"requestsFailedPerMinute":12,"requestTotalDurationMillis":7457,"requestsTotal":3,"crawlerRuntimeMillis":14785}[39m
+[32mINFO[39m [33m PlaywrightCrawler:[39m Error analysis:[90m {"totalErrors":3,"uniqueErrors":1,"mostCommonErrors":["3x: Request blocked - received 403 status code. (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/internals/basic-crawler.js:954:19)"]}[39m
+[32mINFO[39m [33m PlaywrightCrawler:[39m Finished! Total 3 requests: 0 succeeded, 3 failed.[90m {"terminal":true}[39m
+[32mINFO[39m  Done. 0 entities saved for 3 search term(s).
+items: 0
