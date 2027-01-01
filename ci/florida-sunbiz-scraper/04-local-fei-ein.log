@@ -4,22 +4,9 @@
 
 [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.24.0"}[39m
 [32mINFO[39m [33m PlaywrightCrawler:[39m Starting the crawler.
-[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
-[90m {"id":"0Vvol42wjzypuuC","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=FeiNumber&inquiryDirectionType=ForwardList&searchNameOrder=475125953&SearchTerm=47-5125953","retryCount":1}[39m
-[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
-[90m {"id":"0Vvol42wjzypuuC","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=FeiNumber&inquiryDirectionType=ForwardList&searchNameOrder=475125953&SearchTerm=47-5125953","retryCount":2}[39m
-[33mWARN[39m [33m PlaywrightCrawler:[39m Reclaiming failed request back to the list or queue. Request blocked - received 403 status code.
-[90m {"id":"0Vvol42wjzypuuC","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=FeiNumber&inquiryDirectionType=ForwardList&searchNameOrder=475125953&SearchTerm=47-5125953","retryCount":3}[39m
-[31mERROR[39m[33m PlaywrightCrawler:[39m Request failed and reached maximum retries. Error: Request blocked - received 403 status code.
-    at PlaywrightCrawler._throwOnBlockedRequest (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/internals/basic-crawler.js:954:19)
-    at PlaywrightCrawler._responseHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/browser/internals/browser-crawler.js:395:22)
-    at PlaywrightCrawler._runRequestHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/browser/internals/browser-crawler.js:270:24)
-    at async PlaywrightCrawler._runRequestHandler (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/playwright/internals/playwright-crawler.js:120:9)
-    at async wrap (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/node_modules/@apify/timeout/cjs/index.cjs:56:21)[90m {"id":"0Vvol42wjzypuuC","url":"https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=FeiNumber&inquiryDirectionType=ForwardList&searchNameOrder=475125953&SearchTerm=47-5125953","method":"GET","uniqueKey":"list:feiEin:47-5125953"}[39m
-[31mERROR[39m Giving up on https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?InquiryType=FeiNumber&inquiryDirectionType=ForwardList&searchNameOrder=475125953&SearchTerm=47-5125953: Request blocked - received 403 status code.
+[32mINFO[39m  "47-5125953": 0 saved, 1 in flight (end of matches)
 [32mINFO[39m [33m PlaywrightCrawler:[39m All requests from the queue have been processed, the crawler will shut down.
-[32mINFO[39m [33m PlaywrightCrawler:[39m Final request statistics:[90m {"requestsFinished":0,"requestsFailed":1,"retryHistogram":[null,null,null,1],"requestAvgFailedDurationMillis":2423,"requestAvgFinishedDurationMillis":null,"requestsFinishedPerMinute":0,"requestsFailedPerMinute":6,"requestTotalDurationMillis":2423,"requestsTotal":1,"crawlerRuntimeMillis":8814}[39m
-[32mINFO[39m [33m PlaywrightCrawler:[39m Error analysis:[90m {"totalErrors":1,"uniqueErrors":1,"mostCommonErrors":["1x: Request blocked - received 403 status code. (/home/runner/work/apify-actors/apify-actors/actors/florida-sunbiz-scraper/node_modules/@crawlee/basic/internals/basic-crawler.js:954:19)"]}[39m
-[32mINFO[39m [33m PlaywrightCrawler:[39m Finished! Total 1 requests: 0 succeeded, 1 failed.[90m {"terminal":true}[39m
-[32mINFO[39m  Done. 0 entities saved for 1 search term(s).
-items: 0
+[32mINFO[39m [33m PlaywrightCrawler:[39m Final request statistics:[90m {"requestsFinished":2,"requestsFailed":0,"retryHistogram":[2],"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":1686,"requestsFinishedPerMinute":30,"requestsFailedPerMinute":0,"requestTotalDurationMillis":3371,"requestsTotal":2,"crawlerRuntimeMillis":3970}[39m
+[32mINFO[39m [33m PlaywrightCrawler:[39m Finished! Total 2 requests: 2 succeeded, 0 failed.[90m {"terminal":true}[39m
+[32mINFO[39m  Done. 1 entities saved for 1 search term(s).
+items: 1
