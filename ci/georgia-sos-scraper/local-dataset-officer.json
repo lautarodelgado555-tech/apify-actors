@@ -3,10 +3,10 @@
     "controlNumber": "26251210",
     "name": "//Seibert/Media Corp",
     "entityType": "Foreign Profit Corporation",
-    "status": "Active/Compliance",
+    "status": "Active/Owes Current Year AR",
     "active": true,
-    "goodStanding": true,
-    "statusNormalized": "active_good_standing",
+    "goodStanding": false,
+    "statusNormalized": "active_owes_annual_registration",
     "formationDate": "2026-12-02",
     "jurisdiction": "Wyoming",
     "purpose": null,
@@ -35,9 +35,9 @@
       }
     ],
     "lastAnnualReportYear": 2026,
-    "annualReportCurrent": true,
-    "annualReportStatus": "not_yet_required",
-    "annualReportDueDate": null,
+    "annualReportCurrent": false,
+    "annualReportStatus": "due",
+    "annualReportDueDate": "2027-04-01",
     "lateFeeApplies": false,
     "lateFeeUsd": null,
     "portalOwesAnnualRegistration": false,
@@ -46,16 +46,16 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "officer",
     "searchTerm": "Bastian",
-    "scrapedAt": "2026-12-31T18:58:02.078Z"
+    "scrapedAt": "2027-01-01T19:00:08.132Z"
   },
   {
     "controlNumber": "14087446",
     "name": "20 W. Duffy Condominium Association, Inc.",
     "entityType": "Domestic Nonprofit Corporation",
-    "status": "Active/Compliance",
+    "status": "Active/Owes Current Year AR",
     "active": true,
-    "goodStanding": true,
-    "statusNormalized": "active_good_standing",
+    "goodStanding": false,
+    "statusNormalized": "active_owes_annual_registration",
     "formationDate": "2014-09-08",
     "jurisdiction": "Georgia",
     "purpose": null,
@@ -84,9 +84,9 @@
       }
     ],
     "lastAnnualReportYear": 2026,
-    "annualReportCurrent": true,
-    "annualReportStatus": "filed",
-    "annualReportDueDate": null,
+    "annualReportCurrent": false,
+    "annualReportStatus": "due",
+    "annualReportDueDate": "2027-04-01",
     "lateFeeApplies": false,
     "lateFeeUsd": null,
     "portalOwesAnnualRegistration": false,
@@ -95,16 +95,16 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "officer",
     "searchTerm": "Bastian",
-    "scrapedAt": "2026-12-31T18:58:02.158Z"
+    "scrapedAt": "2027-01-01T19:00:08.246Z"
   },
   {
     "controlNumber": "10028514",
     "name": "3 Badge Beverage Corporation",
     "entityType": "Foreign Profit Corporation",
-    "status": "Active/Compliance",
+    "status": "Active/Owes Current Year AR",
     "active": true,
-    "goodStanding": true,
-    "statusNormalized": "active_good_standing",
+    "goodStanding": false,
+    "statusNormalized": "active_owes_annual_registration",
     "formationDate": "2010-04-13",
     "jurisdiction": "California",
     "purpose": null,
@@ -133,9 +133,9 @@
       }
     ],
     "lastAnnualReportYear": 2026,
-    "annualReportCurrent": true,
-    "annualReportStatus": "filed",
-    "annualReportDueDate": null,
+    "annualReportCurrent": false,
+    "annualReportStatus": "due",
+    "annualReportDueDate": "2027-04-01",
     "lateFeeApplies": false,
     "lateFeeUsd": null,
     "portalOwesAnnualRegistration": false,
@@ -144,6 +144,6 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "officer",
     "searchTerm": "Bastian",
-    "scrapedAt": "2026-12-31T18:58:02.236Z"
+    "scrapedAt": "2027-01-01T19:00:08.371Z"
   }
 ]

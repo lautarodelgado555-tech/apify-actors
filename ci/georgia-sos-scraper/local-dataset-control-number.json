@@ -3,10 +3,10 @@
     "controlNumber": "H853425",
     "name": "DELTA AIR LINES, INC.",
     "entityType": "Foreign Profit Corporation",
-    "status": "Active/Compliance",
+    "status": "Active/Owes Current Year AR",
     "active": true,
-    "goodStanding": true,
-    "statusNormalized": "active_good_standing",
+    "goodStanding": false,
+    "statusNormalized": "active_owes_annual_registration",
     "formationDate": "1967-05-10",
     "jurisdiction": "Delaware",
     "purpose": null,
@@ -35,9 +35,9 @@
       }
     ],
     "lastAnnualReportYear": 2026,
-    "annualReportCurrent": true,
-    "annualReportStatus": "filed",
-    "annualReportDueDate": null,
+    "annualReportCurrent": false,
+    "annualReportStatus": "due",
+    "annualReportDueDate": "2027-04-01",
     "lateFeeApplies": false,
     "lateFeeUsd": null,
     "portalOwesAnnualRegistration": false,
@@ -46,6 +46,6 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "controlNumber",
     "searchTerm": "H853425",
-    "scrapedAt": "2026-12-31T18:57:41.876Z"
+    "scrapedAt": "2027-01-01T18:59:47.127Z"
   }
 ]

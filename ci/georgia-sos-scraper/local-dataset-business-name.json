@@ -74,16 +74,16 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "businessName",
     "searchTerm": "Delta Air Lines",
-    "scrapedAt": "2026-12-31T18:57:37.745Z"
+    "scrapedAt": "2027-01-01T18:59:38.963Z"
   },
   {
     "controlNumber": "H853425",
     "name": "DELTA AIR LINES, INC.",
     "entityType": "Foreign Profit Corporation",
-    "status": "Active/Compliance",
+    "status": "Active/Owes Current Year AR",
     "active": true,
-    "goodStanding": true,
-    "statusNormalized": "active_good_standing",
+    "goodStanding": false,
+    "statusNormalized": "active_owes_annual_registration",
     "formationDate": "1967-05-10",
     "jurisdiction": "Delaware",
     "purpose": null,
@@ -112,9 +112,9 @@
       }
     ],
     "lastAnnualReportYear": 2026,
-    "annualReportCurrent": true,
-    "annualReportStatus": "filed",
-    "annualReportDueDate": null,
+    "annualReportCurrent": false,
+    "annualReportStatus": "due",
+    "annualReportDueDate": "2027-04-01",
     "lateFeeApplies": false,
     "lateFeeUsd": null,
     "portalOwesAnnualRegistration": false,
@@ -476,16 +476,16 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "businessName",
     "searchTerm": "Delta Air Lines",
-    "scrapedAt": "2026-12-31T18:57:37.969Z"
+    "scrapedAt": "2027-01-01T18:59:39.284Z"
   },
   {
     "controlNumber": "15093060",
     "name": "Coca-Cola Bottling Company United - Central LLC",
     "entityType": "Foreign Limited Liability Company",
-    "status": "Active/Compliance",
+    "status": "Active/Owes Current Year AR",
     "active": true,
-    "goodStanding": true,
-    "statusNormalized": "active_good_standing",
+    "goodStanding": false,
+    "statusNormalized": "active_owes_annual_registration",
     "formationDate": "2015-09-18",
     "jurisdiction": "Delaware",
     "purpose": null,
@@ -498,9 +498,9 @@
     "registeredAgentCounty": "Forsyth",
     "officers": [],
     "lastAnnualReportYear": 2026,
-    "annualReportCurrent": true,
-    "annualReportStatus": "filed",
-    "annualReportDueDate": null,
+    "annualReportCurrent": false,
+    "annualReportStatus": "due",
+    "annualReportDueDate": "2027-04-01",
     "lateFeeApplies": false,
     "lateFeeUsd": null,
     "portalOwesAnnualRegistration": false,
@@ -697,7 +697,7 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "businessName",
     "searchTerm": "Coca-Cola",
-    "scrapedAt": "2026-12-31T18:57:38.981Z"
+    "scrapedAt": "2027-01-01T18:59:39.674Z"
   },
   {
     "controlNumber": "23106606",
@@ -752,16 +752,16 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "businessName",
     "searchTerm": "Coca-Cola",
-    "scrapedAt": "2026-12-31T18:57:39.108Z"
+    "scrapedAt": "2027-01-01T18:59:39.884Z"
   },
   {
     "controlNumber": "K952144",
     "name": "COCA COLA BOTTLING COMPANY UNITED-EAST, LLC",
     "entityType": "Foreign Limited Liability Company",
-    "status": "Active/Compliance",
+    "status": "Active/Owes Current Year AR",
     "active": true,
-    "goodStanding": true,
-    "statusNormalized": "active_good_standing",
+    "goodStanding": false,
+    "statusNormalized": "active_owes_annual_registration",
     "formationDate": "1999-12-20",
     "jurisdiction": "Delaware",
     "purpose": null,
@@ -774,9 +774,9 @@
     "registeredAgentCounty": "Forsyth",
     "officers": [],
     "lastAnnualReportYear": 2026,
-    "annualReportCurrent": true,
-    "annualReportStatus": "filed",
-    "annualReportDueDate": null,
+    "annualReportCurrent": false,
+    "annualReportStatus": "due",
+    "annualReportDueDate": "2027-04-01",
     "lateFeeApplies": false,
     "lateFeeUsd": null,
     "portalOwesAnnualRegistration": false,
@@ -1193,6 +1193,6 @@
     "sourceUrl": "https://ecorp.sos.ga.gov/BusinessSearch",
     "searchType": "businessName",
     "searchTerm": "Coca-Cola",
-    "scrapedAt": "2026-12-31T18:57:39.342Z"
+    "scrapedAt": "2027-01-01T18:59:40.240Z"
   }
 ]
