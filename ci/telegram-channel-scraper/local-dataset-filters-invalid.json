@@ -7,7 +7,7 @@
     "url": "https://t.me/telegram/460",
     "date": "2026-08-26T19:12:34.000Z",
     "text": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog:\nhttps://telegram.org/blog/welcome-messages-buttons-TG-13\n\nAugust Features\n1 • 2 • 3 • 4 • 5 • More",
-    "views": 3550000,
+    "views": 3580000,
     "reactions": [],
     "reactionsTotal": 0,
     "forwardedFrom": null,
@@ -21,7 +21,7 @@
       "siteName": "Telegram",
       "title": "Welcome Messages, Buttons in Messages and Signed Gifts",
       "description": "Introducing Welcome Messages to greet new members of groups or channels, Buttons in Messages to make any text interactive, Inline Documents in Messages and much more.",
-      "imageUrl": "https://cdn4.telesco.pe/file/aTEOJnmXiGYBqe-VJVVyfjyS6qM_wfd57BKFkLLmJnHTVz3ZYPUN3D-N6GMaS325djoEZ0POzJwUUhysJFtldmiWa-DMMui51h6qvD-lEzl3G5pa1hpHofvqDPirI1pPlNVuSq0By95W-5go2DR7eLPT20xtWqpiqUEjxJNSj9Vq9ySwD2_uGbu8MV0VSsFnFt1Rbyz5y47XyQ5TVfo8lZHHsbEnkSIDCPSCxrjcLCZb_bTf3P6cDM_9DrcY6wgpM0Aj5JnSKxkEa64LCk-vzCGel3GM0Sj2H3NSxXMHoVr0WIyjo3upee7UnI5mZWWyb3kQ6Pqy2djKgHFRErzbHQ.jpg"
+      "imageUrl": "https://cdn4.telesco.pe/file/kb49lMJx3gkxz8Q6TmWUsqNbDaQGSQHUUilg406bxmLHp3hBwPovQOKBACNc1iDC6psMITpj4mHXlSQFyw_BT0GVEG9giU6H-RRlXrQQE-oqohEmYKZstSTDoNRw-RYKKvJZyYQ2HxvC0dp5mQL1iCfnXKzQBoAz2RtMhngV3QJSujNlBiCmcZpljmGX3o4l5P43viT7aCmPotAHLJOdQbzdBAZfanQv9UAXyP6SiAv7Cdo5clnPX5QgnmzQ2wA-Nc55m6wIwZ-iI0SfOURWtrCNaa6hRtODPoFRf8JJprs-URtg-eOt5g02-eVBsdKlp3G-6oMrt5zSN-viODhOCw.jpg"
     },
     "media": [],
     "mediaTypes": [],
@@ -37,7 +37,92 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-31T19:02:15.438Z"
+    "scrapedAt": "2027-01-01T19:04:25.368Z"
+  },
+  {
+    "channel": "tginfo",
+    "channelTitle": "Telegram Info",
+    "channelSubscribers": 88000,
+    "messageId": 4473,
+    "url": "https://t.me/tginfo/4473",
+    "date": "2026-12-31T23:55:13.000Z",
+    "text": "В Telegram Desktop 7.6.1 Beta появились секретные чаты\n\nКоманда разработки Telegram Desktop в своём официальном канале поздравила пользователей с Новым годом и объявила о выходе бета-версии 7.6.1, главной новинкой которой стала долгожданная поддержка секретных чатов.\n\nПри тестировании стоит помнить, что секретные чаты не синхронизируются между устройствами, поэтому существующие переписки со смартфона на ПК не появятся.\n\nИзвестные ограничения:\n • Защита от скриншотов не работает на Linux. На Windows защита работает только для контента с таймером уничтожения.\n • Чтобы просматривать некоторые крупные файлы, их может быть необходимо сохранить на диск в расшифрованном виде.\n\nОтсутствие секретных чатов годами оставалось одним из главных отличий мультиплатформенного Telegram Desktop от мобильных приложений и нативного клиента для macOS.\n\nПользователям Windows, которым требовалось сквозное шифрование на ПК, приходилось полагаться на клиент Unigram, который поддерживал секретные чаты ещё с 2018 года.\n\nЭто не первая попытка разработчиков перенести функцию в официальный десктопный клиент. В апреле 2023 года мы рассказывали об экспериментальной альфа-версии Telegram Desktop на базе библиотеки TDLib, где уже работали локальная база сообщений и секретные чаты. Однако тогда сам разработчик предупреждал, что экспериментальная архитектура уступает по безопасности: например, TDLib хранила загруженные медиафайлы без шифрования даже при включённом локальном коде доступа.\n\nСкачать: с официального сайта или включив получение бета-версий в Настройки › Продвинутые настройки › Устанавливать бета-версии.\n\nПодписывайтесь на наш второй канал @BetaInfo, чтобы одними из первых узнавать о будущих обновлениях Telegram.\n\n#обновление #desktop #beta",
+    "views": 10300,
+    "reactions": [
+      {
+        "emoji": "⭐",
+        "count": 21,
+        "paid": true
+      },
+      {
+        "emoji": "👍",
+        "count": 147
+      },
+      {
+        "emoji": "🎉",
+        "count": 54
+      },
+      {
+        "emoji": "👏",
+        "count": 30
+      },
+      {
+        "emoji": "🥰",
+        "count": 14
+      },
+      {
+        "emoji": "🤡",
+        "count": 7
+      },
+      {
+        "emoji": "👎",
+        "count": 6
+      },
+      {
+        "emoji": "😍",
+        "count": 3
+      },
+      {
+        "emoji": "🤬",
+        "count": 2
+      }
+    ],
+    "reactionsTotal": 284,
+    "forwardedFrom": null,
+    "replyTo": null,
+    "author": "Sominemo",
+    "viaBot": null,
+    "isService": false,
+    "edited": true,
+    "linkPreview": null,
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/bNWsjDgcOPNkgGdtzKdmQjK_8AyG1u8YzwJGFCUWZ3UBUtzsB74QWWKCkBD9_ePDdKyjQDeLD_y--0fGJ9mNGLJjeMM9q3jCjfyUB93gqqLhk9iipe44tBWEvLldF5CGfwcWWZ86tNk8b7GwcWuCifva4wCFvWgFVul7rny5Lf1maeL6h_tU4j_1OH8cnUkjx-XiqTi9RPqS6YWu0B42mo9_-mDEpvGa4wWMvEobBQFh_70JEHwJZaTFtTkHz5oBKcfcVizvWjUio_uDd_JRkTQTSrJXA_lNo9Zibchtvenbz1AiZ9ZeBvvLYUz7JCOpBJu5ZpjZrxyFuuFU7H3VYA.jpg",
+        "messageUrl": "https://t.me/tginfo/4473"
+      }
+    ],
+    "mediaTypes": [
+      "photo"
+    ],
+    "poll": null,
+    "html": "<b>В Telegram Desktop 7.6.1 Beta появились секретные чаты</b><br><br>Команда разработки Telegram Desktop в своём <a href=\"https://t.me/desktop/70\">официальном канале</a> поздравила пользователей с Новым годом и объявила о выходе бета-версии <b>7.6.1</b>, главной новинкой которой стала долгожданная поддержка секретных чатов.<br><br><blockquote>При тестировании стоит помнить, что секретные чаты не синхронизируются между устройствами, поэтому существующие переписки со смартфона на ПК не появятся.</blockquote><br><br><b>Известные ограничения:</b><br> • Защита от скриншотов не работает на Linux. На Windows защита работает только для контента с таймером уничтожения.<br> • Чтобы просматривать некоторые крупные файлы, их может быть необходимо сохранить на диск в расшифрованном виде.<br><br>Отсутствие секретных чатов годами оставалось одним из главных отличий мультиплатформенного Telegram Desktop от мобильных приложений и нативного клиента для macOS. <br><br>Пользователям Windows, которым требовалось сквозное шифрование на ПК, приходилось полагаться на клиент <a href=\"https://t.me/unigram\">Unigram</a>, который поддерживал секретные чаты <a href=\"https://t.me/tginfo/1212\">ещё с 2018 года</a>.<br><br>Это не первая попытка разработчиков перенести функцию в официальный десктопный клиент. В апреле 2023 года мы <a href=\"https://t.me/tginfo/3650\">рассказывали</a> об экспериментальной альфа-версии Telegram Desktop на базе библиотеки TDLib, где уже работали локальная база сообщений и секретные чаты. Однако тогда сам разработчик предупреждал, что экспериментальная архитектура уступает по безопасности: например, TDLib хранила загруженные медиафайлы без шифрования даже при включённом локальном коде доступа.<br><br><b>Скачать:</b> с <a href=\"https://desktop.telegram.org/changelog#beta-version\">официального сайта</a> или включив получение бета-версий в <i>Настройки</i> › <i>Продвинутые настройки</i> › <i>Устанавливать бета-версии</i>.<br><br><blockquote>Подписывайтесь на наш второй канал <a href=\"https://t.me/BetaInfo\"><b>@BetaInfo</b></a>, чтобы одними из первых узнавать о будущих обновлениях Telegram.</blockquote><br><br><a href=\"?q=%23%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5\">#обновление</a> <a href=\"?q=%23desktop\">#desktop</a> <a href=\"?q=%23beta\">#beta</a>",
+    "links": [
+      "https://t.me/desktop/70",
+      "https://t.me/unigram",
+      "https://t.me/tginfo/1212",
+      "https://t.me/tginfo/3650",
+      "https://desktop.telegram.org/changelog#beta-version"
+    ],
+    "mentions": [
+      "@BetaInfo"
+    ],
+    "hashtags": [
+      "#обновление",
+      "#desktop",
+      "#beta"
+    ],
+    "scrapedAt": "2027-01-01T19:04:25.441Z"
   },
   {
     "channel": "telegram",
@@ -47,7 +132,7 @@
     "url": "https://t.me/telegram/458",
     "date": "2026-08-26T19:12:04.000Z",
     "text": "Placeholders for App Updates. If a user with an outdated app encounters a new feature, they can now instantly tap to download the latest update.\n\nAugust Features\n1 • 2 • 3 • 4 • 5 • More",
-    "views": 1910000,
+    "views": 1920000,
     "reactions": [],
     "reactionsTotal": 0,
     "forwardedFrom": null,
@@ -60,7 +145,7 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn1.telesco.pe/file/iepJMY6tdVrN69NwJG5DMoN-3DMrrVCaugWK3bLqr4_ad2-E-Ayh17NDLOCWc38KqIM49Fkd8r-1KrRykm7EoeBHizgvEI8qiygm16Z09qKUtBfZtc1wtAngFuVq9uJbJslcVawrNcpHKyBqqGPTlL_8xtd5a_5mg-U2IHxAcVfrIn7jrc9oTY9uxHvxOhwhbcDrqaXOh2hSwmRuh_Tg4JM148Nag83pIgR2_Va6xRxLuDFfMtIMa-q5XV9i53r2QJm4C8xEC1BRET8eUWshLxQA9HHTQNFOG7W42aa4dy03K8Dt12brncep5_NcCHTwATa0osi-PST1whniVZSbDA.jpg",
+        "url": "https://cdn1.telesco.pe/file/JUlGH_xJS5svJ_nPb1rnWDZ7IQLM2DLqDlelTTI9o4CNfJeWWm6RT2qWIM8GLpKaEAgY8RqIM8R99OmBf8BQf7YCdR66WhCqlfpDOed7eG1qzDdX9aHfRcLcmGHR8g5uPcbx_iDqVbTDNEMb6l5xf88r0_GD9yKj1Fx9gCD306t-z81wXzbjKUQcxAN6jF1Lk2GO6Au1ZxjBPKIlajHHh1XozqNLP822L8jA-WpoPAs_uHYi8kWp77lGwFABeB572aNCvKUE46xwBDHg3xFyBuzXolITKBz2cIEdc0EpN5ugct_gJ7kmaeLZ0q2DisngkTz6xuL5ttP4cdMC5ubjxQ.jpg",
         "messageUrl": "https://t.me/telegram/458"
       }
     ],
@@ -78,39 +163,80 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-31T19:02:15.447Z"
+    "scrapedAt": "2027-01-01T19:04:25.445Z"
   },
   {
     "channel": "tginfo",
     "channelTitle": "Telegram Info",
-    "channelSubscribers": 87900,
+    "channelSubscribers": 88000,
     "messageId": 4472,
     "url": "https://t.me/tginfo/4472",
     "date": "2026-12-31T19:00:35.000Z",
-    "text": "Telegram снова не выдержал наплыва желающих купить звёзды\n\nК сожалению, платформа Telegram опять оказалась не способна обработать все платежи в последний день года. Как и прежде, за несколько часов до нового года звёзды и подарки перестали приходить пользователям, которые их покупают.\n\nВ этом году приложения Telegram также перестали показывать баланс звёзд некоторым пользователям. Также наблюдаются сбои в работе GRAM Wallet и в механизмах монетизацию каналов и ботов.\n\n#сбои",
-    "views": 1,
+    "text": "Telegram снова не выдержал наплыва желающих купить звёзды\n\nК сожалению, платформа Telegram опять оказалась не способна обработать все платежи в последний день года. Как и прежде, за несколько часов до нового года звёзды и подарки перестали приходить пользователям, которые их покупают.\n\nВ этом году приложения Telegram также перестали показывать баланс звёзд некоторым пользователям. Также наблюдаются сбои в работе Gram Wallet и в механизмах монетизации каналов и ботов.\n\n#сбои",
+    "views": 12700,
     "reactions": [
       {
+        "emoji": "⭐",
+        "count": 3,
+        "paid": true
+      },
+      {
+        "emoji": "🎉",
+        "count": 135
+      },
+      {
+        "emoji": "🤡",
+        "count": 51
+      },
+      {
         "emoji": "👏",
-        "count": 1
+        "count": 36
+      },
+      {
+        "emoji": "👍",
+        "count": 23
+      },
+      {
+        "emoji": "😍",
+        "count": 7
+      },
+      {
+        "emoji": "🍾",
+        "count": 6
+      },
+      {
+        "emoji": "🤬",
+        "count": 5
+      },
+      {
+        "emoji": "👎",
+        "count": 4
       },
       {
         "emoji": "🆒",
+        "count": 4
+      },
+      {
+        "emoji": "🥰",
+        "count": 2
+      },
+      {
+        "emoji": "😱",
         "count": 1
       }
     ],
-    "reactionsTotal": 2,
+    "reactionsTotal": 277,
     "forwardedFrom": null,
     "replyTo": null,
     "author": null,
     "viaBot": null,
     "isService": false,
-    "edited": false,
+    "edited": true,
     "linkPreview": null,
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/dFwga3RllmAejV6OZWrYSOV7vo8qBsmc4a7J6PgYnW5I9RMn_GXbSudYxcsh74e_jQzVPaPvlBIUmc1OgsSUApy_TpdR1OgM4ICZZMGG6QPyp9Wu5_-kc6K3uZGgrbCdfP5ODNV0EamB3j1RvA4kXI7l-uXb3jmdWCZEdR2b6nsogbYo1sgkzjeJm-lWzoIL3IQVweGfJ7HHAWTY0XLLJ_1V5X_FieAP3UwMhcws6q8RECcVfOMicKuzjNc8qqXDG-LZyNNi86lkRtXEDCZURm7yHqEuIOxoXO3jKDj4ZHNwgihnH4q-Tk-Hnuh3aE0TOfUA7ZccqG9ZTQkrJ8mMuQ.jpg",
+        "url": "https://cdn4.telesco.pe/file/KhdeHoHx9qN1jp0Awt4v6w1ntxxl3KdZtLLwSjrOYw6PAfxSYTp9GxzvwWCIwVB8XgKUBREeJ2aADJGNilXXWubWetdo0IjFlz6d16Bzs_pVFQIcLtkq21Z4RK5xzSVorDkLXCaASc0sqWQF_33tQ-ph0jngNimMtIjUL2keXMBiMnmoyLHswlHkKzIoXf9PMsI58jqe3xjUsC0HlUWrRM37dybe5MOVTBlMAqaXvTXPZ-c6emdqpcPGST-DouaTxJgIdbfDdW2NziprybQUjy-O1tV2gAaenGSqNih4GEHNZTe9YCoxtGywrHLzICeDd7vR6MHijktyYJ4M8jojow.jpg",
         "messageUrl": "https://t.me/tginfo/4472"
       }
     ],
@@ -118,13 +244,13 @@
       "photo"
     ],
     "poll": null,
-    "html": "<b>Telegram снова не выдержал наплыва желающих купить звёзды</b><br><br>К сожалению, платформа Telegram опять оказалась не способна обработать все платежи в последний день года. Как и прежде, за несколько часов до нового года звёзды и подарки перестали приходить пользователям, которые их покупают. <br><br>В этом году приложения Telegram также перестали показывать баланс звёзд некоторым пользователям. Также наблюдаются сбои в работе GRAM Wallet и в механизмах монетизацию каналов и ботов.<br><br><a href=\"?q=%23%D1%81%D0%B1%D0%BE%D0%B8\">#сбои</a>",
+    "html": "<b>Telegram снова не выдержал наплыва желающих купить звёзды</b><br><br>К сожалению, платформа Telegram опять оказалась не способна обработать все платежи в последний день года. Как и прежде, за несколько часов до нового года звёзды и подарки перестали приходить пользователям, которые их покупают. <br><br>В этом году приложения Telegram также перестали показывать баланс звёзд некоторым пользователям. Также наблюдаются сбои в работе Gram Wallet и в механизмах монетизации каналов и ботов.<br><br><a href=\"?q=%23%D1%81%D0%B1%D0%BE%D0%B8\">#сбои</a>",
     "links": [],
     "mentions": [],
     "hashtags": [
       "#сбои"
     ],
-    "scrapedAt": "2026-12-31T19:02:15.543Z"
+    "scrapedAt": "2027-01-01T19:04:25.446Z"
   },
   {
     "channel": "telegram",
@@ -134,7 +260,7 @@
     "url": "https://t.me/telegram/454",
     "date": "2026-07-19T17:58:20.000Z",
     "text": "For all the details on these new features, check out our blog:\nhttps://telegram.org/blog/communities-editor-invisible-messages\n\nJuly Features\n1 • 2 • 3 • 4 • More",
-    "views": 2920000,
+    "views": 2930000,
     "reactions": [],
     "reactionsTotal": 0,
     "forwardedFrom": null,
@@ -148,7 +274,7 @@
       "siteName": "Telegram",
       "title": "Rich Text Editor, Communities, Ephemeral Messages in Groups, 350 Million GIFs",
       "description": "Introducing a rich text editor to format and generate text, Telegram Communities linking together several groups, channels and bots, ephemeral bot messages in groups, search for over 350 million GIFs and much more.",
-      "imageUrl": "https://cdn4.telesco.pe/file/ZmQKYXSpRF0ezAMymtrbMq5DqsMJOWd9Q4Ebq-cZiPFUN2g4S540wGrEpFvhqvDL56yJLzjaREAFuRmagoZCvUvlWldMo1f7qRY7rZ0pFP6U5TfV8jupAXOryu42Klx0_8lPkGYVkxXBUasz9jcwG8azuaaSDXLKGCV_C7J1hIzoqHcDyhZ5iul9OENc8iD29G3JlPxma8tMFGaPjHJyoNRGEGJcGgPHZcL3Q36uSsjYKmoGvOJdbxijpLmpLB87LHkTy1c2nhDnbVx0XwokFI4mauVvhzEVB5-uwp7nV_n0t6kCH0kznkVhXKFE3jhVI1ybwEgtWuDO_2e7Ajqk_g.jpg"
+      "imageUrl": "https://cdn4.telesco.pe/file/pGKySPt6xZMrEn8T7IWzzmxnvOUbWM-RUVoW6br77k-t8mzktVSLu8CgnnBvM0grhf7P0jCgSSrl9sHoS2KNXUzFSpxJq4f7zBEEGNd-3WB783sA6wJ157kb29UfILnq1radvv5Jkc_WLpyW1XXy_9xow5_SuQq-iUToGEd-0N3DOVG_bV_reu_6mpRzvhzrHwzIGIV-ItaiiJsIUtf6G3opVzvwYVzWiAP_cUs0IQQbuYXf9efrB6kAZL1NDXw2qZiFD-yhTO7zUYEohcDGeM98ELOWZW6L4I_Gg8VZ1rwJ8r8rD6J4irR9KG7hhI4gQ3Iwyh-m4ZqBvUVfpLdEYQ.jpg"
     },
     "media": [],
     "mediaTypes": [],
@@ -163,52 +289,56 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-31T19:02:15.547Z"
+    "scrapedAt": "2027-01-01T19:04:25.446Z"
   },
   {
     "channel": "tginfo",
     "channelTitle": "Telegram Info",
-    "channelSubscribers": 87900,
+    "channelSubscribers": 88000,
     "messageId": 4471,
     "url": "https://t.me/tginfo/4471",
     "date": "2026-12-31T15:10:19.000Z",
     "text": "Telegram для Android и iOS обновились до версии 13.5, а Telegram Desktop — до версии 7.6\n\nС наступающим 2027 годом, дорогие читатели! Делимся подробностями, связанными с заключительным обновлением Telegram в уходящем году:\n\n • Улучшение функции видеосообщений: В приложениях были обнаружены опции, которые позволяют пользователям изменять форму отправляемых видеосообщений и вести запись с двух камер одновременно. Кроме того, теперь можно регулировать зум посредством кнопок в интерфейсе записываемого «кружочка» или с помощью жеста пальцем поперёк экрана.\n\n⚠️ В настоящее время выбор формы «кружочка» и одновременная запись видео с фронтальной и передней камер отключены на стороне сервера.\n\nУлучшения, связанные с настройкой зума видеосообщения, доступны всем пользователям, обновившим приложение до актуальной версии.\n\n • Упрощённый дизайн диалогов: В разделе «Настройки чатов» появилась возможность отключить отображение «пузырьков» для входящих сообщений во всех чатах, за счёт чего на экране девайса поместится больше текстового контента.\n\n • Маркетплейс подарков: В разделе настроек аккаунта появилась отдельная вкладка, в которой отображаются все улучшенные подарки, выставленные на продажу внутри Telegram. Площадка поддерживает фильтрацию NFT по коллекциям, моделям, фонам, узорам, порядковым номерам и прочим параметрам, а также запоминает последние поисковые запросы.\n\nПрочие нововведения\n • Появилась вкладка с настройками новостной ленты.\n • Поддержка стейкинга Gram прямо во встроенном кошельке, а также отображение в профилях пользователей количества валюты, размещённой в стейкинге.\n • Добавлена опция масштабирования сетки внутри меню вложений при помощи жеста двумя пальцами.\n • Встроена защита содержимого служебных чатов, от которых приходят одноразовые коды подтверждения, во время звонка или записи экрана.\n • Добавлены новые анимационные эффекты в профилях пользователей на Android.\n • Переработан внешний вид окна коллекционного юзернейма, привязанного к профилю.\n\nСкачать обновление\n • Android: Google Play, APK с официального сайта или верифицированного канала.\n • iOS: App Store.\n • Windows / macOS / Linux: официальный сайт или GitHub.\n • Windows: Microsoft Store.\n • Linux: Flathub, Snapcraft.\n • macOS: App Store или с верифицированного канала.\n\n#обновление #Android #iOS #Desktop #macOS",
-    "views": 6190,
+    "views": 12800,
     "reactions": [
       {
         "emoji": "👍",
-        "count": 67
+        "count": 86
       },
       {
         "emoji": "🎉",
-        "count": 30
+        "count": 37
       },
       {
         "emoji": "👏",
-        "count": 14
+        "count": 25
       },
       {
         "emoji": "🍾",
-        "count": 6
+        "count": 9
       },
       {
         "emoji": "🤬",
-        "count": 4
+        "count": 6
       },
       {
         "emoji": "🤡",
-        "count": 2
+        "count": 5
+      },
+      {
+        "emoji": "🆒",
+        "count": 4
       },
       {
         "emoji": "🥰",
-        "count": 1
+        "count": 2
       },
       {
         "emoji": "😱",
-        "count": 1
+        "count": 2
       }
     ],
-    "reactionsTotal": 125,
+    "reactionsTotal": 176,
     "forwardedFrom": null,
     "replyTo": null,
     "author": "Полян",
@@ -219,7 +349,7 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/fTBmad7BgzMYLyTApO7ApBK3lXGh3xulQa0Deygo0IwbybDUmKs5UuJnYbt0RleFiS3R7FIjaOjbIoaYJho1ewuHL1EFFlRSY2xVUf2kbNejgQd9sTB3yO3QkYeTLH7cJ99W4tVYTeJPbHqkFrzGwH7IGCaae36Uh4sQVayaIxyR86Y_XetXWu-tCbelzYBoM-tC76sRMDb9IOg8KKLRbGngvghgB3pvVBatQWuah5yHBVRvgz_uJhwoOJdAGi7OPq-w6mVoIpoezGTwG10zo7j38q73CDggIWvOb4tY7jHZVLoGO6M-l-GTz2EtRglfwkPcxiGNEEHM2j--BPF91g.jpg",
+        "url": "https://cdn4.telesco.pe/file/Qh6W2m5GePxjwGCW0YdijGrpbO8CRj0eJgwbf9SjqOwRQKYq_iWIt80pyILMmSBsmL7D2-w_AlX27PZLhQzfAVRIwW51mpWEMIVLVHJehc8Q0NppVg9K41zPSE5TA06nfhL8sfGc-JDXXIIVBfnQ74mglogL38sFh3QhKIT-iygO01Dq8lF9hu_uQ4MoL6MzSccMb3vYGg06-tJ9yrymykNbWOvrA5tpbxnFMOUiTIWkj6zeWx4tGIn_S9h60rSGAovm7j0z_fuU5lz4KSnqNpZZ7ivA2cWstR0RS7TOm-7blrVmSU5FeNoVR8bs1BxaLm9nSLvris6ko_VGn5durg.jpg",
         "messageUrl": "https://t.me/tginfo/4471"
       }
     ],
@@ -255,7 +385,7 @@
       "#Desktop",
       "#macOS"
     ],
-    "scrapedAt": "2026-12-31T19:02:15.548Z"
+    "scrapedAt": "2027-01-01T19:04:25.447Z"
   },
   {
     "channel": "telegram",
@@ -278,8 +408,8 @@
     "media": [
       {
         "type": "video",
-        "url": "https://cdn1.telesco.pe/file/e07208aa9b.mp4?token=LU4-0mHQtZkBWF26q6A0KCYDU96st4r1I19Vkzto8M9x1tiJBD0rWhoMAed5akA57qnau6aWtpFi8IEbkLgr6LEBlWSMdPk1qJmGSDictDGk5M52uf3tw4YnbKpYBbm3myE5QsJQPXgmLw6mgl8AFShBEyN7cI1Zn1irGPU331_ZkDy6nlQfPMk_EQqNGMthG8OTP6HlfM-nl4R3vhqldbxWmXS4np3JXCjFVv-4DKSs_ioIl4N6_WX5aTATx7rOLTdqLHp7J9dPHW6DjJ_I2Xk9h8ImvxqWPKrPfZpVfVZN3HnB-5Sj3xpnsawnce97rwRh4v7YsLUQNubq5h_sCw",
-        "thumbnailUrl": "https://cdn1.telesco.pe/file/jmiYDMu1YaujSHri2E9MLxN8A3RH92gb5k4xB8Sh1tN6usuqYQGNpjgubGXxjgEsxEpeE20btv2Awae1dzDfj62oUcPyCPTlP1U8g4JoR-mmiORCajrwTjTcV-L2-Qgxh5LR7eJetQkVLRO8zeWtUN2eIQr7C_sGlQume3miSl18-JTOeERssH538f3lu55c4Nn8nYjmm96w_wvWyQlECRUGLojNSfj9v3dum2Fae4UcQ_sEXALeCDxe_-xB3xgnexJYo3RoTNWaebxwLQHLs7zllehh9q7A6ktN7Bm9XcMrOgH1KEY1E86a8Y6ZIcNICmFl4ohmHtus_7K82i6LJw",
+        "url": "https://cdn1.telesco.pe/file/e07208aa9b.mp4?token=fQbCM5aUYBkz0JqgyiPNBWTjceKsZG-SmeaFq3acImdB4gKT1cv0dOnXt4F8ZXJNFOgdwRog1bgxRI7vYjbPHE7dTJWUEYack6FxrNjJX1PjuuvjGMyn5TujQ1A4hJWPvd9gdsgDHOlaRc845UZkgwR6Qbobw9WknrUhfOPHhpnalV0PIANBcAssSZZ85URy5_chHGd6kifEH1p-pTKaI0X_vdt6Xv0tSXa5DTyxJkKlxJgH4YO4RAy11l8wpwAy04vIE_rgeN3lploxSf0XWbMo4nps2YJ_gD27LHyy7XsRLQXKar_kIKlkIOb0YSfPe8tCQR-SrJhuULwhlJ1fHw",
+        "thumbnailUrl": "https://cdn1.telesco.pe/file/G42BnHAuDjFCtndd5o6xyiPtsi5W6BxFTdxDGGMCHWSGmWH61ST9FKxoHRHP-B6VAZro2dA8ocjv5GTk6kADMUGuq35256ppshxsXZHNnEdOkGGCReXLH_NO1x8YLWaVtXLTV1WBwzAOcNV1jxmVczifOUIvfBEcJKhhGWx0RegH6SeD_4kPcUe--Yv9sS1z0j0OQHksJgIt2XFTfjlarJ6j-kqq5kSEmuEQ9ximWHfL6YkxXL8FoMvcryMzxKM-eMNOtZoZytXsNj4J6rlnaBkf1nyC3VnzcfW7gSlHxCyIvEUMkp5ilUBic9aWZ0K-f_HYKNRxitdq8zj44YQGyA",
         "duration": "0:09",
         "messageUrl": "https://t.me/telegram/453"
       }
@@ -297,17 +427,17 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-31T19:02:15.549Z"
+    "scrapedAt": "2027-01-01T19:04:25.447Z"
   },
   {
     "channel": "tginfo",
     "channelTitle": "Telegram Info",
-    "channelSubscribers": 87900,
+    "channelSubscribers": 88000,
     "messageId": 4468,
     "url": "https://t.me/tginfo/4468",
     "date": "2026-12-15T07:01:50.000Z",
     "text": "С 1 января 2027 года в РФ заработает запрет на рекламу в Telegram\n\nФАС сообщила «Коммерсанту», что не станет продлевать переходный период для рекламы в Telegram и YouTube. Отсрочка истекает 31 декабря 2026 года, после чего за размещения на обеих площадках начнут штрафовать.\n\nГлавное:\n\n • Под российский закон «О рекламе» подпадает любая реклама, субъективно нацеленная на жителей РФ — вне зависимости от резидентства платформы, рекламодателя или владельца канала.\n\n • Ответственность по статье 38 закона несут обе стороны: и рекламодатель, и рекламораспространитель. Штрафы составляют до 2 500 ₽ для физлиц, до 20 000 ₽ для ИП и должностных лиц и до 500 тыс. ₽ для юрлиц.\n\n • При проверках ФАС анализирует содержание поста, даты договора и публикации, основания размещения и платёжные поручения.\n\nКонтекст\n\n • Запрет рекламы в Instagram: Для сравнения, с 1 сентября 2025 года в России действует запрет на рекламу на ряде ресурсов, включая Instagram. По оценке АППСИМ*, которую приводят «Известия», объём рекламы у российских блогеров в Instagram в 2026 году составит около 8 млрд ₽ — на 23% меньше, чем годом ранее. Коммерческий сервис WhoIsBlogger зафиксировал снижение по другому показателю: в первом полугодии 2026 года рекламные публикации в Instagram у отслеживаемых блогеров с аудиторией от 10 тыс. подписчиков набрали на 39% меньше просмотров, чем за тот же период 2025 года.\n\n • Реестр каналов: С ноября 2024 года крупные каналы обязали регистрироваться в РКН и размещать метку 🅰, а с 1 января 2025-го незарегистрированным площадкам запретили публиковать рекламу, собирать донаты и попадать в репосты. При этом на практике системного контроля за отсутствием метки так и не появилось.\n\n • Первые дела ФАС: В марте 2026 года резонанс вокруг запрета начался с дела против блогера Марии Лоскутовой: в начале года в её Telegram-канале вышло несколько интеграций, оформленных с договором и маркировкой, однако Роскомнадзор усмотрел нарушение в самом факте размещения рекламы в мессенджере и передал материалы в ФАС. Позже ведомство возбудило аналогичное дело за рекламу на YouTube.\n\n • Переходный период: Вслед за этим ФАС официально признала рекламу в Telegram незаконной из-за ограничений доступа со стороны РКН, но вскоре ввела мораторий на штрафы до конца года. При этом весной рекламные бюджеты в мессенджере продолжили расти, а агентства начали подписывать с клиентами допсоглашения, перекладывающие возможные штрафы на заказчика.\n\n#проРекламу",
-    "views": 40600,
+    "views": 42400,
     "reactions": [
       {
         "emoji": "⭐",
@@ -320,15 +450,15 @@
       },
       {
         "emoji": "👏",
-        "count": 340
+        "count": 341
       },
       {
         "emoji": "🤡",
-        "count": 319
+        "count": 318
       },
       {
         "emoji": "🎉",
-        "count": 274
+        "count": 275
       },
       {
         "emoji": "🤬",
@@ -343,12 +473,12 @@
         "count": 18
       },
       {
-        "emoji": "😱",
+        "emoji": "🥰",
         "count": 13
       },
       {
-        "emoji": "🥰",
-        "count": 12
+        "emoji": "😱",
+        "count": 13
       },
       {
         "emoji": "🍾",
@@ -356,10 +486,10 @@
       },
       {
         "emoji": "🆒",
-        "count": 11
+        "count": 12
       }
     ],
-    "reactionsTotal": 1664,
+    "reactionsTotal": 1667,
     "forwardedFrom": null,
     "replyTo": null,
     "author": null,
@@ -370,7 +500,7 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/eYAO5N21LfEFum_JcUum7EWikz3tFCRWk0fjlPQym-A4P-OqoeBEfAi5WLetasurQ163OAAtAzlZrrNXf_KqOUHMH8MrdBFU63a4Txfhab4DHzRbx2Q8UHjlmgZ7iSuXG9SYrJB9dSOAmAhxOyEpFEQmvKfJxYJJr3_iCuWtM8n90PMkEjfEbvnBLFVkN4N31hOwuto_PZAu-hACCkYSr55ArQho4ieqq0M4dBk29R37lpfbgGFM5V0RNOZ6xgOqM4kihyKxii-E3ayqjjreUxhfnw00BQTT3048r6DfDDTRGjIqoTo632t_Gtp345pzvg6h4zAGRbdQLpQUa8i31g.jpg",
+        "url": "https://cdn4.telesco.pe/file/YKQQts_V_p3gS1OnEqK2drhvHzaalLsu8kfUVMb_Wqtx4qd4uZb_Rsadkgyuz1iUl3y4Ize4WJLV4gAO4JLzHLxbJCa_HTFUVbnwpl9M6pT-EQAL4UFqj1SCpz_7hXAgc3jIfMPbGQsO9rEYkSqLuMPckXd9yEVxiFFTZ0huOVPf9w1Qt9VnQC1hUkWO1gdqtYd0ZDqp5gDQWj4NNBzAkOaA1MMkh9p1FkfTwI-yXPXkYVfkR-MgwOaVbPXxWrxfULzA62mw0eEdiUhsyg5EdikhlWUxmi1zcVv1mvMfnDkyy3bEXY6T36YMZdXN3y3I_UO-v55ojPpi1Hfu0fQQBQ.jpg",
         "messageUrl": "https://t.me/tginfo/4468"
       }
     ],
@@ -396,7 +526,7 @@
     "hashtags": [
       "#проРекламу"
     ],
-    "scrapedAt": "2026-12-31T19:02:15.550Z"
+    "scrapedAt": "2027-01-01T19:04:25.448Z"
   },
   {
     "channel": "telegram",
@@ -406,7 +536,7 @@
     "url": "https://t.me/telegram/451",
     "date": "2026-07-19T17:57:29.000Z",
     "text": "Telegram Communities. Several groups, channels and bots can now be linked together in a single community, where members can view and join other chats instantly.\n\nJuly Features\n1 • 2 • 3 • 4 • More",
-    "views": 1660000,
+    "views": 1670000,
     "reactions": [],
     "reactionsTotal": 0,
     "forwardedFrom": null,
@@ -419,8 +549,8 @@
     "media": [
       {
         "type": "video",
-        "url": "https://cdn1.telesco.pe/file/6ca2d20645.mp4?token=h53psj5MOCx7TsAaynt5Wlbm3zOy6tbobTH4j7GH-KgiFSQcN_UrjQUuBpY1738Bcqpm_cAG4GfeuJxdfXhNg09YCCEHE0LONDCOMklVaf7NY19O8a2wpSM3XzSheWgNtkLh0e7uGt6TtV1pAPBTYVQ1q6Uusk3v_YI3WHUUNr2wxhJd74b9bSwjZnVSnTB0gHVxyH2-V0AJpRxMoy5F3Tpy4viDkL7UmNbN8iF1WsYHl3D3e_MtIIdYqVMQ7qtsq-Fn75fAeFLleawu15k2cRdCxxLCdbxbzsMVDciw4SQg_IbQxP4MS2mBx7OnHSacA7B34YHplkPaVbCLt68EezzoLYYGMqknLXWitR9ENcuYlvuH2_duRcW1gSNrDutwJRiNb4oohoOr2QiJZhWoYyGpijaw_6z9cGAq5qraeb67jIHbQJRGf3qFSIx1nXYKlYBH2IGEFbmyeDQT784STQ5YPI-eEt4U2NpNTzs5qqOhyJVQlX8AwFaoOXyE8JMF1U5N6F2kgYRk9lSL-fG7i4rS94h3rQJ8XKuOf9GXGF6tJT-wZRWgCS1AQJnzDxJQ0sz9GR52DM9Ho7mOsVJxsH0JrprSkZ-jLGCuNWz4izHcr0djjMAgjRxHVogYUkwXcmv5R27x7EdgEMGthHOr_gJwSqXM3BRMKCcD7HrBjy0",
-        "thumbnailUrl": "https://cdn1.telesco.pe/file/v1Uv8t2OFPpw6oHVB_06UH0yKYuV9t21NDdQLPuru581MSzjrqYN7iHp3v0fWH05neyYzRWL8DGridtf0i60amUghOKArDdh8VBdOGbywsFmxkEGnEQJuY5cWiFRatvucqwAp-Rnrmzuv02qJGnRRlkAxXw1F6KxIEvZn8B_n7EmncgrSQegsFJZ1upNVQEBqzhsSz1x_Bn7sOsiAN_L5eDNDKC6YlMfUwn3Jm2uYWCcIaCTXGyP2GzvNVdMiFUIGS8rOdNMSHJDgeSNjgIz0v0eZ0-3NpIfvHL3NfZGKD4-SultGwEWF1F-YRARdwSwuZ7_arJrUNq-G6u95kcKHw",
+        "url": "https://cdn1.telesco.pe/file/6ca2d20645.mp4?token=JL4C4o5Lxh_uaJjNASj2UNUpdPb7hkcBDTIFNPk1jLVJZyGM2P0fH6IzzMV6Ba3qh7Nvk6dM0tAFQmhfaZt0TaEWQPUN4Md7R1HyCzy_BLFSGkvUkwLGrWD12DD1pE1E5QT0nLMK80eZZIlmZzdRaEVQLWOMQygS503QTLMp1WGIz2eUczRhZZJh4JNrEX_98L136jlvllTxrozP7XyZrK4pSXVgcNMb4ELrZFFDIm4BzpXVarjirJZYnde1L38kKun0Dy6dqCSMaJUVyWciqW7Gpvg-jomQL5IAB5fnCnbtB-WD9ZeaH2g5gZly2ZTTJpJkgRphYAy5RMwW2Q_93TzoLYYGMqknLXWitR9ENcuYlvuH2_duRcW1gSNrDutwJRiNb4oohoOr2QiJZhWoYyGpijaw_6z9cGAq5qraeb67jIHbQJRGf3qFSIx1nXYKlYBH2IGEFbmyeDQT784STQ5YPI-eEt4U2NpNTzs5qqOhyJVQlX8AwFaoOXyE8JMF1U5N6F2kgYRk9lSL-fG7i4rS94h3rQJ8XKuOf9GXGF6tJT-wZRWgCS1AQJnzDxJQ0sz9GR52DM9Ho7mOsVJxsH0JrprSkZ-jLGCuNWz4izHcr0djjMAgjRxHVogYUkwXcmv5R27x7EdgEMGthHOr_gJwSqXM3BRMKCcD7HrBjy0",
+        "thumbnailUrl": "https://cdn1.telesco.pe/file/Mrj6FIP3q6JMEqQJpm_qokDrQPk1VBcbLkM9X9jBsahYi_eLuOs41V-m7-zbQ-avfxjIL-MBmOh_5XS604pa-KRFIzYGaBQ7W8W_XfarLAsW6mEgUYDEIMxU1i9vpLSY3yX9duzlqwv_ZMVqN8FUc9uGtF5ZoGOgojtaqwh8jf0uMmEm7Otl-5Xn1bSEzjGFlu40A2hsK9C33BJFmhIm8cibJ5SR25tCr-BkgfyCgG-LYK-X4Ad1FrVk51J88CMlpyl8pABN-KX273l3Kc3tHlDqvu-sk12EZM0REdPg8thY2L-cE-xgPvx9phJHNhozNoRrD6x8ht4wQ2BCMk4Kzg",
         "duration": "0:18",
         "messageUrl": "https://t.me/telegram/451"
       }
@@ -438,17 +568,17 @@
     ],
     "mentions": [],
     "hashtags": [],
-    "scrapedAt": "2026-12-31T19:02:15.551Z"
+    "scrapedAt": "2027-01-01T19:04:25.449Z"
   },
   {
     "channel": "tginfo",
     "channelTitle": "Telegram Info",
-    "channelSubscribers": 87900,
+    "channelSubscribers": 88000,
     "messageId": 4466,
     "url": "https://t.me/tginfo/4466",
     "date": "2026-12-08T10:36:39.000Z",
     "text": "Telegram продолжает показывать рекламу в новостной ленте подписчикам Premium\n\nГлавным нововведением последнего обновления Telegram стала лента новостей. Сейчас она доступна только подписчикам Premium, но Telegram уже делает всё, чтобы пользователи с лентой не могли игнорировать новую функцию.\n\nНеожиданностью для пользователей стало то, что такие объявления показываются даже подписчикам Premium — несмотря на то, что отключение рекламы изначально заявлялось как одно из главных преимуществ платной подписки.\n\nTelegram Premium по-прежнему скрывает спонсируемые сообщения в публичных каналах и ботах, однако на новостную ленту это правило не распространяется: там реклама показывается как во вкладке «Для вас», так и в секции «Добавлены».\n\nМожно ли отключить рекламу в ленте?\n\nСпособ скрыть объявления есть, но работает он не у всех:\n\n • Некоторые пользователи сообщают, что при зажатии рекламного поста появляется кнопка «Пожаловаться», внутри которой доступен пункт «Я не хочу видеть рекламу». После его выбора объявления в ленте исчезают.\n\n • Вернуть показ рекламы обратно можно, если включить и снова выключить переключатель «Показывать рекламу» в настройках «Telegram для бизнеса».\n\n • Однако у некоторых пользователей кнопки «Пожаловаться» на таких постах нет вообще. От каких именно факторов зависит её наличие, на данный момент неизвестно.\n\n • Для тех, у кого нет кнопки «Пожаловаться» на спонсируемое сообщение, сейчас единственный способ не видеть эту рекламу — не пользоваться новостной лентой и каждый раз выбирать опцию «Добавить в чаты» при вступлении в новые каналы.\n\nСлучайность или намеренная стратегия?\n\nКоманда Telegram пока не комментировала это поведение.\n\nВ период тестирования новостной ленты @tginfo отмечало, что этот формат может стать для Telegram инструментом для увеличения показов официальной рекламы. Затем редакция нашего канала обратила внимание на показ рекламы в ленте для платных подписчиков ещё на этапе релиза функции.\n\nТо, что логика отображения объявлений так и не была изменена, может свидетельствовать о преднамеренности решения со стороны мессенджера, тем более что сама новостная лента сейчас доступна только пользователям с Telegram Premium.\n\nТеперь же компания подталкивает аудиторию к переходу на новый раздел: у пользователей, которым доступна лента (то есть Premium-подписчикам), в клиентах для iOS, macOS и в Telegram Desktop привычная кнопка «Присоединиться» в каналах была заменена на «Добавить в новости».\n\n#лента #реклама #каналы",
-    "views": 46900,
+    "views": 48100,
     "reactions": [
       {
         "emoji": "🤡",
@@ -456,11 +586,11 @@
       },
       {
         "emoji": "👍",
-        "count": 253
+        "count": 254
       },
       {
         "emoji": "👏",
-        "count": 206
+        "count": 207
       },
       {
         "emoji": "🎉",
@@ -468,7 +598,7 @@
       },
       {
         "emoji": "🤬",
-        "count": 106
+        "count": 107
       },
       {
         "emoji": "👎",
@@ -495,7 +625,7 @@
         "count": 12
       }
     ],
-    "reactionsTotal": 1112,
+    "reactionsTotal": 1115,
     "forwardedFrom": null,
     "replyTo": null,
     "author": "Sominemo",
@@ -506,7 +636,7 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/Z_YkFbVmY22MDWlW2wbzyjUseFzu4QsZ39GF5RLdExc-F7qwlcsPyDPWHv4haIIf5Jadwtlcm0Qkno26-KUvqK6lHdy6NTmbpPpkH0dYsgA9V2ZK3W8xf-F2ORuZG_RDusIjCXrZHtrS7KRv2OfbSQB-Ng6G79EGcnTFVIt88QhWxK_MK7s_UUpCTCG1VmcfVzMEwKLKanoDYHsBm2KvgsxtFLYdQ1m5WIAymwPNQFEXuixf5wb-QZSJWna430dkiqaaZDHgBBFzg9TeBv3kq1Ibs2yVeFeMkPlAEEAsCET25Fv4XrKc_cbYD-veOaHxTzIIYSGXydlu62ZphsefUQ.jpg",
+        "url": "https://cdn4.telesco.pe/file/dC-OO_FzBsy9akMyYCV5t7BPuhawqkCZLntgwbXiSNbq8z4oZaFAXtSfMDZcLYVPO8NOn6-mi0hRLXMY7QgOA8o6sdu9IldIvTP3YBM6sFAlUEFWT15SsFh4ogn67zt7SBVr6oZa_y0eLDWD5fHdB1_QQ3h4itnZl92pCkCpW5-5jVytFvTFp5h3mPZ9_nhDcAcfdfuVzpK52bK8wCiSaDk2GWEJxAgW_KB8pUOd9DApwGqgrVjmD6TTmeTHT4UMBl1SaJE8GtCiKWmvWrglP_MnDSVdMp5n5oIDCuoHUErOE7CehySTa7PLmFRnhbWhHpuoJdjEAIicIxOuua2tSg.jpg",
         "messageUrl": "https://t.me/tginfo/4466"
       }
     ],
@@ -528,88 +658,6 @@
       "#реклама",
       "#каналы"
     ],
-    "scrapedAt": "2026-12-31T19:02:15.552Z"
-  },
-  {
-    "channel": "tginfo",
-    "channelTitle": "Telegram Info",
-    "channelSubscribers": 87900,
-    "messageId": 4465,
-    "url": "https://t.me/tginfo/4465",
-    "date": "2026-12-07T10:20:24.000Z",
-    "text": "Новый способ связи с администрацией Telegram\n\nНа сайте Telegram появилась новая страница для пользователей, которые потеряли доступ к своим аккаунтам или чьи аккаунты были скомпрометированы: https://telegram.org/restore.\n\nНовая страница предлагает пользователям пошагово описать свою ситуацию и отправить соответствующее обращение в адрес администрации платформы.\n\nTelegram рекомендует заполнять анкету с использованием устройства и интернет-соединения, которые вы обычно используете для доступа к своему аккаунту.",
-    "views": 46400,
-    "reactions": [
-      {
-        "emoji": "👍",
-        "count": 344
-      },
-      {
-        "emoji": "🎉",
-        "count": 85
-      },
-      {
-        "emoji": "🥰",
-        "count": 74
-      },
-      {
-        "emoji": "👏",
-        "count": 57
-      },
-      {
-        "emoji": "🤡",
-        "count": 32
-      },
-      {
-        "emoji": "🆒",
-        "count": 24
-      },
-      {
-        "emoji": "😱",
-        "count": 19
-      },
-      {
-        "emoji": "😍",
-        "count": 18
-      },
-      {
-        "emoji": "🤬",
-        "count": 15
-      },
-      {
-        "emoji": "👎",
-        "count": 14
-      },
-      {
-        "emoji": "🍾",
-        "count": 14
-      }
-    ],
-    "reactionsTotal": 696,
-    "forwardedFrom": null,
-    "replyTo": null,
-    "author": "DbSergey",
-    "viaBot": null,
-    "isService": false,
-    "edited": true,
-    "linkPreview": null,
-    "media": [
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/qx-TfXCc5dgeODvdqqAWoqztPXuhr2Hje8Oo8nPol3Ai1NHDtGcLhWG2tLQKoddlvB5FS9ibFBzMbX7U1QKKbz8DTVCwcHI4zEguUFwP651vQJuWZVq-MDiikyawixUtCo0OhdAN-_qORWoOtv6A_6u3PG7LWO3bRguE3gU89BCo_L6zrvb1d5sY9UwaWvF-4Twz7g2n0mdsvnCFeqi4wmapbI02qYegm9F5ztmwBWJJlnP8VVXg_Hokdm2wDH-E1Vyq3gFeKojubCaeccQpQ72v4pTd9WdzNVA4oOBvQLEaC3tBkFthe_XDWF6RwATX9Wd6xM--rbOgEJi8QDyAgQ.jpg",
-        "messageUrl": "https://t.me/tginfo/4465"
-      }
-    ],
-    "mediaTypes": [
-      "photo"
-    ],
-    "poll": null,
-    "html": "<b>Новый способ связи с администрацией Telegram</b><br><br>На сайте Telegram появилась новая страница для пользователей, которые потеряли доступ к своим аккаунтам или чьи аккаунты были скомпрометированы: <a href=\"https://telegram.org/restore\">https://telegram.org/restore</a>. <br><br>Новая страница предлагает пользователям пошагово описать свою ситуацию и отправить соответствующее обращение в адрес администрации платформы. <br><br>Telegram рекомендует заполнять анкету с использованием устройства и интернет-соединения, которые вы обычно используете для доступа к своему аккаунту.",
-    "links": [
-      "https://telegram.org/restore"
-    ],
-    "mentions": [],
-    "hashtags": [],
-    "scrapedAt": "2026-12-31T19:02:15.554Z"
+    "scrapedAt": "2027-01-01T19:04:25.449Z"
   }
 ]
