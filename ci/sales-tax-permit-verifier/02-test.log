@@ -6,49 +6,49 @@ TAP version 13
 # Subtest: parseEntry reads the common line formats and objects
 ok 1 - parseEntry reads the common line formats and objects
   ---
-  duration_ms: 3.753556
+  duration_ms: 3.436256
   type: 'test'
   ...
 # Subtest: normalizePermit follows each state form hints
 ok 2 - normalizePermit follows each state form hints
   ---
-  duration_ms: 0.827571
+  duration_ms: 0.768041
   type: 'test'
   ...
 # Subtest: classify recognizes each state wording seen in recon
 ok 3 - classify recognizes each state wording seen in recon
   ---
-  duration_ms: 1.43454
+  duration_ms: 1.317787
   type: 'test'
   ...
 # Subtest: mapFields maps portal labels and keeps the rest in details
 ok 4 - mapFields maps portal labels and keeps the rest in details
   ---
-  duration_ms: 1.261615
+  duration_ms: 1.16404
   type: 'test'
   ...
 # Subtest: newLines keeps only what the search added
 ok 5 - newLines keeps only what the search added
   ---
-  duration_ms: 0.231193
+  duration_ms: 0.227304
   type: 'test'
   ...
 # Subtest: sameBusiness ignores case, punctuation and entity suffixes
 ok 6 - sameBusiness ignores case, punctuation and entity suffixes
   ---
-  duration_ms: 0.45365
+  duration_ms: 0.439529
   type: 'test'
   ...
 # Subtest: texasOutcome: active, inactive and not found
 ok 7 - texasOutcome: active, inactive and not found
   ---
-  duration_ms: 0.475561
+  duration_ms: 0.44508
   type: 'test'
   ...
 # Subtest: buildRecord sets isValid and the name check
 ok 8 - buildRecord sets isValid and the name check
   ---
-  duration_ms: 0.508904
+  duration_ms: 0.489012
   type: 'test'
   ...
 1..8
@@ -59,4 +59,4 @@ ok 8 - buildRecord sets isValid and the name check
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 82.469618
+# duration_ms 75.059939
